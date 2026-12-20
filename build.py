@@ -223,7 +223,7 @@ def memory():
 
 
 def main():
-    out = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else os.path.join(ROOT, "site", "index.html")
+    out = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else os.path.join(ROOT, "docs", "index.html")
     data = {"built": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"), "or": openrouter(), "nebius": nebius(),
             "gpu": gpu(), "mem": memory()}
     tpl = open(os.path.join(ROOT, "template.html")).read()

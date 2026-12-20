@@ -2,7 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="AI Compute">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>AI Compute Monitor</title>
 <meta name="claude:search" content="A daily-updated monitoring dashboard for the AI compute market: OpenRouter token volumes and implied spend by model, Nebius Token Factory tokens and annualized spend, GPU rental prices per hour across hyperscalers, neoclouds and marketplaces, and DRAM spot and contract prices with memory-maker revenue. Black-on-white newspaper style with small-multiple charts and tables.">
 <style>
@@ -56,8 +64,22 @@ td.na{color:var(--faint)}
 footer{margin-top:3rem;border-top:1px solid var(--rule);padding-top:.7rem;font-size:.75rem;color:var(--muted)}
 footer ol{padding-left:1.2em;margin:.4rem 0}
 footer li{margin:.15rem 0}
+.tabbar{display:none}
+html{scroll-padding-top:1rem}
 @media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.two{grid-template-columns:1fr}}
-@media(max-width:650px){.grid,.grid.g3,.grid.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.mast h1{font-size:1.5rem}body{padding:.6rem}}
+@media(max-width:650px){
+ body{padding:calc(.6rem + env(safe-area-inset-top)) calc(.7rem + env(safe-area-inset-right)) calc(4.6rem + env(safe-area-inset-bottom)) calc(.7rem + env(safe-area-inset-left))}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem .9rem}
+ .grid.g3,.grid.g2,.two{grid-template-columns:1fr}
+ .mast h1{font-size:1.45rem}.mast nav{display:none}
+ .tile .reading{font-size:1.45rem}
+ .sec-head h2{font-size:1.3rem}
+ section{margin-top:1.6rem}
+ .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9;background:#fff;border-top:1px solid var(--ink);padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+ .tabbar a{flex:1;text-align:center;text-decoration:none;font-size:.78rem;padding:.55rem 0 .6rem;min-height:44px;display:flex;flex-direction:column;align-items:center;gap:.1rem}
+ .tabbar a b{font-weight:normal;font-size:1.05rem;line-height:1}
+ .tabbar a.on{text-decoration:underline solid;text-underline-offset:.25em}
+}
 </style>
 </head>
 <body>
@@ -109,9 +131,9 @@ footer li{margin:.15rem 0}
  <div class="sec-head"><h2>DRAM &amp; HBM</h2>
   <p>Spot prices change daily and lead contract prices. Contract prices are public only with a 1–2 month lag. HBM is sold on annual contracts: there is no public live HBM price, so memory-maker revenue and margins serve as the live proxy.</p></div>
  <div class="grid g3">
-  <div class="chart"><h3>DRAM chip spot · TrendForce</h3><p class="cap" id="cap-spot"></p><div id="t-spot"></div></div>
-  <div class="chart"><h3>Modules &amp; GDDR spot</h3><p class="cap" id="cap-mod"></p><div id="t-mod"></div></div>
-  <div class="chart"><h3>DRAM contract (lagged)</h3><p class="cap" id="cap-con"></p><div id="t-con"></div></div>
+  <div class="chart"><h3>DRAM chip spot · TrendForce</h3><p class="cap" id="cap-spot"></p><div class="scroll" id="t-spot"></div></div>
+  <div class="chart"><h3>Modules &amp; GDDR spot</h3><p class="cap" id="cap-mod"></p><div class="scroll" id="t-mod"></div></div>
+  <div class="chart"><h3>DRAM contract (lagged)</h3><p class="cap" id="cap-con"></p><div class="scroll" id="t-con"></div></div>
  </div>
  <div class="grid g2" style="margin-top:1.6rem">
   <div class="chart"><h3>Taiwan memory makers · monthly revenue, YoY</h3><p class="cap">Mandatory monthly filings (TWSE/TPEx), published by the 10th. Earliest hard data on memory pricing × volume.</p><div id="c-tw"></div></div>
@@ -120,6 +142,7 @@ footer li{margin:.15rem 0}
 </section>
 </main>
 
+<nav class="tabbar" id="tabbar"><a href="#overview"><b>◼</b>Overview</a><a href="#tokens"><b>∑</b>Tokens</a><a href="#nebius"><b>N</b>Nebius</a><a href="#gpu"><b>▦</b>GPU</a><a href="#memory"><b>▤</b>Memory</a></nav>
 <footer id="method">
  <p><b style="font-weight:normal;color:var(--ink)">Method &amp; sources.</b> Collected daily on our server; every source stored raw for audit. Estimates are marked; nothing here is reported revenue unless stated.</p>
  <ol>
@@ -253,6 +276,10 @@ if(M.dram_spot){const sp=M.dram_spot;$('cap-spot').textContent=`$ per chip, dail
  const tw=Object.entries(M.tw_yoy).map(([k,p],i)=>({pts:p,label:k.replace(/ \d+$/,''),color:greys[Math.min(i,3)],w:i?1.2:1.8}));
  lines($('c-tw'),tw,{yf:v=>Math.round(v)+'%',endLabels:1,y0:Math.min(0,...tw.flatMap(s=>s.pts.map(p=>p[1])))});
  const mu=M.micron;lines($('c-mu'),[{pts:mu.revenue.map(x=>[x[2],x[1]/1000]),label:'revenue $B'},{pts:mu.gross_margin_pct.map(x=>[x[2],x[1]]),label:'gross margin %',dash:1}],{yf:v=>v.toFixed(0),endLabels:1,mr:95})}
+
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+{const tabs=[...document.querySelectorAll('#tabbar a')];const secs=tabs.map(a=>document.querySelector(a.getAttribute('href')));
+ const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){tabs.forEach(t=>t.classList.toggle('on',t.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-40% 0px -55% 0px'});secs.forEach(s=>s&&io.observe(s))}
 </script>
 </body>
 </html>
