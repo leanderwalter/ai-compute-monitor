@@ -218,6 +218,11 @@ date,provider,tier,gpu,variant,pricing,usd_per_gpu_hr,stat,source_url
 2026-12-20,Shadeform:verda,neocloud,B300,,on-demand,12.8663,min,https://api.shadeform.ai/v1/instances/types
 2026-12-20,Shadeform:verda,neocloud,H100,SXM,on-demand,5.42,min,https://api.shadeform.ai/v1/instances/types
 2026-12-20,Shadeform:verda,neocloud,H200,SXM,on-demand,7.045,min,https://api.shadeform.ai/v1/instances/types
+2026-12-20,Silicon Data Hyperscaler,index,H100,,index,7.15,index,https://www.silicondata.com/products/silicon-index/h100?segment=hyperscaler
+2026-12-20,Silicon Data Neo-Cloud,index,B200,,index,7.54,index,https://www.silicondata.com/products/silicon-index/b200
+2026-12-20,Silicon Data Neo-Cloud,index,B300,,index,8.97,index,https://www.silicondata.com/products/silicon-index/b300
+2026-12-20,Silicon Data Neo-Cloud,index,H100,,index,3.19,index,https://www.silicondata.com/products/silicon-index/h100
+2026-12-20,Silicon Data Neo-Cloud,index,H200,,index,3.69,index,https://www.silicondata.com/products/silicon-index/h200
 2026-12-20,Together,neocloud,B200,,on-demand,9.29,list,https://www.together.ai/pricing
 2026-12-20,Together,neocloud,B200,,spot,4.65,list,https://www.together.ai/pricing
 2026-12-20,Together,neocloud,B300,,on-demand,11.49,list,https://www.together.ai/pricing
@@ -231,19 +236,21 @@ date,provider,tier,gpu,variant,pricing,usd_per_gpu_hr,stat,source_url
 2026-12-20,Together Inference,neocloud,GB300,,on-demand,15.79,list,https://www.together.ai/pricing
 2026-12-20,Together Inference,neocloud,H100,SXM,on-demand,5.49,list,https://www.together.ai/pricing
 2026-12-20,Together Inference,neocloud,H200,SXM,on-demand,5.99,list,https://www.together.ai/pricing
-2026-12-20,Vast.ai,marketplace,B200,,on-demand,7.5026,median,https://vast.ai/pricing
-2026-12-20,Vast.ai,marketplace,B200,,on-demand,6.8192,min,https://vast.ai/pricing
-2026-12-20,Vast.ai,marketplace,B300,,on-demand,9.5678,median,https://vast.ai/pricing
-2026-12-20,Vast.ai,marketplace,B300,,on-demand,9.3755,min,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,B200,,on-demand,7.5013,median,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,B200,,on-demand,6.9913,min,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,B300,,on-demand,9.6917,median,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,B300,,on-demand,9.3753,min,https://vast.ai/pricing
 2026-12-20,Vast.ai,marketplace,GB200,,on-demand,9.3802,median,https://vast.ai/pricing
 2026-12-20,Vast.ai,marketplace,GB200,,on-demand,9.3776,min,https://vast.ai/pricing
-2026-12-20,Vast.ai,marketplace,H100,NVL,on-demand,3.5443,median,https://vast.ai/pricing
-2026-12-20,Vast.ai,marketplace,H100,NVL,on-demand,3.2711,min,https://vast.ai/pricing
-2026-12-20,Vast.ai,marketplace,H100,PCIe,on-demand,2.5356,median,https://vast.ai/pricing
-2026-12-20,Vast.ai,marketplace,H100,PCIe,on-demand,2.3339,min,https://vast.ai/pricing
-2026-12-20,Vast.ai,marketplace,H100,SXM,on-demand,3.4079,median,https://vast.ai/pricing
-2026-12-20,Vast.ai,marketplace,H100,SXM,on-demand,2.1444,min,https://vast.ai/pricing
-2026-12-20,Vast.ai,marketplace,H200,NVL,on-demand,4.1279,median,https://vast.ai/pricing
-2026-12-20,Vast.ai,marketplace,H200,NVL,on-demand,3.3389,min,https://vast.ai/pricing
-2026-12-20,Vast.ai,marketplace,H200,SXM,on-demand,4.1489,median,https://vast.ai/pricing
-2026-12-20,Vast.ai,marketplace,H200,SXM,on-demand,3.3626,min,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,GB300,,on-demand,9.3778,median,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,GB300,,on-demand,9.3778,min,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,H100,NVL,on-demand,3.2444,median,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,H100,NVL,on-demand,3.0696,min,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,H100,PCIe,on-demand,2.5683,median,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,H100,PCIe,on-demand,2.4402,min,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,H100,SXM,on-demand,3.4007,median,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,H100,SXM,on-demand,1.7344,min,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,H200,NVL,on-demand,4.2678,median,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,H200,NVL,on-demand,3.3361,min,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,H200,SXM,on-demand,4.3648,median,https://vast.ai/pricing
+2026-12-20,Vast.ai,marketplace,H200,SXM,on-demand,3.9477,min,https://vast.ai/pricing

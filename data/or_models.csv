@@ -14,9 +14,9 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,amazon/nova-pro-v1,standard,Amazon: Nova Pro 1.0,919062185,55259449,0,6279482,265782,0.7999999999999999,3.1999999999999997,0.7999999999999999,list,912.08,912.08
 2026-12-20,month,amazon/titan-embed-image-v1-20261026,standard,amazon/titan-embed-image-v1-20261026,3786214,0,0,4,361817,,,,avg (unlisted),2.11,1.21
 2026-12-20,month,amazon/titan-embed-text-v1-20261026,standard,amazon/titan-embed-text-v1-20261026,75749280,0,0,48515,60358,,,,avg (unlisted),42.28,24.27
-2026-12-20,month,amazon/titan-embed-text-v2-20261026,standard,amazon/titan-embed-text-v2-20261026,1960970286,0,0,142967659,968121,,,,avg (unlisted),1094.46,628.4
+2026-12-20,month,amazon/titan-embed-text-v2-20261026,standard,amazon/titan-embed-text-v2-20261026,1960970286,0,0,142967659,968121,,,,avg (unlisted),1094.44,628.38
 2026-12-20,month,antdigital/lingdt-decision-fast-1.0-20261126,free,antdigital/lingdt-decision-fast-1.0-20261126,1347529924,0,0,0,535363,0,0,0,free,0.0,0.0
-2026-12-20,month,anthracite-org/magnum-v4-72b,standard,anthracite-org/magnum-v4-72b,365782542,18387382,0,0,119149,,,,avg (unlisted),214.41,123.11
+2026-12-20,month,anthracite-org/magnum-v4-72b,standard,anthracite-org/magnum-v4-72b,365782542,18387382,0,0,119149,,,,avg (unlisted),214.41,123.1
 2026-12-20,month,anthropic/claude-4.1-opus-20250805,standard,Anthropic: Claude Opus 4.1,1671835681,81344639,0,69093534,456976,15.0,75.0,1.5,list,31178.38,19893.49
 2026-12-20,month,anthropic/claude-4.5-haiku-20251001,batch,Anthropic: Claude Haiku 4.5 (batch),21770591,724109,0,22494700,2799,0.5,2.5,0.049999999999999996,list:batch,12.7,7.8
 2026-12-20,month,anthropic/claude-4.5-haiku-20251001,standard,Anthropic: Claude Haiku 4.5,417019373896,20212237948,0,56035958344,104488333,1.0,5.0,0.09999999999999999,list,518080.56,330421.85
@@ -52,24 +52,24 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,anthropic/claude-sonnet-5.5-20260928,standard,Anthropic: Claude Sonnet 5.5,12729263200071,207563937336,0,4191156579512,280545854,2.0,10.0,0.09999999999999999,list,27534165.77,15441365.73
 2026-12-20,month,assemblyai/assemblyai-tts-1-1-20261208,standard,assemblyai/assemblyai-tts-1-1-20261208,367557,0,0,21,9556,,,,avg (unlisted),0.21,0.12
 2026-12-20,month,assemblyai/assemblyai-tts-1-20261028,standard,assemblyai/assemblyai-tts-1-20261028,523735,0,0,559,19403,,,,avg (unlisted),0.29,0.17
-2026-12-20,month,baai/bge-base-en-v1.5-20251117,standard,baai/bge-base-en-v1.5-20251117,5403125326,0,0,0,4263354,,,,avg (unlisted),3015.6,1731.44
-2026-12-20,month,baai/bge-large-en-v1.5-20251117,standard,baai/bge-large-en-v1.5-20251117,651131326,0,0,0,897934,,,,avg (unlisted),363.41,208.66
-2026-12-20,month,baai/bge-m3-20251117,standard,baai/bge-m3-20251117,184629780459,0,0,62411032,124534514,,,,avg (unlisted),103045.96,59164.93
+2026-12-20,month,baai/bge-base-en-v1.5-20251117,standard,baai/bge-base-en-v1.5-20251117,5403125326,0,0,0,4263354,,,,avg (unlisted),3015.56,1731.4
+2026-12-20,month,baai/bge-large-en-v1.5-20251117,standard,baai/bge-large-en-v1.5-20251117,651131326,0,0,0,897934,,,,avg (unlisted),363.41,208.65
+2026-12-20,month,baai/bge-m3-20251117,standard,baai/bge-m3-20251117,184629780459,0,0,62411032,124534514,,,,avg (unlisted),103044.45,59163.43
 2026-12-20,month,baidu/ernie-5.5-flash-preview-20261110,free,Baidu: ERNIE-5.5-Flash-Preview,7424146184346,107596435974,0,18268316,69121634,0,0,0,free,0.0,0.0
 2026-12-20,month,baidu/ernie-5.5-flash-preview-20261110,standard,Baidu: ERNIE-5.5-Flash-Preview,37690065892,663299235,0,116273,726746,0.28,1.13,0.028,list,11302.75,6553.8
 2026-12-20,month,baidu/ernie-light-dt-1.0-intl-20261110,standard,Baidu: ERNIE-Light-DT-1.0,1614994694,52237535,0,115777,98296,1.13,3.9400000000000004,0.113,list,2030.76,1209.54
-2026-12-20,month,baseten/bison-1-20261120,standard,baseten/bison-1-20261120,24867788289,46996341,0,125616292,17603994,,,,avg (unlisted),13905.49,7983.99
-2026-12-20,month,baseten/elephant-1-20261021,standard,baseten/elephant-1-20261021,37150016048,31007068,0,125948279,13956070,,,,avg (unlisted),20751.55,11914.72
-2026-12-20,month,baseten/groundhog-1-20261120,standard,baseten/groundhog-1-20261120,7857601943,20315947,0,7976645,6421992,,,,avg (unlisted),4396.84,2524.49
-2026-12-20,month,baseten/joey-1-20261029,standard,baseten/joey-1-20261029,15763328288,22201386,0,2857888,11643661,,,,avg (unlisted),8810.25,5058.5
-2026-12-20,month,baseten/mammoth-1-20261021,standard,baseten/mammoth-1-20261021,26191818490,42611289,0,58187496,14125165,,,,avg (unlisted),14642.01,8406.87
-2026-12-20,month,black-forest-labs/flux-3-1-image-20261203,standard,black-forest-labs/flux-3-1-image-20261203,168010503,2059752950,0,0,493354,,,,avg (unlisted),1243.36,713.89
-2026-12-20,month,black-forest-labs/flux-3-image-20261001,standard,black-forest-labs/flux-3-image-20261001,31691563,474000275,0,0,113533,,,,avg (unlisted),282.24,162.05
-2026-12-20,month,black-forest-labs/flux-3-image-klein-20261015,standard,black-forest-labs/flux-3-image-klein-20261015,514687298,5738274475,0,0,1374437,,,,avg (unlisted),3489.92,2003.77
+2026-12-20,month,baseten/bison-1-20261120,standard,baseten/bison-1-20261120,24867788289,46996341,0,125616292,17603994,,,,avg (unlisted),13905.29,7983.78
+2026-12-20,month,baseten/elephant-1-20261021,standard,baseten/elephant-1-20261021,37150016048,31007068,0,125948279,13956070,,,,avg (unlisted),20751.25,11914.42
+2026-12-20,month,baseten/groundhog-1-20261120,standard,baseten/groundhog-1-20261120,7857601943,20315947,0,7976645,6421992,,,,avg (unlisted),4396.78,2524.43
+2026-12-20,month,baseten/joey-1-20261029,standard,baseten/joey-1-20261029,15763328288,22201386,0,2857888,11643661,,,,avg (unlisted),8810.12,5058.37
+2026-12-20,month,baseten/mammoth-1-20261021,standard,baseten/mammoth-1-20261021,26191818490,42611289,0,58187496,14125165,,,,avg (unlisted),14641.8,8406.65
+2026-12-20,month,black-forest-labs/flux-3-1-image-20261203,standard,black-forest-labs/flux-3-1-image-20261203,168010503,2059752950,0,0,493354,,,,avg (unlisted),1243.35,713.87
+2026-12-20,month,black-forest-labs/flux-3-image-20261001,standard,black-forest-labs/flux-3-image-20261001,31691563,474000275,0,0,113533,,,,avg (unlisted),282.23,162.05
+2026-12-20,month,black-forest-labs/flux-3-image-klein-20261015,standard,black-forest-labs/flux-3-image-klein-20261015,514687298,5738274475,0,0,1374437,,,,avg (unlisted),3489.86,2003.72
 2026-12-20,month,black-forest-labs/flux.2-flex,standard,black-forest-labs/flux.2-flex,19163123,36764131,0,0,6424,,,,avg (unlisted),31.21,17.92
-2026-12-20,month,black-forest-labs/flux.2-klein-4b,standard,black-forest-labs/flux.2-klein-4b,291716569,973294380,0,0,184593,,,,avg (unlisted),706.03,405.37
-2026-12-20,month,black-forest-labs/flux.2-max,standard,black-forest-labs/flux.2-max,28252452,60537480,0,0,9130,,,,avg (unlisted),49.56,28.45
-2026-12-20,month,black-forest-labs/flux.2-pro,standard,black-forest-labs/flux.2-pro,278767997,929753793,0,0,153937,,,,avg (unlisted),674.5,387.27
+2026-12-20,month,black-forest-labs/flux.2-klein-4b,standard,black-forest-labs/flux.2-klein-4b,291716569,973294380,0,0,184593,,,,avg (unlisted),706.02,405.36
+2026-12-20,month,black-forest-labs/flux.2-max,standard,black-forest-labs/flux.2-max,28252452,60537480,0,0,9130,,,,avg (unlisted),49.55,28.45
+2026-12-20,month,black-forest-labs/flux.2-pro,standard,black-forest-labs/flux.2-pro,278767997,929753793,0,0,153937,,,,avg (unlisted),674.49,387.26
 2026-12-20,month,bytedance-seed/seed-1.6-flash-20250625,standard,bytedance-seed/seed-1.6-flash-20250625,34,56,0,0,1,,,,avg (unlisted),0.0,0.0
 2026-12-20,month,bytedance-seed/seed-2-1-turbo-20260810,standard,ByteDance Seed: Seed 2.1 Turbo,18870645599,926550723,0,0,787747,0.5,2.5,0.5,list,11751.7,11751.7
 2026-12-20,month,bytedance-seed/seed-2.0-lite-20260309,standard,ByteDance Seed: Seed-2.0-Lite,48201913105,1823139163,0,0,2497314,0.25,2.0,0.25,list,15696.76,15696.76
@@ -77,33 +77,33 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,bytedance-seed/seed-audio-1-0-20260630,standard,bytedance-seed/seed-audio-1-0-20260630,6740095,0,0,0,87431,,,,avg (unlisted),3.76,2.16
 2026-12-20,month,bytedance-seed/seed-audio-1-5-20261128,standard,bytedance-seed/seed-audio-1-5-20261128,4676605,0,0,0,61819,,,,avg (unlisted),2.61,1.5
 2026-12-20,month,bytedance-seed/seed-tts-3-0-20261125,standard,bytedance-seed/seed-tts-3-0-20261125,14034496,0,0,0,822825,,,,avg (unlisted),7.83,4.5
-2026-12-20,month,bytedance-seed/seedream-4.5-20251203,standard,bytedance-seed/seedream-4.5-20251203,176778375,4153504079,0,0,206744,,,,avg (unlisted),2416.83,1387.65
-2026-12-20,month,bytedance-seed/seedream-5-0-flash-20261001,standard,bytedance-seed/seedream-5-0-flash-20261001,904706400,12072953731,0,0,1186469,,,,avg (unlisted),7243.12,4158.71
-2026-12-20,month,bytedance-seed/seedream-5-0-lite-20260812,standard,bytedance-seed/seedream-5-0-lite-20260812,36070584,1476112481,0,0,79823,,,,avg (unlisted),843.98,484.58
-2026-12-20,month,bytedance-seed/seedream-5-0-pro-20260812,standard,bytedance-seed/seedream-5-0-pro-20260812,141982294,1862777351,0,0,187147,,,,avg (unlisted),1118.9,642.43
-2026-12-20,month,bytedance-seed/seedream-5-5-20261112,standard,bytedance-seed/seedream-5-5-20261112,834131457,14982167385,0,0,1477321,,,,avg (unlisted),8827.43,5068.36
+2026-12-20,month,bytedance-seed/seedream-4.5-20251203,standard,bytedance-seed/seedream-4.5-20251203,176778375,4153504079,0,0,206744,,,,avg (unlisted),2416.79,1387.61
+2026-12-20,month,bytedance-seed/seedream-5-0-flash-20261001,standard,bytedance-seed/seedream-5-0-flash-20261001,904706400,12072953731,0,0,1186469,,,,avg (unlisted),7243.01,4158.61
+2026-12-20,month,bytedance-seed/seedream-5-0-lite-20260812,standard,bytedance-seed/seedream-5-0-lite-20260812,36070584,1476112481,0,0,79823,,,,avg (unlisted),843.97,484.57
+2026-12-20,month,bytedance-seed/seedream-5-0-pro-20260812,standard,bytedance-seed/seedream-5-0-pro-20260812,141982294,1862777351,0,0,187147,,,,avg (unlisted),1118.88,642.41
+2026-12-20,month,bytedance-seed/seedream-5-5-20261112,standard,bytedance-seed/seedream-5-5-20261112,834131457,14982167385,0,0,1477321,,,,avg (unlisted),8827.3,5068.23
 2026-12-20,month,bytedance/ui-tars-1.5-7b,standard,ByteDance: UI-TARS 7B ,853622684,30138711,0,0,457567,0.09999999999999999,0.19999999999999998,0.09999999999999999,list,91.39,91.39
 2026-12-20,month,canopylabs/orpheus-3b-0.1-ft,standard,canopylabs/orpheus-3b-0.1-ft,617949,0,0,550,28201,,,,avg (unlisted),0.34,0.2
-2026-12-20,month,celeris/celeris-1.1-decision-20261203,standard,celeris/celeris-1.1-decision-20261203,2826729986,0,0,0,1104366,,,,avg (unlisted),1577.66,905.83
-2026-12-20,month,cloudflare/clairic-20261029,standard,cloudflare/clairic-20261029,15681062616,88975156,0,30926477,2433800,,,,avg (unlisted),8801.61,5053.54
-2026-12-20,month,cloudflare/clef,standard,cloudflare/clef,34023645572,0,0,1843335588,17590516,,,,avg (unlisted),18989.35,10902.94
-2026-12-20,month,cloudflare/clef-2-20261211,standard,cloudflare/clef-2-20261211,5651803249,0,0,73146471,2764951,,,,avg (unlisted),3154.4,1811.13
-2026-12-20,month,cloudflare/clef-flash,standard,cloudflare/clef-flash,89149159031,0,0,3782940562,61275684,,,,avg (unlisted),49756.11,28568.0
-2026-12-20,month,cloudflare/clef-omni-20261009,standard,cloudflare/clef-omni-20261009,9304503017,0,0,1220352,3865528,,,,avg (unlisted),5193.05,2981.64
+2026-12-20,month,celeris/celeris-1.1-decision-20261203,standard,celeris/celeris-1.1-decision-20261203,2826729986,0,0,0,1104366,,,,avg (unlisted),1577.64,905.81
+2026-12-20,month,cloudflare/clairic-20261029,standard,cloudflare/clairic-20261029,15681062616,88975156,0,30926477,2433800,,,,avg (unlisted),8801.48,5053.41
+2026-12-20,month,cloudflare/clef,standard,cloudflare/clef,34023645572,0,0,1843335588,17590516,,,,avg (unlisted),18989.07,10902.66
+2026-12-20,month,cloudflare/clef-2-20261211,standard,cloudflare/clef-2-20261211,5651803249,0,0,73146471,2764951,,,,avg (unlisted),3154.35,1811.08
+2026-12-20,month,cloudflare/clef-flash,standard,cloudflare/clef-flash,89149159031,0,0,3782940562,61275684,,,,avg (unlisted),49755.39,28567.27
+2026-12-20,month,cloudflare/clef-omni-20261009,standard,cloudflare/clef-omni-20261009,9304503017,0,0,1220352,3865528,,,,avg (unlisted),5192.97,2981.57
 2026-12-20,month,cohere/command-a-03-2025,standard,Cohere: Command A,168841076,20858377,0,1848077,133104,2.5,10.0,2.5,list,630.69,630.69
 2026-12-20,month,cohere/command-a-plus-05-2026,standard,Cohere: Command A+,7239762319,1339941519,0,110464188,1012709,0.3,1.5,0.15,list,4181.84,3638.86
 2026-12-20,month,cohere/command-r-08-2024,standard,Cohere: Command R (08-2024),359080848,60861148,0,50995,339801,0.15,0.6,0.15,list,90.38,90.38
 2026-12-20,month,cohere/command-r-plus-08-2024,standard,Cohere: Command R+ (08-2024),53008543,11395348,0,228730,82925,2.5,10.0,2.5,list,246.47,246.47
 2026-12-20,month,cohere/command-r7b-12-2024,standard,Cohere: Command R7B (12-2024),868617109,109829909,0,9832736,702807,0.0375,0.15,0.0375,list,49.05,49.05
-2026-12-20,month,cohere/embed-5-fast-20261029,standard,cohere/embed-5-fast-20261029,2526927666,0,0,9062388,1777633,,,,avg (unlisted),1410.33,809.76
-2026-12-20,month,cohere/embed-5-pro-20261029,standard,cohere/embed-5-pro-20261029,7222045647,0,0,64491916,3492898,,,,avg (unlisted),4030.78,2314.32
+2026-12-20,month,cohere/embed-5-fast-20261029,standard,cohere/embed-5-fast-20261029,2526927666,0,0,9062388,1777633,,,,avg (unlisted),1410.31,809.74
+2026-12-20,month,cohere/embed-5-pro-20261029,standard,cohere/embed-5-pro-20261029,7222045647,0,0,64491916,3492898,,,,avg (unlisted),4030.72,2314.26
 2026-12-20,month,cohere/embed-english-v3.0-20261203,standard,cohere/embed-english-v3.0-20261203,16844577,0,0,8,25362,,,,avg (unlisted),9.4,5.4
 2026-12-20,month,cohere/embed-multilingual-v3.0-20261203,standard,cohere/embed-multilingual-v3.0-20261203,198009236,0,0,139711,133761,,,,avg (unlisted),110.51,63.45
-2026-12-20,month,cohere/embed-v4.0,standard,cohere/embed-v4.0,1415637248,0,0,300868,441616,,,,avg (unlisted),790.1,453.64
+2026-12-20,month,cohere/embed-v4.0,standard,cohere/embed-v4.0,1415637248,0,0,300868,441616,,,,avg (unlisted),790.09,453.63
 2026-12-20,month,cohere/north-mini-code-20260617,free,cohere/north-mini-code-20260617,2274096012,101978811,0,677035,94537,0,0,0,free,0.0,0.0
 2026-12-20,month,cohere/north-mini-code-20260617,standard,cohere/north-mini-code-20260617,161146,24251,0,0,33,,,,avg (unlisted),0.1,0.06
-2026-12-20,month,cohere/rerank-5-fast-20261028,standard,cohere/rerank-5-fast-20261028,64133453922,0,0,8878874,2801813,,,,avg (unlisted),35794.3,20551.68
-2026-12-20,month,cohere/rerank-5-pro-20261028,standard,cohere/rerank-5-pro-20261028,32680739200,0,0,45261864,1310059,,,,avg (unlisted),18239.84,10472.6
+2026-12-20,month,cohere/rerank-5-fast-20261028,standard,cohere/rerank-5-fast-20261028,64133453922,0,0,8878874,2801813,,,,avg (unlisted),35793.77,20551.15
+2026-12-20,month,cohere/rerank-5-pro-20261028,standard,cohere/rerank-5-pro-20261028,32680739200,0,0,45261864,1310059,,,,avg (unlisted),18239.58,10472.33
 2026-12-20,month,deepgram/aura-2-20260716,standard,deepgram/aura-2-20260716,1797763,0,0,21235,89252,,,,avg (unlisted),1.0,0.58
 2026-12-20,month,deepgram/flux-tts-20260812,standard,deepgram/flux-tts-20260812,2466212,0,0,641,151410,,,,avg (unlisted),1.38,0.79
 2026-12-20,month,deepseek/deepseek-chat-v3,standard,DeepSeek: DeepSeek V3,80562110518,6717361191,0,1798877147,36107819,0.2574,1.0287,0.2574,list,27646.84,27646.84
@@ -124,8 +124,8 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,deepseek/deepseek-v4.1-flash-20261017,batch,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),151998745093,49535285211,0,52587868,76780145,0.035,0.149,0.0029,list:batch,12700.71,10261.13
 2026-12-20,month,deepseek/deepseek-v4.1-flash-20261017,standard,DeepSeek: DeepSeek V4.1 Flash 1017,339136799603312,4380530417144,0,16438258492437,5199537461,0.098,0.29400000000000004,0.0029400000000000003,list,34523282.3,18404110.22
 2026-12-20,month,deepseek/deepseek-v4.1-flash-20261017,tee,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),70954758039,647721089,0,0,671868,0.3,1.2,0.006,list:tee,22063.69,11633.34
-2026-12-20,month,deepseek/deepseek-v4.1-flash-20261214,batch,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),18462609852,6411658109,0,0,7167261,0.045,0.19999999999999998,0.002,list:batch,2113.15,1716.2
-2026-12-20,month,deepseek/deepseek-v4.1-flash-20261214,standard,DeepSeek: DeepSeek V4.1 Flash 1214,97193733796609,1084906358630,0,1173045139538,914997452,0.034,0.6,0.016499999999999997,list,3955530.76,3105085.59
+2026-12-20,month,deepseek/deepseek-v4.1-flash-20261214,batch,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),18462609852,6411658109,0,0,7167261,0.045,0.09999999999999999,0.002,list:batch,1471.98,1075.04
+2026-12-20,month,deepseek/deepseek-v4.1-flash-20261214,standard,DeepSeek: DeepSeek V4.1 Flash 1214,97193733945960,1084906563327,0,1173045139538,914997454,0.034,0.6,0.016499999999999997,list,3955530.89,3105085.72
 2026-12-20,month,deepseek/deepseek-v4.1-flash-20261214,tee,DeepSeek: DeepSeek V4.1 Flash 1214 (TEE),35508558966,193192902,0,97915,186466,0.55,1.4,0.077,list:tee,19800.18,11402.4
 2026-12-20,month,dots-studio/dots-3-note-preview-20260813,free,dots-studio/dots-3-note-preview-20260813,311943513018,6371128108,0,30,5792288,0,0,0,free,0.0,0.0
 2026-12-20,month,dots-studio/dots-3-note-preview-20260813,standard,dots-studio/dots-3-note-preview-20260813,10686368,418148,0,0,776,,,,avg (unlisted),6.2,3.56
@@ -149,11 +149,11 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,fish-audio/s2.1-pro-free-20260729,free,fish-audio/s2.1-pro-free-20260729,48498481,0,0,11712,855207,0,0,0,free,0.0,0.0
 2026-12-20,month,fish-audio/s3-pro-20261202,free,fish-audio/s3-pro-20261202,120408102,0,0,24567,1001916,0,0,0,free,0.0,0.0
 2026-12-20,month,fish-audio/s3-pro-20261202,standard,fish-audio/s3-pro-20261202,3003761,0,0,0,122521,,,,avg (unlisted),1.68,0.96
-2026-12-20,month,google/gemini-2.5-flash,standard,google/gemini-2.5-flash,358029186507,33145623608,0,9929883401,146083169,,,,avg (unlisted),218323.3,125352.64
+2026-12-20,month,google/gemini-2.5-flash,standard,google/gemini-2.5-flash,358029186507,33145623608,0,9929883401,146083169,,,,avg (unlisted),218320.1,125349.45
 2026-12-20,month,google/gemini-2.5-flash-image,standard,Google: Nano Banana (Gemini 2.5 Flash Image),2984560754,2025762723,0,39453165,2470745,0.3,2.5,0.03,list,5959.78,5556.86
 2026-12-20,month,google/gemini-2.5-flash-lite,standard,Google: Gemini 2.5 Flash Lite,1051629717414,128872377112,0,51575234245,523084564,0.09999999999999999,0.39999999999999997,0.01,list,156711.92,109388.59
-2026-12-20,month,google/gemini-2.5-flash-tts,standard,google/gemini-2.5-flash-tts,6020438,35375286,0,49987,156732,,,,avg (unlisted),23.1,13.27
-2026-12-20,month,google/gemini-2.5-pro,standard,google/gemini-2.5-pro,46951916351,6618376684,0,780585969,5517232,,,,avg (unlisted),29898.76,17166.69
+2026-12-20,month,google/gemini-2.5-flash-tts,standard,google/gemini-2.5-flash-tts,6020438,35375286,0,49987,156732,,,,avg (unlisted),23.1,13.26
+2026-12-20,month,google/gemini-2.5-pro,standard,google/gemini-2.5-pro,46951916351,6618376684,0,780585969,5517232,,,,avg (unlisted),29898.33,17166.26
 2026-12-20,month,google/gemini-2.5-pro-tts,standard,google/gemini-2.5-pro-tts,6680863,26340510,0,57373,100968,,,,avg (unlisted),18.43,10.58
 2026-12-20,month,google/gemini-3-flash-preview-20251217,batch,Google: Gemini 3 Flash Preview (batch),1344059635,174931287,0,5364,30776947,0.25,1.5,0.25,list:batch,598.41,598.41
 2026-12-20,month,google/gemini-3-flash-preview-20251217,standard,Google: Gemini 3 Flash Preview,2742950067938,102995629037,0,236559312571,333912009,0.5,3.0,0.049999999999999996,list,1680461.92,1063298.16
@@ -166,7 +166,7 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,google/gemini-3.1-flash-lite-image-20260630,batch,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch),184377,2277750,0,0,1518,0.125,0.75,0.012499999999999999,list:batch,1.73,1.72
 2026-12-20,month,google/gemini-3.1-flash-lite-image-20260630,standard,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image),3779824595,4229509754,0,156440591,3713094,0.25,1.5,0.25,list,7289.22,7289.22
 2026-12-20,month,google/gemini-3.1-flash-lite-preview-20260303,standard,Google: Gemini 3.1 Flash Lite Preview,336274848844,13745407653,0,15412191583,64450815,0.25,1.5,0.024999999999999998,list,104686.82,66855.9
-2026-12-20,month,google/gemini-3.1-flash-tts-preview,standard,google/gemini-3.1-flash-tts-preview,157003583,636033441,0,271896198,1769521,,,,avg (unlisted),442.61,254.13
+2026-12-20,month,google/gemini-3.1-flash-tts-preview,standard,google/gemini-3.1-flash-tts-preview,157003583,636033441,0,271896198,1769521,,,,avg (unlisted),442.6,254.12
 2026-12-20,month,google/gemini-3.1-pro-preview-20260219,batch,Google: Gemini 3.1 Pro Preview (batch),806720415,297725161,0,203610262,176118,1.0,6.0,1.0,list:batch,2593.07,2593.07
 2026-12-20,month,google/gemini-3.1-pro-preview-20260219,standard,Google: Gemini 3.1 Pro Preview,264054249483,41316010749,0,22005503748,27699034,2.0,12.0,0.19999999999999998,list,1023900.63,786251.8
 2026-12-20,month,google/gemini-3.1-pro-preview-customtools-20260219,standard,Google: Gemini 3.1 Pro Preview Custom Tools,1364586871,97464191,0,149264867,76758,2.0,12.0,0.19999999999999998,list,3898.74,2670.62
@@ -174,18 +174,18 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,google/gemini-3.5-flash-20260519,standard,Google: Gemini 3.5 Flash,228219730516,30735019051,0,40299569697,35756892,1.5,9.0,0.15,list,618944.77,464896.45
 2026-12-20,month,google/gemini-3.5-flash-lite-20260721,batch,Google: Gemini 3.5 Flash Lite (batch),24823757591,5034800089,0,27151385815,39807796,0.15,1.25,0.015,list:batch,10017.06,8341.46
 2026-12-20,month,google/gemini-3.5-flash-lite-20260721,standard,Google: Gemini 3.5 Flash Lite,1276398320142,65375408188,0,299650345344,560222446,0.3,2.5,0.03,list,546358.02,374044.24
-2026-12-20,month,google/gemini-3.5-transcribe-20260827,standard,google/gemini-3.5-transcribe-20260827,861463599,102320760,0,8269890,1636459,,,,avg (unlisted),537.91,308.85
+2026-12-20,month,google/gemini-3.5-transcribe-20260827,standard,google/gemini-3.5-transcribe-20260827,861463599,102320760,0,8269890,1636459,,,,avg (unlisted),537.9,308.84
 2026-12-20,month,google/gemini-3.6-flash-20260721,batch,Google: Gemini 3.6 Flash (batch),1189615602,387738940,0,1390,31453591,0.375,1.875,0.0375,list:batch,1173.12,972.37
 2026-12-20,month,google/gemini-3.6-flash-20260721,standard,Google: Gemini 3.6 Flash,249306590184,24067164908,0,31732840610,69714044,0.75,3.75,0.075,list,277231.81,193090.84
 2026-12-20,month,google/gemini-3.7-flash-20260813,batch,Google: Gemini 3.7 Flash (batch),1064353433,327873524,0,37440282,35221643,0.375,1.875,0.0375,list:batch,1013.9,834.29
 2026-12-20,month,google/gemini-3.7-flash-20260813,standard,Google: Gemini 3.7 Flash,1009422321438,73897652886,0,92457055293,88180988,0.75,3.75,0.075,list,1034182.94,693502.91
 2026-12-20,month,google/gemini-3.8-flash-20260902,batch,Google: Gemini 3.8 Flash (batch),17895704361,4689303445,0,11294368187,29409013,0.375,1.875,0.0375,list:batch,15503.33,12483.43
 2026-12-20,month,google/gemini-3.8-flash-20260902,standard,Google: Gemini 3.8 Flash,6571036110229,314369566867,0,1036690805786,408803308,0.8250000000000001,4.125,0.0825,list,6717879.25,4278382.1
-2026-12-20,month,google/gemini-3.8-flash-lite-tts-20260922,batch,google/gemini-3.8-flash-lite-tts-20260922,254256693,2022235176,0,0,1837214,,,,avg (unlisted),1270.56,729.51
-2026-12-20,month,google/gemini-3.8-flash-lite-tts-20260922,standard,google/gemini-3.8-flash-lite-tts-20260922,306131702,1427587988,0,25915251,6628828,,,,avg (unlisted),967.63,555.57
+2026-12-20,month,google/gemini-3.8-flash-lite-tts-20260922,batch,google/gemini-3.8-flash-lite-tts-20260922,254256693,2022235176,0,0,1837214,,,,avg (unlisted),1270.54,729.49
+2026-12-20,month,google/gemini-3.8-flash-lite-tts-20260922,standard,google/gemini-3.8-flash-lite-tts-20260922,306131702,1427587988,0,25915251,6628828,,,,avg (unlisted),967.61,555.56
 2026-12-20,month,google/gemini-3.8-flash-tts-20260922,batch,google/gemini-3.8-flash-tts-20260922,15405058,119279485,0,0,399084,,,,avg (unlisted),75.17,43.16
-2026-12-20,month,google/gemini-3.8-flash-tts-20260922,standard,google/gemini-3.8-flash-tts-20260922,920314536,3441791446,0,83404900,13788489,,,,avg (unlisted),2434.59,1397.84
-2026-12-20,month,google/gemini-3.8-live,standard,google/gemini-3.8-live,546274128,9625762,0,905147,13266,,,,avg (unlisted),310.26,178.14
+2026-12-20,month,google/gemini-3.8-flash-tts-20260922,standard,google/gemini-3.8-flash-tts-20260922,920314536,3441791446,0,83404900,13788489,,,,avg (unlisted),2434.55,1397.81
+2026-12-20,month,google/gemini-3.8-live,standard,google/gemini-3.8-live,546274128,9625762,0,905147,13266,,,,avg (unlisted),310.26,178.13
 2026-12-20,month,google/gemini-4-argon-20261013,batch,Google: Gemini 4 Argon (batch),6500927538,1365650791,0,142795629,1410117,2.0,10.0,0.09999999999999999,list:batch,26658.36,20482.48
 2026-12-20,month,google/gemini-4-argon-20261013,standard,Google: Gemini 4 Argon,1769849692034,86326416684,0,93068056192,97975033,4.0,20.0,0.19999999999999998,list,8805927.1,5443212.69
 2026-12-20,month,google/gemini-4-carbon-20261110,batch,Google: Gemini 4 Carbon (batch),902739807,2155961086,0,40187,397503,2.0,10.0,0.09999999999999999,list:batch,23365.09,22507.49
@@ -194,16 +194,16 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,google/gemini-4-hydrogen-20261112,standard,Google: Gemini 4 Hydrogen,2902083228030,104291323689,0,503870183639,67858808,1.5,7.5,0.075,list,5135309.77,3067575.47
 2026-12-20,month,google/gemini-4-neon-20261118,batch,Google: Gemini 4 Neon (batch),2128261793,1830420929,0,227671367,459362,1.5,7.5,0.075,list:batch,16920.55,15404.16
 2026-12-20,month,google/gemini-4-neon-20261118,standard,Google: Gemini 4 Neon,13280499449075,230609740281,0,1346305255773,124192100,3.0,15.0,0.15,list,43300644.45,24375932.74
-2026-12-20,month,google/gemini-decision-1-20261111,standard,google/gemini-decision-1-20261111,609374314757,0,0,24945177848,191202726,,,,avg (unlisted),340105.26,195275.05
-2026-12-20,month,google/gemini-decision-2-20261215,standard,google/gemini-decision-2-20261215,92916166181,0,0,6755868598,37104168,,,,avg (unlisted),51858.56,29775.15
+2026-12-20,month,google/gemini-decision-1-20261111,standard,google/gemini-decision-1-20261111,609374314757,0,0,24945177848,191202726,,,,avg (unlisted),340100.28,195270.08
+2026-12-20,month,google/gemini-decision-2-20261215,standard,google/gemini-decision-2-20261215,92916166181,0,0,6755868598,37104168,,,,avg (unlisted),51857.81,29774.39
 2026-12-20,month,google/gemini-embedding-001,batch,google/gemini-embedding-001,117382,0,0,0,1988,,,,avg (unlisted),0.07,0.04
-2026-12-20,month,google/gemini-embedding-001,standard,google/gemini-embedding-001,86674440515,0,0,46705147875,214176861,,,,avg (unlisted),48374.92,27774.97
-2026-12-20,month,google/gemini-embedding-2,batch,google/gemini-embedding-2,748465831,0,0,0,4388319,,,,avg (unlisted),417.74,239.85
-2026-12-20,month,google/gemini-embedding-2,standard,google/gemini-embedding-2,104896471754,0,0,23514094481,262120626,,,,avg (unlisted),58545.04,33614.26
-2026-12-20,month,google/gemini-embedding-2-preview,standard,google/gemini-embedding-2-preview,10620678786,0,0,10864028,14249786,,,,avg (unlisted),5927.64,3403.41
+2026-12-20,month,google/gemini-embedding-001,standard,google/gemini-embedding-001,86674440515,0,0,46705147875,214176861,,,,avg (unlisted),48374.21,27774.27
+2026-12-20,month,google/gemini-embedding-2,batch,google/gemini-embedding-2,748465831,0,0,0,4388319,,,,avg (unlisted),417.73,239.84
+2026-12-20,month,google/gemini-embedding-2,standard,google/gemini-embedding-2,104896471754,0,0,23514094481,262120626,,,,avg (unlisted),58544.18,33613.4
+2026-12-20,month,google/gemini-embedding-2-preview,standard,google/gemini-embedding-2-preview,10620678786,0,0,10864028,14249786,,,,avg (unlisted),5927.55,3403.33
 2026-12-20,month,google/gemini-helium-20261218,batch,Google: Gemini Helium (batch),123818732,47691993,0,52201378,53140,0.75,3.75,0.0375,list:batch,271.71,227.6
 2026-12-20,month,google/gemini-helium-20261218,standard,Google: Gemini Helium,53236435291,1967470255,0,6013167512,1292162,1.5,7.5,0.075,list,94610.68,56679.72
-2026-12-20,month,google/gemini-live-1,standard,google/gemini-live-1,198601375,5469182,0,594369,7121,,,,avg (unlisted),113.9,65.39
+2026-12-20,month,google/gemini-live-1,standard,google/gemini-live-1,198601375,5469182,0,594369,7121,,,,avg (unlisted),113.89,65.39
 2026-12-20,month,google/gemini-live-duplex-1,standard,google/gemini-live-duplex-1,8917815,271325,0,23307,1045,,,,avg (unlisted),5.13,2.94
 2026-12-20,month,google/gemini-nano-banana-2.1-20261006,batch,Google: Nano Banana 2.1 (batch),5522301,22767470,0,0,7723,0.75,3.75,0.075,list:batch,89.52,87.66
 2026-12-20,month,google/gemini-nano-banana-2.1-20261006,standard,Google: Nano Banana 2.1,11955404588,11065500846,0,1363468795,5252310,1.5,7.5,1.5,list,100924.36,100924.36
@@ -226,15 +226,15 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,google/lyria-4-20261215,standard,Google: Lyria 4,5461390,11725497,0,31911,18486,0.0,0.0,0.0,list,0.0,0.0
 2026-12-20,month,gryphe/mythomax-l2-13b,standard,MythoMax 13B,1722497518,226119683,0,10936794,1361946,0.08,0.11,0.08,list,162.67,162.67
 2026-12-20,month,hexgrad/kokoro-82m,standard,hexgrad/kokoro-82m,182739106,0,0,14909,5219527,,,,avg (unlisted),101.99,58.56
-2026-12-20,month,heygen/heygen-decision-1-20261112,standard,heygen/heygen-decision-1-20261112,12778955546,0,0,0,1741461,,,,avg (unlisted),7132.22,4095.04
-2026-12-20,month,heygen/heygen-decision-1-turbo-20261112,standard,heygen/heygen-decision-1-turbo-20261112,5347774458,0,0,0,1519988,,,,avg (unlisted),2984.71,1713.7
+2026-12-20,month,heygen/heygen-decision-1-20261112,standard,heygen/heygen-decision-1-20261112,12778955546,0,0,0,1741461,,,,avg (unlisted),7132.11,4094.93
+2026-12-20,month,heygen/heygen-decision-1-turbo-20261112,standard,heygen/heygen-decision-1-turbo-20261112,5347774458,0,0,0,1519988,,,,avg (unlisted),2984.67,1713.66
 2026-12-20,month,heygen/heygen-voice-1-20261009,standard,heygen/heygen-voice-1-20261009,4368979,0,0,0,99639,,,,avg (unlisted),2.44,1.4
 2026-12-20,month,heygen/heygen-voice-1-turbo-20261009,free,heygen/heygen-voice-1-turbo-20261009,146192550,0,0,0,874999,0,0,0,free,0.0,0.0
 2026-12-20,month,heygen/heygen-voice-1-turbo-20261009,standard,heygen/heygen-voice-1-turbo-20261009,71963236,0,0,0,1598198,,,,avg (unlisted),40.16,23.06
 2026-12-20,month,ibm-granite/granite-4.2-8b-20260831,standard,IBM: Granite 4.2 8B,23744041730,3148033862,0,14418353,5423346,0.06,0.15,0.015,list,1896.85,1362.61
 2026-12-20,month,inclusionai/ling-3.0-flash-20260723,standard,inclusionAI: Ling 3.0 Flash,472597829800,33462187093,0,2830612417,72628283,0.020999999999999998,0.063,0.004200000000000001,list,12032.67,8062.85
-2026-12-20,month,inclusionai/ling-3.0-flash-vl-20260910,standard,inclusionai/ling-3.0-flash-vl-20260910,10958614978,1682069880,0,24388755,2687547,,,,avg (unlisted),7055.05,4050.73
-2026-12-20,month,inclusionai/ling-3.0-tiny-20260806,standard,inclusionai/ling-3.0-tiny-20260806,1117047453,135928632,0,0,195211,,,,avg (unlisted),699.31,401.52
+2026-12-20,month,inclusionai/ling-3.0-flash-vl-20260910,standard,inclusionai/ling-3.0-flash-vl-20260910,10958614978,1682069880,0,24388755,2687547,,,,avg (unlisted),7054.94,4050.63
+2026-12-20,month,inclusionai/ling-3.0-tiny-20260806,standard,inclusionai/ling-3.0-tiny-20260806,1117047453,135928632,0,0,195211,,,,avg (unlisted),699.3,401.51
 2026-12-20,month,inclusionai/ling-3.1-flash-20261002,standard,inclusionAI: Ling 3.1 Flash,248623379832,21595257343,0,981286990,3992605,0.075,0.22499999999999998,0.015,list,23505.69,16046.98
 2026-12-20,month,inclusionai/ling-3.2-air-20261125,standard,inclusionAI: Ling 3.2 Air,1617032750,479808795,0,0,163396,0.5,1.0,0.049999999999999996,list,1288.33,924.49
 2026-12-20,month,inclusionai/ling-3.2-flash-20261113,free,inclusionAI: Ling 3.2 Flash,43305676001,1345045866,0,0,1010250,0,0,0,free,0.0,0.0
@@ -242,31 +242,31 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,inclusionai/lingsante-3.1-air-vl-20261126,standard,inclusionAI: LingSante 3.1 Air VL,6721857550,1287931193,0,3517547,1032661,0.12,0.36,0.024,list,1270.28,947.63
 2026-12-20,month,inference-net/schematron-v2-small-20260902,standard,Inference.net: Schematron V2 Small,258028371,49788816,0,0,85647,0.049999999999999996,0.22999999999999998,0.049999999999999996,list,24.35,24.35
 2026-12-20,month,inference-net/schematron-v2-turbo-20260902,standard,Inference.net: Schematron V2 Turbo,3883246253,62808644,0,0,211292,0.03,0.15,0.03,list,125.92,125.92
-2026-12-20,month,intfloat/e5-base-v2-20251117,standard,intfloat/e5-base-v2-20251117,37402264,0,0,0,50280,,,,avg (unlisted),20.88,11.99
-2026-12-20,month,intfloat/e5-large-v2-20251117,standard,intfloat/e5-large-v2-20251117,917863076,0,0,0,83062,,,,avg (unlisted),512.28,294.13
-2026-12-20,month,intfloat/multilingual-e5-large-20251117,standard,intfloat/multilingual-e5-large-20251117,11140509821,0,0,0,3046676,,,,avg (unlisted),6217.76,3570.0
-2026-12-20,month,jaredpalmer/kev-4b-20260924,standard,jaredpalmer/kev-4b-20260924,2388970765,646093238,0,0,2464036,,,,avg (unlisted),1693.94,972.59
+2026-12-20,month,intfloat/e5-base-v2-20251117,standard,intfloat/e5-base-v2-20251117,37402264,0,0,0,50280,,,,avg (unlisted),20.87,11.99
+2026-12-20,month,intfloat/e5-large-v2-20251117,standard,intfloat/e5-large-v2-20251117,917863076,0,0,0,83062,,,,avg (unlisted),512.27,294.12
+2026-12-20,month,intfloat/multilingual-e5-large-20251117,standard,intfloat/multilingual-e5-large-20251117,11140509821,0,0,0,3046676,,,,avg (unlisted),6217.67,3569.9
+2026-12-20,month,jaredpalmer/kev-4b-20260924,standard,jaredpalmer/kev-4b-20260924,2388970765,646093238,0,0,2464036,,,,avg (unlisted),1693.91,972.57
 2026-12-20,month,juice/juice-1-20261215,standard,MagicPath: Juice 1,10805235,266790918,0,0,8478,3.1999999999999997,17.6,3.1999999999999997,list,4730.1,4730.1
-2026-12-20,month,krea/k3-edit-20260914,standard,krea/k3-edit-20260914,17767569,288475800,0,0,69096,,,,avg (unlisted),170.92,98.14
+2026-12-20,month,krea/k3-edit-20260914,standard,krea/k3-edit-20260914,17767569,288475800,0,0,69096,,,,avg (unlisted),170.92,98.13
 2026-12-20,month,krea/krea-2-large-20260720,standard,krea/krea-2-large-20260720,3413328,52154100,0,0,12492,,,,avg (unlisted),31.01,17.81
 2026-12-20,month,krea/krea-2-medium-20260720,standard,krea/krea-2-medium-20260720,1852554,36097050,0,0,8646,,,,avg (unlisted),21.18,12.16
 2026-12-20,month,krea/krea-2-medium-turbo-20260720,standard,krea/krea-2-medium-turbo-20260720,8185109,177550225,0,0,42527,,,,avg (unlisted),103.66,59.52
 2026-12-20,month,kt/midm-k-3.0-pro,standard,KT: Mi:dm K 3.0 Pro,4594372913,893168941,0,0,837796,0.19999999999999998,0.7999999999999999,0.04,list,1633.41,1265.86
 2026-12-20,month,langchain/raven-1-20261208,free,langchain/raven-1-20261208,24913772901,0,0,0,3374877,0,0,0,free,0.0,0.0
-2026-12-20,month,langchain/raven-1-20261208,standard,langchain/raven-1-20261208,756801293,0,0,0,57247,,,,avg (unlisted),422.39,242.52
-2026-12-20,month,levanto/sage2-20261209,standard,levanto/sage2-20261209,370810685,1837135,0,0,198162,,,,avg (unlisted),207.98,119.42
-2026-12-20,month,liquid/d1-20260930,standard,liquid/d1-20260930,1619743608,0,0,0,1070378,,,,avg (unlisted),904.01,519.05
-2026-12-20,month,liquid/d1-ultra-20261015,standard,liquid/d1-ultra-20261015,2535925075236,0,0,0,318195386,,,,avg (unlisted),1415355.78,812641.58
-2026-12-20,month,liquid/d1.1-20261027,standard,liquid/d1.1-20261027,15713619883,0,0,0,24861240,,,,avg (unlisted),8770.12,5035.46
-2026-12-20,month,liquid/d1.2-20261116,standard,liquid/d1.2-20261116,231314153696,0,0,0,185171505,,,,avg (unlisted),129101.54,74125.02
-2026-12-20,month,liquid/d1.2-ultra-20261116,standard,liquid/d1.2-ultra-20261116,159872748180,0,0,0,68380150,,,,avg (unlisted),89228.51,51231.5
-2026-12-20,month,liquid/d1.3-20261210,standard,liquid/d1.3-20261210,11662677734,0,0,0,5371812,,,,avg (unlisted),6509.2,3737.33
-2026-12-20,month,liquid/d1.3-ultra-20261130,standard,liquid/d1.3-ultra-20261130,158790932868,0,0,0,83657749,,,,avg (unlisted),88624.73,50884.83
+2026-12-20,month,langchain/raven-1-20261208,standard,langchain/raven-1-20261208,756801293,0,0,0,57247,,,,avg (unlisted),422.38,242.51
+2026-12-20,month,levanto/sage2-20261209,standard,levanto/sage2-20261209,370810685,1837135,0,0,198162,,,,avg (unlisted),207.98,119.41
+2026-12-20,month,liquid/d1-20260930,standard,liquid/d1-20260930,1619743608,0,0,0,1070378,,,,avg (unlisted),904.0,519.04
+2026-12-20,month,liquid/d1-ultra-20261015,standard,liquid/d1-ultra-20261015,2535925075236,0,0,0,318195386,,,,avg (unlisted),1415335.07,812620.87
+2026-12-20,month,liquid/d1.1-20261027,standard,liquid/d1.1-20261027,15713619883,0,0,0,24861240,,,,avg (unlisted),8769.99,5035.33
+2026-12-20,month,liquid/d1.2-20261116,standard,liquid/d1.2-20261116,231314153696,0,0,0,185171505,,,,avg (unlisted),129099.65,74123.13
+2026-12-20,month,liquid/d1.2-ultra-20261116,standard,liquid/d1.2-ultra-20261116,159872748180,0,0,0,68380150,,,,avg (unlisted),89227.21,51230.19
+2026-12-20,month,liquid/d1.3-20261210,standard,liquid/d1.3-20261210,11662677734,0,0,0,5371812,,,,avg (unlisted),6509.1,3737.23
+2026-12-20,month,liquid/d1.3-ultra-20261130,standard,liquid/d1.3-ultra-20261130,158790932868,0,0,0,83657749,,,,avg (unlisted),88623.43,50883.53
 2026-12-20,month,liquid/lfm-2.5-24b-a2b-20261012,standard,LiquidAI: LFM2.5-24B-A2B,2134459087,468294808,0,0,325432,0.049999999999999996,0.7,0.024999999999999998,list,434.53,407.85
 2026-12-20,month,liquid/lfm-3-1.7b-20261106,free,LiquidAI: LFM3-1.7B (free),241063045163,14176942210,0,0,8964788,0,0,0,free,0.0,0.0
 2026-12-20,month,liquid/lfm-3-1.7b-20261106,standard,LiquidAI: LFM3-1.7B,10224412761,1640862264,0,0,1353995,0.08,0.19999999999999998,0.02,list,1146.13,839.39
 2026-12-20,month,mancer/weaver,standard,mancer/weaver,21986162,4738744,0,0,20221,,,,avg (unlisted),14.92,8.56
-2026-12-20,month,meituan/longcat-2.0-20260720,standard,meituan/longcat-2.0-20260720,911173451,18545345,0,0,29727,,,,avg (unlisted),518.9,297.93
+2026-12-20,month,meituan/longcat-2.0-20260720,standard,meituan/longcat-2.0-20260720,911173451,18545345,0,0,29727,,,,avg (unlisted),518.89,297.92
 2026-12-20,month,meta-llama/llama-3.1-70b-instruct,standard,Meta: Llama 3.1 70B Instruct,3277355326,359635989,0,377333,4744011,0.72,0.72,0.72,list,2618.63,2618.63
 2026-12-20,month,meta-llama/llama-3.1-8b-instruct,standard,Meta: Llama 3.1 8B Instruct,110125636661,22606141851,0,10215978212,145076505,0.049999999999999996,0.08,0.024999999999999998,list,7314.77,5938.2
 2026-12-20,month,meta-llama/llama-3.2-3b-instruct,standard,Meta: Llama 3.2 3B Instruct,1871938624,313201846,0,0,3106229,0.049999999999999996,0.33,0.049999999999999996,list,196.95,196.95
@@ -280,8 +280,8 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,meta/muse-glimmer-1.5-20261218,standard,Meta: Muse Glimmer 1.5,8763964368,669278651,0,1936,392528,0.3,1.2,0.04,list,3432.32,2293.01
 2026-12-20,month,meta/muse-glimmer-30b-20260810,batch,Meta: Muse Glimmer 30B (batch),11641121,16565570,0,0,14443,0.24,0.96,0.032,list:batch,18.7,17.49
 2026-12-20,month,meta/muse-glimmer-30b-20260810,standard,Meta: Muse Glimmer 30B,52043890084,3316640134,0,6598634,5322190,0.3,1.2,0.04,list,19593.14,12827.43
-2026-12-20,month,meta/muse-image-1.0-eval-20260824,standard,meta/muse-image-1.0-eval-20260824,1010467117,4278082385,0,116520940,2698211,,,,avg (unlisted),2951.66,1694.72
-2026-12-20,month,meta/muse-image-2-20261216,standard,meta/muse-image-2-20261216,88296548,2147739188,0,10807362,203198,,,,avg (unlisted),1247.98,716.54
+2026-12-20,month,meta/muse-image-1.0-eval-20260824,standard,meta/muse-image-1.0-eval-20260824,1010467117,4278082385,0,116520940,2698211,,,,avg (unlisted),2951.61,1694.68
+2026-12-20,month,meta/muse-image-2-20261216,standard,meta/muse-image-2-20261216,88296548,2147739188,0,10807362,203198,,,,avg (unlisted),1247.96,716.52
 2026-12-20,month,meta/muse-spark-1.1-20260709,standard,Meta: Muse Spark 1.1,9319565575,257396065,0,2931382,381447,1.25,4.25,0.15,list,12743.39,7617.63
 2026-12-20,month,meta/muse-spark-1.2-20260805,standard,Meta: Muse Spark 1.2,12549860329,1318958537,0,9090596,790219,1.25,4.25,0.15,list,21292.9,14390.48
 2026-12-20,month,meta/muse-spark-1.3-20260902,standard,Meta: Muse Spark 1.3,253454298359,16301920292,0,7471626386,17908450,1.25,4.25,0.15,list,386101.03,246701.17
@@ -293,13 +293,13 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,microsoft/mai-image-2.6-20260904,standard,microsoft/mai-image-2.6-20260904,83140988,77481778,0,0,74621,,,,avg (unlisted),89.65,51.47
 2026-12-20,month,microsoft/mai-image-2.6-flash-20260904,standard,microsoft/mai-image-2.6-flash-20260904,47745726,73664693,0,12634,77243,,,,avg (unlisted),67.76,38.91
 2026-12-20,month,microsoft/mai-image-2.7-20261117,standard,microsoft/mai-image-2.7-20261117,222872046,241417375,0,0,226218,,,,avg (unlisted),259.13,148.78
-2026-12-20,month,microsoft/mai-image-2.7-flash-20261117,standard,microsoft/mai-image-2.7-flash-20261117,506515328,492007273,0,0,464163,,,,avg (unlisted),557.3,319.98
+2026-12-20,month,microsoft/mai-image-2.7-flash-20261117,standard,microsoft/mai-image-2.7-flash-20261117,506515328,492007273,0,0,464163,,,,avg (unlisted),557.29,319.97
 2026-12-20,month,microsoft/mai-voice-2,standard,microsoft/mai-voice-2,12406190,0,0,0,207756,,,,avg (unlisted),6.92,3.98
 2026-12-20,month,microsoft/mai-voice-2-flash-20260723,standard,microsoft/mai-voice-2-flash-20260723,3172333,0,0,0,126270,,,,avg (unlisted),1.77,1.02
 2026-12-20,month,microsoft/mai-voice-2.1-20261001,standard,microsoft/mai-voice-2.1-20261001,21794424,0,0,0,651045,,,,avg (unlisted),12.16,6.98
 2026-12-20,month,microsoft/mai-voice-2.1-flash-20261001,standard,microsoft/mai-voice-2.1-flash-20261001,21889745,0,0,0,1284806,,,,avg (unlisted),12.22,7.01
-2026-12-20,month,microsoft/microsoft-decision-1-20261009,standard,microsoft/microsoft-decision-1-20261009,122791472355,98978506,0,66276908,26310913,,,,avg (unlisted),68587.87,39380.46
-2026-12-20,month,microsoft/microsoft-decision-1.1-20261117,standard,microsoft/microsoft-decision-1.1-20261117,187816885553,467013570,0,25438883641,164500789,,,,avg (unlisted),105085.4,60335.9
+2026-12-20,month,microsoft/microsoft-decision-1-20261009,standard,microsoft/microsoft-decision-1-20261009,122791472355,98978506,0,66276908,26310913,,,,avg (unlisted),68586.87,39379.45
+2026-12-20,month,microsoft/microsoft-decision-1.1-20261117,standard,microsoft/microsoft-decision-1.1-20261117,187816885553,467013570,0,25438883641,164500789,,,,avg (unlisted),105083.86,60334.36
 2026-12-20,month,microsoft/phi-4,standard,Microsoft: Phi 4,4684935038,763173543,0,636190,3831613,0.07,0.14,0.07,list,434.79,434.79
 2026-12-20,month,microsoft/realtime-flash-1-20261211,standard,microsoft/realtime-flash-1-20261211,5790681,196921,0,0,830,,,,avg (unlisted),3.34,1.92
 2026-12-20,month,minimax/minimax-h3-image-20261110,standard,minimax/minimax-h3-image-20261110,383265735,338011805,0,32704444,50602,,,,avg (unlisted),402.56,231.13
@@ -314,17 +314,17 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,minimax/speech-2.8-turbo-20260716,standard,minimax/speech-2.8-turbo-20260716,557751,0,0,14721,30870,,,,avg (unlisted),0.31,0.18
 2026-12-20,month,mistralai/codestral-2508,batch,Mistral: Codestral 2508 (batch),5841,29076,0,0,21,0.15,0.44999999999999996,0.015,list:batch,0.01,0.01
 2026-12-20,month,mistralai/codestral-2508,standard,Mistral: Codestral 2508,5604995499,105759304,0,15841176,558945,0.3,0.8999999999999999,0.03,list,1776.68,1020.01
-2026-12-20,month,mistralai/codestral-embed-2505,standard,mistralai/codestral-embed-2505,1780516251,0,0,9994138,599657,,,,avg (unlisted),993.75,570.57
-2026-12-20,month,mistralai/devstral-2512,standard,mistralai/devstral-2512,4758673593,59455752,0,85504900,208202,,,,avg (unlisted),2689.1,1543.98
+2026-12-20,month,mistralai/codestral-embed-2505,standard,mistralai/codestral-embed-2505,1780516251,0,0,9994138,599657,,,,avg (unlisted),993.73,570.55
+2026-12-20,month,mistralai/devstral-2512,standard,mistralai/devstral-2512,4758673593,59455752,0,85504900,208202,,,,avg (unlisted),2689.07,1543.94
 2026-12-20,month,mistralai/ministral-14b-2512,standard,Mistral: Ministral 3 14B 2512,11893003908,4266708412,0,50419696,6265619,0.19999999999999998,0.19999999999999998,0.02,list,3231.94,2161.57
 2026-12-20,month,mistralai/ministral-3b-2512,standard,Mistral: Ministral 3 3B 2512,25518881214,1808261359,0,556729441,17391166,0.09999999999999999,0.09999999999999999,0.01,list,2732.71,1584.36
 2026-12-20,month,mistralai/ministral-8b-2512,batch,Mistral: Ministral 3 8B 2512 (batch),116737730,5742778,0,0,44168,0.075,0.075,0.0075,list:batch,9.19,5.25
 2026-12-20,month,mistralai/ministral-8b-2512,standard,Mistral: Ministral 3 8B 2512,21988307332,1672418633,0,74801037,11451704,0.15,0.15,0.015,list,3549.11,2064.9
 2026-12-20,month,mistralai/mistral-5-flash-20261217,standard,Mistral: Mistral 5 Flash,568864403455,10104189456,0,4593362501,9638826,0.08399999999999999,0.24,0.01,list,50209.62,29161.63
 2026-12-20,month,mistralai/mistral-5-nano-20261217,standard,Mistral: Mistral 5 Nano,579572299589,9291221533,0,313624190,9154979,0.041999999999999996,0.12,0.005,list,25456.98,14734.9
-2026-12-20,month,mistralai/mistral-embed-2312,standard,mistralai/mistral-embed-2312,12325028747,0,0,683398697,4312404,,,,avg (unlisted),6878.87,3949.58
-2026-12-20,month,mistralai/mistral-large,standard,mistralai/mistral-large,537145835,195781597,0,10091465,123548,,,,avg (unlisted),409.06,234.87
-2026-12-20,month,mistralai/mistral-large-2407,standard,mistralai/mistral-large-2407,568089141,208388619,0,7252440,102424,,,,avg (unlisted),433.37,248.82
+2026-12-20,month,mistralai/mistral-embed-2312,standard,mistralai/mistral-embed-2312,12325028747,0,0,683398697,4312404,,,,avg (unlisted),6878.77,3949.48
+2026-12-20,month,mistralai/mistral-large,standard,mistralai/mistral-large,537145835,195781597,0,10091465,123548,,,,avg (unlisted),409.06,234.86
+2026-12-20,month,mistralai/mistral-large-2407,standard,mistralai/mistral-large-2407,568089141,208388619,0,7252440,102424,,,,avg (unlisted),433.36,248.82
 2026-12-20,month,mistralai/mistral-large-2512,batch,Mistral: Mistral Large 3 2512 (batch),588923350,77251642,0,0,491145,0.25,0.75,0.024999999999999998,list:batch,205.17,138.92
 2026-12-20,month,mistralai/mistral-large-2512,standard,Mistral: Mistral Large 3 2512,15469783765,1601856779,0,1652525019,6685676,0.5,1.5,0.049999999999999996,list,10137.68,6656.98
 2026-12-20,month,mistralai/mistral-large-4-0-20261006,standard,Mistral: Mistral Large 4,605293672890,22215386748,0,130708387774,16754423,0.7,2.0999999999999996,0.07,list,470357.88,279690.38
@@ -337,7 +337,7 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,mistralai/mistral-small-2603,standard,Mistral: Mistral Small 4,72872798911,7157072208,0,7645019739,23805687,0.15,0.6,0.015,list,15225.16,10306.25
 2026-12-20,month,mistralai/mistral-small-3.1-24b-instruct-2503,standard,Mistral: Mistral Small 3.1 24B,1044604624,151333640,0,105313119,949265,0.351,0.5549999999999999,0.351,list,450.65,450.65
 2026-12-20,month,mistralai/mistral-small-3.2-24b-instruct-2506,standard,Mistral: Mistral Small 3.2 24B,88248898148,5785534012,0,580013033,45758011,0.075,0.19999999999999998,0.075,list,7775.77,7775.77
-2026-12-20,month,mistralai/mixtral-8x22b-instruct,standard,mistralai/mixtral-8x22b-instruct,496408052,118740567,0,7365084,171057,,,,avg (unlisted),343.33,197.13
+2026-12-20,month,mistralai/mixtral-8x22b-instruct,standard,mistralai/mixtral-8x22b-instruct,496408052,118740567,0,7365084,171057,,,,avg (unlisted),343.32,197.12
 2026-12-20,month,mistralai/pixtral-large-2502,standard,Mistral: Pixtral Large 2502,248624226,24303797,0,603012,138064,2.0,6.0,2.0,list,643.07,643.07
 2026-12-20,month,mistralai/voxtral-mini-transcribe-2602,standard,mistralai/voxtral-mini-transcribe-2602,30783679,153604233,0,183739,2092114,,,,avg (unlisted),102.91,59.09
 2026-12-20,month,mistralai/voxtral-mini-transcribe-3-0-20261020,batch,mistralai/voxtral-mini-transcribe-3-0-20261020,95,74954,0,0,14,,,,avg (unlisted),0.04,0.02
@@ -349,9 +349,9 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,mistralai/voxtral-small-transcribe-3-0-20261020,standard,mistralai/voxtral-small-transcribe-3-0-20261020,43810535,237385626,0,32357,3502804,,,,avg (unlisted),156.94,90.11
 2026-12-20,month,moondream/moondream3-preview-20261013,standard,moondream/moondream3-preview-20261013,8866287,1998048,0,0,20328,,,,avg (unlisted),6.06,3.48
 2026-12-20,month,moondream/moondream3.1-9b-a2b-20261013,standard,moondream/moondream3.1-9b-a2b-20261013,39457907,8225566,0,0,46017,,,,avg (unlisted),26.61,15.28
-2026-12-20,month,moonshotai/kimi-k2,standard,moonshotai/kimi-k2,9288933104,67940808,0,33,348946,,,,avg (unlisted),5222.28,2998.43
-2026-12-20,month,moonshotai/kimi-k2-0905,standard,moonshotai/kimi-k2-0905,3967957008,149602527,0,1283115,847422,,,,avg (unlisted),2298.1,1319.48
-2026-12-20,month,moonshotai/kimi-k2-thinking-20251106,standard,moonshotai/kimi-k2-thinking-20251106,382402793,58101307,0,1453803,39717,,,,avg (unlisted),245.86,141.16
+2026-12-20,month,moonshotai/kimi-k2,standard,moonshotai/kimi-k2,9288933104,67940808,0,33,348946,,,,avg (unlisted),5222.2,2998.35
+2026-12-20,month,moonshotai/kimi-k2-0905,standard,moonshotai/kimi-k2-0905,3967957008,149602527,0,1283115,847422,,,,avg (unlisted),2298.07,1319.45
+2026-12-20,month,moonshotai/kimi-k2-thinking-20251106,standard,moonshotai/kimi-k2-thinking-20251106,382402793,58101307,0,1453803,39717,,,,avg (unlisted),245.85,141.16
 2026-12-20,month,moonshotai/kimi-k2.5-0127,standard,MoonshotAI: Kimi K2.5,81416506341,6200120723,0,501063571,9030001,0.5,2.5,0.15,list,56208.55,41960.67
 2026-12-20,month,moonshotai/kimi-k2.6-20260420,standard,MoonshotAI: Kimi K2.6,392022581967,22121462316,0,66459281497,26507682,0.65,3.41,0.15,list,330248.86,232243.22
 2026-12-20,month,moonshotai/kimi-k2.7-code-20260612,standard,MoonshotAI: Kimi K2.7 Code,210741770768,4985599757,0,230798345,6956294,0.63,3.5,0.15,list,150216.91,99638.89
@@ -365,17 +365,17 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,morph/morph-v3-large,batch,Morph: Morph V3 Large (batch),14644,232643,0,0,17,0.44999999999999996,0.95,0.44999999999999996,list:batch,0.23,0.23
 2026-12-20,month,morph/morph-v3-large,standard,Morph: Morph V3 Large,56835715,54380258,0,0,25254,0.8999999999999999,1.9,0.8999999999999999,list,154.47,154.47
 2026-12-20,month,morph/prism-20261205,standard,morph/prism-20261205,61524954,0,0,0,193304,,,,avg (unlisted),34.34,19.72
-2026-12-20,month,morph/reflex-20261103,standard,morph/reflex-20261103,4961758420,0,0,0,3424455,,,,avg (unlisted),2769.27,1590.0
+2026-12-20,month,morph/reflex-20261103,standard,morph/reflex-20261103,4961758420,0,0,0,3424455,,,,avg (unlisted),2769.23,1589.96
 2026-12-20,month,motif-technologies/motif-3,standard,Motif Technologies: Motif 3,9718501767,951544913,0,0,764351,0.3,1.2,0.06,list,4057.4,2891.18
-2026-12-20,month,nace-ai/drex-max-20261016,standard,nace-ai/drex-max-20261016,36439489513,12427333886,0,224881383,37847261,,,,avg (unlisted),27273.65,15659.46
-2026-12-20,month,nace-ai/drex-max-finance-20261110,standard,nace-ai/drex-max-finance-20261110,6302477118,1806946052,0,183468212,2655850,,,,avg (unlisted),4526.05,2598.68
-2026-12-20,month,nace-ai/drex-max-v2-20261214,standard,nace-ai/drex-max-v2-20261214,7268491926,1850190353,0,2363892,4561146,,,,avg (unlisted),5089.34,2922.1
-2026-12-20,month,nace-ai/drex-v1.5-20261009,standard,nace-ai/drex-v1.5-20261009,11091028479,2607970824,0,173146878,26289897,,,,avg (unlisted),7645.71,4389.87
-2026-12-20,month,nace-ai/drex-v2.0-20261009,standard,nace-ai/drex-v2.0-20261009,10108831873,2432908266,0,1634175679,15642584,,,,avg (unlisted),6999.82,4019.02
+2026-12-20,month,nace-ai/drex-max-20261016,standard,nace-ai/drex-max-20261016,36439489513,12427333886,0,224881383,37847261,,,,avg (unlisted),27273.25,15659.06
+2026-12-20,month,nace-ai/drex-max-finance-20261110,standard,nace-ai/drex-max-finance-20261110,6302477118,1806946052,0,183468212,2655850,,,,avg (unlisted),4525.98,2598.61
+2026-12-20,month,nace-ai/drex-max-v2-20261214,standard,nace-ai/drex-max-v2-20261214,7268491926,1850190353,0,2363892,4561146,,,,avg (unlisted),5089.26,2922.02
+2026-12-20,month,nace-ai/drex-v1.5-20261009,standard,nace-ai/drex-v1.5-20261009,11091028479,2607970824,0,173146878,26289897,,,,avg (unlisted),7645.6,4389.76
+2026-12-20,month,nace-ai/drex-v2.0-20261009,standard,nace-ai/drex-v2.0-20261009,10108831873,2432908266,0,1634175679,15642584,,,,avg (unlisted),6999.72,4018.92
 2026-12-20,month,nex-agi/nex-ic-20261217,standard,Nex AGI: Nex-IC,43089854,11468315,0,0,26160,0.6,2.4,0.012,list,53.38,40.71
-2026-12-20,month,nex-agi/nex-n2.5-mini-20260908,standard,nex-agi/nex-n2.5-mini-20260908,3415569196,9146309272,0,0,1007289,,,,avg (unlisted),7011.06,4025.48
-2026-12-20,month,nex-agi/nex-n2.5-pro-20260907,standard,nex-agi/nex-n2.5-pro-20260907,519614198,38346558,0,0,65787,,,,avg (unlisted),311.41,178.8
-2026-12-20,month,nex-agi/nex-n2.6-20261110,standard,nex-agi/nex-n2.6-20261110,6762219744,216216256,0,0,201388,,,,avg (unlisted),3894.82,2236.25
+2026-12-20,month,nex-agi/nex-n2.5-mini-20260908,standard,nex-agi/nex-n2.5-mini-20260908,3415569196,9146309272,0,0,1007289,,,,avg (unlisted),7010.96,4025.37
+2026-12-20,month,nex-agi/nex-n2.5-pro-20260907,standard,nex-agi/nex-n2.5-pro-20260907,519614198,38346558,0,0,65787,,,,avg (unlisted),311.41,178.79
+2026-12-20,month,nex-agi/nex-n2.6-20261110,standard,nex-agi/nex-n2.6-20261110,6762219744,216216256,0,0,201388,,,,avg (unlisted),3894.76,2236.19
 2026-12-20,month,nousresearch/hermes-4-405b,standard,Nous: Hermes 4 405B,6527087039,390625820,0,2981436,1871822,1.0,3.0,0.19999999999999998,list,7698.96,5088.13
 2026-12-20,month,nvidia/nemotron-3-embed-1b-20260716,free,nvidia/nemotron-3-embed-1b-20260716,212251866,0,0,55403504,95485,0,0,0,free,0.0,0.0
 2026-12-20,month,nvidia/nemotron-3-nano-30b-a3b,standard,NVIDIA: Nemotron 3 Nano 30B A3B,20080166313,3293697431,0,665,2610501,0.06,0.24,0.012,list,1995.3,1513.37
@@ -386,14 +386,14 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,nvidia/nemotron-3-ultra-550b-a55b-20260604,standard,NVIDIA: Nemotron 3 Ultra,273405415949,6438661930,0,8493996821,13077042,0.3,1.2,0.06,list,89748.02,56939.37
 2026-12-20,month,nvidia/nemotron-3.5-content-safety-20260604,standard,nvidia/nemotron-3.5-content-safety-20260604,186453981,21308829,0,29730276,311368,,,,avg (unlisted),115.96,66.58
 2026-12-20,month,nvidia/nemotron-3.5-decision-8b-20261208,free,nvidia/nemotron-3.5-decision-8b-20261208,428277864,112284,0,40682568,100158,0,0,0,free,0.0,0.0
-2026-12-20,month,nvidia/nemotron-3.5-decision-8b-20261208,standard,nvidia/nemotron-3.5-decision-8b-20261208,7905438436,5120291,0,11275000,1723636,,,,avg (unlisted),4415.06,2534.95
+2026-12-20,month,nvidia/nemotron-3.5-decision-8b-20261208,standard,nvidia/nemotron-3.5-decision-8b-20261208,7905438436,5120291,0,11275000,1723636,,,,avg (unlisted),4414.99,2534.89
 2026-12-20,month,nvidia/nemotron-3.5-embed-1b-20261021,free,nvidia/nemotron-3.5-embed-1b-20261021,4554277829,0,0,1240842365,932931,0,0,0,free,0.0,0.0
-2026-12-20,month,nvidia/nemotron-3.5-embed-1b-20261021,standard,nvidia/nemotron-3.5-embed-1b-20261021,739664101,0,0,0,230628,,,,avg (unlisted),412.82,237.03
+2026-12-20,month,nvidia/nemotron-3.5-embed-1b-20261021,standard,nvidia/nemotron-3.5-embed-1b-20261021,739664101,0,0,0,230628,,,,avg (unlisted),412.82,237.02
 2026-12-20,month,nvidia/nemotron-3.5-embed-8b-20261021,free,nvidia/nemotron-3.5-embed-8b-20261021,4945274171,0,0,297547101,896714,0,0,0,free,0.0,0.0
 2026-12-20,month,nvidia/nemotron-3.5-lightning-20260807,free,NVIDIA: Nemotron 3.5 Lightning (free),2191752126234,53849043033,0,38811248006,43146781,0,0,0,free,0.0,0.0
 2026-12-20,month,nvidia/nemotron-3.5-lightning-20260807,standard,NVIDIA: Nemotron 3.5 Lightning,140332692781,17758489569,0,217600873,14661655,0.02,0.096,0.01,list,4511.47,3809.81
 2026-12-20,month,nvidia/nemotron-3.5-rerank-8b-20261021,free,nvidia/nemotron-3.5-rerank-8b-20261021,8305607513,0,0,76171247,328241,0,0,0,free,0.0,0.0
-2026-12-20,month,nvidia/nemotron-3.5-rerank-8b-20261021,standard,nvidia/nemotron-3.5-rerank-8b-20261021,1223124617,0,0,0,122669,,,,avg (unlisted),682.65,391.95
+2026-12-20,month,nvidia/nemotron-3.5-rerank-8b-20261021,standard,nvidia/nemotron-3.5-rerank-8b-20261021,1223124617,0,0,0,122669,,,,avg (unlisted),682.64,391.94
 2026-12-20,month,nvidia/nemotron-3.5-super-vl-20261015,free,NVIDIA: Nemotron 3.5 Super VL (free),11856688348611,218957913441,0,89801749744,141270675,0,0,0,free,0.0,0.0
 2026-12-20,month,nvidia/nemotron-3.5-super-vl-20261015,standard,NVIDIA: Nemotron 3.5 Super VL,624855381286,33134397223,0,1669254768,23067845,0.15,0.47,0.02,list,109301.47,68685.87
 2026-12-20,month,openai/gpt-3.5-turbo-0613,standard,openai/gpt-3.5-turbo-0613,310524523,167525260,0,0,695687,,,,avg (unlisted),266.81,153.19
@@ -412,12 +412,12 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,openai/gpt-4o-mini,batch,OpenAI: GPT-4o-mini (batch),4362909218,77750985,0,4440660203,1133421,0.075,0.3,0.075,list:batch,350.54,350.54
 2026-12-20,month,openai/gpt-4o-mini,standard,OpenAI: GPT-4o-mini,690420698162,38168734155,0,74673842890,334258916,0.15,0.6,0.075,list,126464.35,100573.57
 2026-12-20,month,openai/gpt-4o-mini-2024-07-18,standard,OpenAI: GPT-4o-mini (2024-07-18),34935954227,1863308242,0,1277427496,21497857,0.15,0.6,0.075,list,6358.38,5048.28
-2026-12-20,month,openai/gpt-4o-mini-transcribe,standard,openai/gpt-4o-mini-transcribe,1986556943,551276048,0,342166916,5526428,,,,avg (unlisted),1416.42,813.25
-2026-12-20,month,openai/gpt-4o-transcribe,standard,openai/gpt-4o-transcribe,434150815,103207376,0,1301845,1369679,,,,avg (unlisted),299.91,172.2
+2026-12-20,month,openai/gpt-4o-mini-transcribe,standard,openai/gpt-4o-mini-transcribe,1986556943,551276048,0,342166916,5526428,,,,avg (unlisted),1416.4,813.23
+2026-12-20,month,openai/gpt-4o-transcribe,standard,openai/gpt-4o-transcribe,434150815,103207376,0,1301845,1369679,,,,avg (unlisted),299.91,172.19
 2026-12-20,month,openai/gpt-5-2025-08-07,batch,OpenAI: GPT-5,14618,451563,0,466181,126,0.625,5.0,0.0625,list x0.5 batch (assumed),2.27,2.26
 2026-12-20,month,openai/gpt-5-2025-08-07,standard,OpenAI: GPT-5,22593908100,4760614410,0,1638622983,4738507,1.25,10.0,0.125,list,75848.53,63139.46
 2026-12-20,month,openai/gpt-5-image,standard,openai/gpt-5-image,27853629,8723327,0,429158,18541,,,,avg (unlisted),20.41,11.72
-2026-12-20,month,openai/gpt-5-image-mini,standard,openai/gpt-5-image-mini,169797871,268413602,0,143968723,81234,,,,avg (unlisted),244.58,140.43
+2026-12-20,month,openai/gpt-5-image-mini,standard,openai/gpt-5-image-mini,169797871,268413602,0,143968723,81234,,,,avg (unlisted),244.57,140.42
 2026-12-20,month,openai/gpt-5-mini-2025-08-07,batch,OpenAI: GPT-5 Mini,6879626,2360862,0,9240488,3899,0.125,1.0,0.015,list x0.5 batch (assumed),3.22,2.84
 2026-12-20,month,openai/gpt-5-mini-2025-08-07,standard,OpenAI: GPT-5 Mini,290156955619,46871013890,0,35213307378,71728847,0.25,2.0,0.03,list,166281.27,134364.0
 2026-12-20,month,openai/gpt-5-nano-2025-08-07,batch,OpenAI: GPT-5 Nano,756751593,255554427,0,7261190,461646,0.024999999999999998,0.19999999999999998,0.005,list x0.5 batch (assumed),70.03,62.46
@@ -462,7 +462,7 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,openai/gpt-6-astra-pro-20260903,standard,OpenAI: GPT-6 Astra Pro,24038961887,350044346,0,6336851537,286253,10.0,50.0,1.0,list,257891.84,149716.51
 2026-12-20,month,openai/gpt-6-luna-20260922,batch,OpenAI: GPT-6 Luna (batch),278099916870,29243708459,0,118553142083,44770868,0.049999999999999996,0.25,0.005,list:batch,21215.92,14958.67
 2026-12-20,month,openai/gpt-6-luna-20260922,standard,OpenAI: GPT-6 Luna,32001686519322,1391344646269,0,8889207374203,2905179448,0.09999999999999999,0.5,0.01,list,3895840.98,2455765.08
-2026-12-20,month,openai/gpt-6-luna-decisions-20261006,standard,openai/gpt-6-luna-decisions-20261006,539183494866,0,0,77999584253,147689229,,,,avg (unlisted),300930.21,172782.28
+2026-12-20,month,openai/gpt-6-luna-decisions-20261006,standard,openai/gpt-6-luna-decisions-20261006,539183494866,0,0,77999584253,147689229,,,,avg (unlisted),300925.81,172777.88
 2026-12-20,month,openai/gpt-6-luna-pro-20260922,batch,OpenAI: GPT-6 Luna Pro (batch),11342567750,1334408258,0,447199,565370,0.049999999999999996,0.25,0.005,list:batch,900.73,645.52
 2026-12-20,month,openai/gpt-6-luna-pro-20260922,standard,OpenAI: GPT-6 Luna Pro,2298741203649,54745609129,0,39308224693,28776366,0.09999999999999999,0.5,0.01,list,257246.92,153803.57
 2026-12-20,month,openai/gpt-6-sol-20260922,batch,OpenAI: GPT-6 Sol (batch),2703733210,160488363,0,9117503,625308,1.0,5.0,0.09999999999999999,list:batch,3506.18,2289.5
@@ -492,15 +492,15 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,openai/gpt-chat-latest-20260505,standard,OpenAI: GPT Chat Latest,7345562622,239601370,0,258773590,806292,5.0,30.0,0.5,list,43915.85,27388.34
 2026-12-20,month,openai/gpt-image-1,standard,openai/gpt-image-1,5469,0,0,0,18,,,,avg (unlisted),0.0,0.0
 2026-12-20,month,openai/gpt-image-1-mini,standard,openai/gpt-image-1-mini,31039424,194663900,0,4739081,125853,,,,avg (unlisted),125.97,72.33
-2026-12-20,month,openai/gpt-image-2,standard,openai/gpt-image-2,3355153649,1960683291,0,259001473,3201507,,,,avg (unlisted),2966.89,1703.47
+2026-12-20,month,openai/gpt-image-2,standard,openai/gpt-image-2,3355153649,1960683291,0,259001473,3201507,,,,avg (unlisted),2966.84,1703.43
 2026-12-20,month,openai/gpt-image-2.5-flare-20260908,batch,openai/gpt-image-2.5-flare-20260908,296989,190426,0,0,436,,,,avg (unlisted),0.27,0.16
-2026-12-20,month,openai/gpt-image-2.5-flare-20260908,standard,openai/gpt-image-2.5-flare-20260908,7598024166,4744002907,0,822671389,6900002,,,,avg (unlisted),6888.36,3955.02
+2026-12-20,month,openai/gpt-image-2.5-flare-20260908,standard,openai/gpt-image-2.5-flare-20260908,7598024166,4744002907,0,822671389,6900002,,,,avg (unlisted),6888.26,3954.92
 2026-12-20,month,openai/gpt-image-2.5-sunburst-20260908,batch,openai/gpt-image-2.5-sunburst-20260908,1104625,1208941,0,2072,4050,,,,avg (unlisted),1.29,0.74
-2026-12-20,month,openai/gpt-image-2.5-sunburst-20260908,standard,openai/gpt-image-2.5-sunburst-20260908,10622310660,3565154514,0,1795819652,5041584,,,,avg (unlisted),7918.34,4546.4
+2026-12-20,month,openai/gpt-image-2.5-sunburst-20260908,standard,openai/gpt-image-2.5-sunburst-20260908,10622310660,3565154514,0,1795819652,5041584,,,,avg (unlisted),7918.22,4546.28
 2026-12-20,month,openai/gpt-image-2.6-flare-20261104,batch,openai/gpt-image-2.6-flare-20261104,381710,1911604,0,0,1497,,,,avg (unlisted),1.28,0.73
-2026-12-20,month,openai/gpt-image-2.6-flare-20261104,standard,openai/gpt-image-2.6-flare-20261104,2132590764,2168301191,0,447699357,1436682,,,,avg (unlisted),2400.42,1378.23
+2026-12-20,month,openai/gpt-image-2.6-flare-20261104,standard,openai/gpt-image-2.6-flare-20261104,2132590764,2168301191,0,447699357,1436682,,,,avg (unlisted),2400.39,1378.19
 2026-12-20,month,openai/gpt-image-2.6-sunburst-20261104,batch,openai/gpt-image-2.6-sunburst-20261104,435943,3147472,0,55849,925,,,,avg (unlisted),2.0,1.15
-2026-12-20,month,openai/gpt-image-2.6-sunburst-20261104,standard,openai/gpt-image-2.6-sunburst-20261104,6323463557,4103495567,0,349334044,2473665,,,,avg (unlisted),5819.52,3341.34
+2026-12-20,month,openai/gpt-image-2.6-sunburst-20261104,standard,openai/gpt-image-2.6-sunburst-20261104,6323463557,4103495567,0,349334044,2473665,,,,avg (unlisted),5819.43,3341.25
 2026-12-20,month,openai/gpt-oss-120b,batch,OpenAI: gpt-oss-120b (batch),1327027037,474858557,0,0,781928,0.0296,0.136,0.0296,list:batch,103.86,103.86
 2026-12-20,month,openai/gpt-oss-120b,standard,OpenAI: gpt-oss-120b,1682689140171,226308394441,0,318564168756,482205187,0.037,0.16999999999999998,0.0185,list,100731.93,85167.05
 2026-12-20,month,openai/gpt-oss-20b,batch,OpenAI: gpt-oss-20b (batch),3224668156,881899283,0,0,1853643,0.024,0.112,0.024,list:batch,176.16,176.16
@@ -508,28 +508,28 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,openai/gpt-oss-safeguard-20b,standard,OpenAI: gpt-oss-safeguard-20b,38270758163,4184337385,0,1875550210,16357851,0.16999999999999998,0.36,0.09,list,8012.39,6481.56
 2026-12-20,month,openai/gpt-realtime-2.1,standard,openai/gpt-realtime-2.1,88975341,4215595,0,6427031,12754,,,,avg (unlisted),52.01,29.86
 2026-12-20,month,openai/o3-2025-04-16,batch,openai/o3-2025-04-16,79980,265196,0,345176,128,,,,avg (unlisted),0.19,0.11
-2026-12-20,month,openai/o3-2025-04-16,standard,openai/o3-2025-04-16,2120283258,285912983,0,258906562,467368,,,,avg (unlisted),1342.95,771.07
+2026-12-20,month,openai/o3-2025-04-16,standard,openai/o3-2025-04-16,2120283258,285912983,0,258906562,467368,,,,avg (unlisted),1342.93,771.05
 2026-12-20,month,openai/o3-pro-2025-06-10,standard,openai/o3-pro-2025-06-10,12257260,3044116,0,469716,10987,,,,avg (unlisted),8.54,4.9
 2026-12-20,month,openai/text-embedding-3-large,batch,openai/text-embedding-3-large,5594421,0,0,5594421,300,,,,avg (unlisted),3.12,1.79
-2026-12-20,month,openai/text-embedding-3-large,standard,openai/text-embedding-3-large,185485922305,0,0,8385539889,202511927,,,,avg (unlisted),103523.79,59439.28
+2026-12-20,month,openai/text-embedding-3-large,standard,openai/text-embedding-3-large,185485922305,0,0,8385539889,202511927,,,,avg (unlisted),103522.27,59437.77
 2026-12-20,month,openai/text-embedding-3-small,batch,openai/text-embedding-3-small,108217,0,0,108217,459,,,,avg (unlisted),0.06,0.03
-2026-12-20,month,openai/text-embedding-3-small,standard,openai/text-embedding-3-small,691708099280,0,0,62397548804,759920769,,,,avg (unlisted),386057.56,221659.06
-2026-12-20,month,openai/text-embedding-ada-002,standard,openai/text-embedding-ada-002,8128083774,0,0,1216909749,21940713,,,,avg (unlisted),4536.46,2604.66
-2026-12-20,month,parallel/decisions-fast-20261106,standard,parallel/decisions-fast-20261106,1724210375,0,0,0,292874,,,,avg (unlisted),962.32,552.53
+2026-12-20,month,openai/text-embedding-3-small,standard,openai/text-embedding-3-small,691708099280,0,0,62397548804,759920769,,,,avg (unlisted),386051.92,221653.41
+2026-12-20,month,openai/text-embedding-ada-002,standard,openai/text-embedding-ada-002,8128083774,0,0,1216909749,21940713,,,,avg (unlisted),4536.4,2604.59
+2026-12-20,month,parallel/decisions-fast-20261106,standard,parallel/decisions-fast-20261106,1724210375,0,0,0,292874,,,,avg (unlisted),962.31,552.51
 2026-12-20,month,particle-ai/particle-1-20261027,free,Particle AI: Particle-1,1112769094283,20305685224,0,0,14574933,0,0,0,free,0.0,0.0
 2026-12-20,month,particle-ai/particle-1-20261027,standard,Particle AI: Particle-1,405461647774,4930956424,0,183778800,5351692,0.07,0.5,0.03,list,30847.79,22738.56
 2026-12-20,month,perceptron/perceptron-mk1-20260512,standard,Perceptron: Perceptron Mk1,233646795,26759879,0,0,373815,0.15,1.5,0.15,list,75.19,75.19
 2026-12-20,month,perceptron/perceptron-mk1.5-20260925,standard,Perceptron: Perceptron Mk1.5,1226761001,301305199,0,0,901864,0.15,1.5,0.15,list,635.97,635.97
 2026-12-20,month,perplexity/guardian-1-decider-20261216,free,perplexity/guardian-1-decider-20261216,328160,1280,0,0,337,0,0,0,free,0.0,0.0
-2026-12-20,month,perplexity/guardian-1-decider-20261216,standard,perplexity/guardian-1-decider-20261216,6797480806,12377882,0,160,2641731,,,,avg (unlisted),3800.73,2182.23
-2026-12-20,month,perplexity/pplx-decider-flash-v1.2-20261016,standard,perplexity/pplx-decider-flash-v1.2-20261016,86544257430,261351709,0,18807104,44549143,,,,avg (unlisted),48448.13,27817.01
+2026-12-20,month,perplexity/guardian-1-decider-20261216,standard,perplexity/guardian-1-decider-20261216,6797480806,12377882,0,160,2641731,,,,avg (unlisted),3800.68,2182.18
+2026-12-20,month,perplexity/pplx-decider-flash-v1.2-20261016,standard,perplexity/pplx-decider-flash-v1.2-20261016,86544257430,261351709,0,18807104,44549143,,,,avg (unlisted),48447.42,27816.3
 2026-12-20,month,perplexity/pplx-decider-flash-v1.3-20261112,free,perplexity/pplx-decider-flash-v1.3-20261112,124731087070,314520474,0,20486355,32510956,0,0,0,free,0.0,0.0
-2026-12-20,month,perplexity/pplx-decider-v1.2-20261016,standard,perplexity/pplx-decider-v1.2-20261016,2065535652627,6343990425,0,78371582543,1036850459,,,,avg (unlisted),1156361.78,663937.42
+2026-12-20,month,perplexity/pplx-decider-v1.2-20261016,standard,perplexity/pplx-decider-v1.2-20261016,2065535652627,6343990425,0,78371582543,1036850459,,,,avg (unlisted),1156344.86,663920.5
 2026-12-20,month,perplexity/pplx-decider-v1.3-20261112,free,perplexity/pplx-decider-v1.3-20261112,3234714119655,9511268590,0,1609871191,1025705264,0,0,0,free,0.0,0.0
-2026-12-20,month,perplexity/pplx-embed-v1-0.6B,standard,perplexity/pplx-embed-v1-0.6B,52729443786,0,0,22764644,38495809,,,,avg (unlisted),29429.47,16897.24
-2026-12-20,month,perplexity/pplx-embed-v1-4B,standard,perplexity/pplx-embed-v1-4B,13702578520,0,0,3,10755935,,,,avg (unlisted),7647.71,4391.01
-2026-12-20,month,perplexity/pplx-embed-v2-context-0.6b-20261120,standard,perplexity/pplx-embed-v2-context-0.6b-20261120,37103508333,0,0,30808623,9012520,,,,avg (unlisted),20708.29,11889.88
-2026-12-20,month,perplexity/pplx-embed-v2-context-9b-20261120,standard,perplexity/pplx-embed-v2-context-9b-20261120,8180611093,0,0,39210353,8751504,,,,avg (unlisted),4565.78,2621.49
+2026-12-20,month,perplexity/pplx-embed-v1-0.6B,standard,perplexity/pplx-embed-v1-0.6B,52729443786,0,0,22764644,38495809,,,,avg (unlisted),29429.04,16896.81
+2026-12-20,month,perplexity/pplx-embed-v1-4B,standard,perplexity/pplx-embed-v1-4B,13702578520,0,0,3,10755935,,,,avg (unlisted),7647.6,4390.9
+2026-12-20,month,perplexity/pplx-embed-v2-context-0.6b-20261120,standard,perplexity/pplx-embed-v2-context-0.6b-20261120,37103508333,0,0,30808623,9012520,,,,avg (unlisted),20707.98,11889.58
+2026-12-20,month,perplexity/pplx-embed-v2-context-9b-20261120,standard,perplexity/pplx-embed-v2-context-9b-20261120,8180611093,0,0,39210353,8751504,,,,avg (unlisted),4565.71,2621.42
 2026-12-20,month,perplexity/sonar,standard,Perplexity: Sonar,6080436912,4654013192,0,423662744,12059151,1.0,1.0,1.0,list,10734.45,10734.45
 2026-12-20,month,perplexity/sonar-deep-research,standard,Perplexity: Sonar Deep Research,88311413,268443152,0,2835378,34251,2.0,8.0,2.0,list,2324.17,2324.17
 2026-12-20,month,perplexity/sonar-pro,standard,Perplexity: Sonar Pro,2096770825,1463255239,0,43909814,3681074,3.0,15.0,3.0,list,28239.14,28239.14
@@ -544,21 +544,21 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,qwen/qwen-audio-3.0-tts-flash-20260723,standard,qwen/qwen-audio-3.0-tts-flash-20260723,2175016,5729712,0,0,140307,,,,avg (unlisted),4.41,2.53
 2026-12-20,month,qwen/qwen-audio-3.0-tts-plus-20260723,standard,qwen/qwen-audio-3.0-tts-plus-20260723,38533032,106272783,0,354,1326966,,,,avg (unlisted),80.82,46.4
 2026-12-20,month,qwen/qwen-audio-3.1-asr-flash-20261207,standard,qwen/qwen-audio-3.1-asr-flash-20261207,58389847,14879200,0,165130,277539,,,,avg (unlisted),40.89,23.48
-2026-12-20,month,qwen/qwen-audio-3.1-asr-flash-filetrans-20261207,standard,qwen/qwen-audio-3.1-asr-flash-filetrans-20261207,45378309,12252471,0,0,31354,,,,avg (unlisted),32.17,18.47
+2026-12-20,month,qwen/qwen-audio-3.1-asr-flash-filetrans-20261207,standard,qwen/qwen-audio-3.1-asr-flash-filetrans-20261207,45378309,12252471,0,0,31354,,,,avg (unlisted),32.16,18.47
 2026-12-20,month,qwen/qwen-audio-3.1-realtime-flash,standard,qwen/qwen-audio-3.1-realtime-flash,17769500,1333672,0,0,5801,,,,avg (unlisted),10.66,6.12
 2026-12-20,month,qwen/qwen-audio-3.1-realtime-plus,standard,qwen/qwen-audio-3.1-realtime-plus,2646543,787804,0,0,4290,,,,avg (unlisted),1.92,1.1
 2026-12-20,month,qwen/qwen-audio-3.1-tts-flash-20261202,standard,qwen/qwen-audio-3.1-tts-flash-20261202,19878501,63736375,0,2392265,863856,,,,avg (unlisted),46.67,26.79
-2026-12-20,month,qwen/qwen-audio-3.1-tts-next-20261207,standard,qwen/qwen-audio-3.1-tts-next-20261207,16531327,37595971,0,2841,23458,,,,avg (unlisted),30.21,17.35
+2026-12-20,month,qwen/qwen-audio-3.1-tts-next-20261207,standard,qwen/qwen-audio-3.1-tts-next-20261207,16531327,37595971,0,2841,23458,,,,avg (unlisted),30.21,17.34
 2026-12-20,month,qwen/qwen-audio-3.1-tts-plus-20261202,standard,qwen/qwen-audio-3.1-tts-plus-20261202,2682232,8667401,0,41939,147078,,,,avg (unlisted),6.33,3.64
-2026-12-20,month,qwen/qwen-image-2.1-pro-20261016,standard,qwen/qwen-image-2.1-pro-20261016,10046361,130631575,0,34057,30061,,,,avg (unlisted),78.52,45.08
-2026-12-20,month,qwen/qwen-image-2.1-turbo-20261016,standard,qwen/qwen-image-2.1-turbo-20261016,75826186,674350175,0,47171,159824,,,,avg (unlisted),418.69,240.4
+2026-12-20,month,qwen/qwen-image-2.1-pro-20261016,standard,qwen/qwen-image-2.1-pro-20261016,10046361,130631575,0,34057,30061,,,,avg (unlisted),78.51,45.08
+2026-12-20,month,qwen/qwen-image-2.1-turbo-20261016,standard,qwen/qwen-image-2.1-turbo-20261016,75826186,674350175,0,47171,159824,,,,avg (unlisted),418.68,240.39
 2026-12-20,month,qwen/qwen-image-3-20260805,standard,qwen/qwen-image-3-20260805,22113910,337356700,0,15606719,80267,,,,avg (unlisted),200.63,115.19
 2026-12-20,month,qwen/qwen-image-3-pro-20260805,standard,qwen/qwen-image-3-pro-20260805,42228743,504285725,0,56040,120215,,,,avg (unlisted),305.02,175.13
 2026-12-20,month,qwen/qwen-plus-2025-01-25,standard,Qwen: Qwen-Plus,5610110419,343360483,0,75351040,1098559,0.26,0.78,0.052000000000000005,list,1726.45,1143.0
 2026-12-20,month,qwen/qwen2.5-vl-72b-instruct,standard,Qwen: Qwen2.5 VL 72B Instruct,6627876618,326478223,0,3280489,3084750,0.7999999999999999,1.0,0.39999999999999997,list,5628.78,4303.2
 2026-12-20,month,qwen/qwen3-14b-04-28,standard,Qwen: Qwen3 14B,11491232306,3606952455,0,237465667,7718170,0.12,0.24,0.12,list,2244.62,2244.62
 2026-12-20,month,qwen/qwen3-235b-a22b-07-25,standard,Qwen: Qwen3 235B A22B Instruct 2507,174921291919,11569325759,0,1128343880,58766823,0.09,0.55,0.09,list,22106.05,22106.05
-2026-12-20,month,qwen/qwen3-235b-a22b-thinking-2507,standard,qwen/qwen3-235b-a22b-thinking-2507,608306814,212006295,0,161,149583,,,,avg (unlisted),457.83,262.87
+2026-12-20,month,qwen/qwen3-235b-a22b-thinking-2507,standard,qwen/qwen3-235b-a22b-thinking-2507,608306814,212006295,0,161,149583,,,,avg (unlisted),457.83,262.86
 2026-12-20,month,qwen/qwen3-30b-a3b-04-28,standard,Qwen: Qwen3 30B A3B,9345589992,2114832860,0,6700564,4555244,0.12,0.5,0.12,list,2178.89,2178.89
 2026-12-20,month,qwen/qwen3-30b-a3b-instruct-2507,standard,Qwen: Qwen3 30B A3B Instruct 2507,81270194945,9777280428,0,101558625,44905764,0.09999999999999999,0.3,0.09999999999999999,list,11060.2,11060.2
 2026-12-20,month,qwen/qwen3-32b-04-28,standard,Qwen: Qwen3 32B,84710359286,11851176777,0,3176403956,63461962,0.08,0.28,0.08,list,10095.16,10095.16
@@ -566,11 +566,11 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,qwen/qwen3-coder-480b-a35b-07-25,standard,Qwen: Qwen3 Coder 480B A35B,48211549587,601373728,0,1519840,2100504,0.3,1.0,0.09999999999999999,list,15064.84,10243.68
 2026-12-20,month,qwen/qwen3-coder-flash,standard,Qwen: Qwen3 Coder Flash,5227103383,156301740,0,21796224,516416,0.195,0.975,0.039,list,1171.68,763.97
 2026-12-20,month,qwen/qwen3-coder-next-2025-02-03,standard,Qwen: Qwen3 Coder Next,115578146556,1304361646,0,56533927,3421188,0.12,0.7999999999999999,0.07,list,14912.87,12023.41
-2026-12-20,month,qwen/qwen3-embedding-4b,standard,qwen/qwen3-embedding-4b,75754985921,0,0,1956105,39851197,,,,avg (unlisted),42280.53,24275.82
-2026-12-20,month,qwen/qwen3-embedding-8b,standard,qwen/qwen3-embedding-8b,748529808322,0,0,615603558,296881712,,,,avg (unlisted),417771.01,239867.67
+2026-12-20,month,qwen/qwen3-embedding-4b,standard,qwen/qwen3-embedding-4b,75754985921,0,0,1956105,39851197,,,,avg (unlisted),42279.91,24275.2
+2026-12-20,month,qwen/qwen3-embedding-8b,standard,qwen/qwen3-embedding-8b,748529808322,0,0,615603558,296881712,,,,avg (unlisted),417764.9,239861.56
 2026-12-20,month,qwen/qwen3-next-80b-a3b-instruct-2509,standard,Qwen: Qwen3 Next 80B A3B Instruct,32109771280,2443883504,0,66949824,10263148,0.09999999999999999,1.1,0.07,list,5899.25,5417.6
-2026-12-20,month,qwen/qwen3-reranker-0.6b,standard,qwen/qwen3-reranker-0.6b,2939178789,0,0,0,354024,,,,avg (unlisted),1640.42,941.86
-2026-12-20,month,qwen/qwen3-reranker-8b,standard,qwen/qwen3-reranker-8b,56591483388,0,0,1152418867,5196013,,,,avg (unlisted),31584.96,18134.84
+2026-12-20,month,qwen/qwen3-reranker-0.6b,standard,qwen/qwen3-reranker-0.6b,2939178789,0,0,0,354024,,,,avg (unlisted),1640.4,941.84
+2026-12-20,month,qwen/qwen3-reranker-8b,standard,qwen/qwen3-reranker-8b,56591483388,0,0,1152418867,5196013,,,,avg (unlisted),31584.49,18134.38
 2026-12-20,month,qwen/qwen3-tts-1.7b,standard,qwen/qwen3-tts-1.7b,2020691,0,0,269,131550,,,,avg (unlisted),1.13,0.65
 2026-12-20,month,qwen/qwen3-vl-235b-a22b-instruct,standard,Qwen: Qwen3 VL 235B A22B Instruct,135962823289,4904604837,0,3348087185,37636130,0.21,1.9,0.09999999999999999,list,37870.94,30392.99
 2026-12-20,month,qwen/qwen3-vl-30b-a3b-instruct,standard,Qwen: Qwen3 VL 30B A3B Instruct,44199673856,4180106251,0,251308641,32859014,0.15,0.6,0.15,list,9138.01,9138.01
@@ -586,7 +586,7 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,qwen/qwen3.5-plus-20260420,standard,Qwen: Qwen3.5 Plus 2026-04-20,5008084683,422445704,0,1014170,618525,0.3,1.7999999999999998,0.3,list,2262.83,2262.83
 2026-12-20,month,qwen/qwen3.6-27b-20260422,standard,Qwen: Qwen3.6 27B,56795405197,3679621557,0,47172525,7947800,0.44999999999999996,3.1999999999999997,0.09999999999999999,list,37332.72,27393.53
 2026-12-20,month,qwen/qwen3.6-27b-20260422,tee,Qwen: Qwen3.6 27B (TEE),46387422,6588997,0,15,12418,0.31,3.04,0.1178,list:tee,34.41,29.95
-2026-12-20,month,qwen/qwen3.6-35b-a3b-20260415,standard,Qwen: Qwen3.6 35B A3B,1513353044619,129730397274,0,112087988,501423234,0.12,0.8999999999999999,0.108,list,298359.72,289279.6
+2026-12-20,month,qwen/qwen3.6-35b-a3b-20260415,standard,Qwen: Qwen3.6 35B A3B,1513353044619,129730397274,0,112087988,501423234,0.117,0.878,0.105,list,290965.6,281885.48
 2026-12-20,month,qwen/qwen3.6-flash,standard,Qwen: Qwen3.6 Flash,31810336017,2138745999,0,175161308,5550066,0.1875,1.125,0.1875,list,8370.53,8370.53
 2026-12-20,month,qwen/qwen3.6-plus-04-02,standard,Qwen: Qwen3.6 Plus,39734884022,2410660905,0,950633,4880929,0.325,1.95,0.325,list,17614.63,17614.63
 2026-12-20,month,qwen/qwen3.7-flash-20260727,standard,Qwen: Qwen3.7 Flash,1340629187103,147912746547,0,75523337703,496495712,0.03,0.13,0.006,list,59447.53,43359.98
@@ -598,7 +598,7 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,qwen/qwen3.8-27b-20260814,standard,Qwen: Qwen3.8 27B,2660122231335,124144749590,0,6060718743,316988324,0.06,1.96,0.059,list,402931.04,401600.98
 2026-12-20,month,qwen/qwen3.8-27b-20260814,tee,Qwen: Qwen3.8 27B (TEE),519259128,26385407,0,57,30039,0.075,1.56,0.0204,list:tee,80.11,65.93
 2026-12-20,month,qwen/qwen3.8-flash-20260826,standard,Qwen: Qwen3.8 Flash,3103826921924,152778269662,0,17345267706,233442286,0.15,0.47,0.016,list,537379.83,329423.42
-2026-12-20,month,qwen/qwen3.8-flash-next-20260826,standard,qwen/qwen3.8-flash-next-20260826,849061377,81051175,0,0,50033,,,,avg (unlisted),519.12,298.06
+2026-12-20,month,qwen/qwen3.8-flash-next-20260826,standard,qwen/qwen3.8-flash-next-20260826,849061377,81051175,0,0,50033,,,,avg (unlisted),519.11,298.05
 2026-12-20,month,qwen/qwen3.8-max-20260902,batch,Qwen: Qwen3.8 Max (0902) (batch),189155771,202714069,0,0,114244,1.15,3.45,1.15,list:batch,916.89,916.89
 2026-12-20,month,qwen/qwen3.8-max-20260902,standard,Qwen: Qwen3.8 Max (0902),237950528274,8809874795,0,462610534,5763611,2.0,6.0,0.25,list,528760.31,320553.59
 2026-12-20,month,qwen/qwen3.8-max-prime-20260923,standard,Qwen: Qwen3.8 Max Prime,19908264935,806587120,0,0,603390,4.0,12.0,0.5,list,89312.11,54472.64
@@ -619,9 +619,9 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,recraft/recraft-v4-styles-vector-20260826,standard,recraft/recraft-v4-styles-vector-20260826,946345,17923275,0,0,3909,,,,avg (unlisted),10.53,6.05
 2026-12-20,month,recraft/recraft-v4-vector-20260514,standard,recraft/recraft-v4-vector-20260514,3007917,9652600,0,0,2234,,,,avg (unlisted),7.07,4.06
 2026-12-20,month,recraft/recraft-v4.1-20260514,standard,recraft/recraft-v4.1-20260514,38538911,202729650,0,0,45687,,,,avg (unlisted),134.66,77.31
-2026-12-20,month,recraft/recraft-v4.1-flash-20260923,standard,recraft/recraft-v4.1-flash-20260923,86517995,1619540950,0,0,387173,,,,avg (unlisted),952.19,546.71
+2026-12-20,month,recraft/recraft-v4.1-flash-20260923,standard,recraft/recraft-v4.1-flash-20260923,86517995,1619540950,0,0,387173,,,,avg (unlisted),952.18,546.7
 2026-12-20,month,recraft/recraft-v4.1-flash-v2-20261113,free,recraft/recraft-v4.1-flash-v2-20261113,127286624,2048655800,0,0,436321,0,0,0,free,0.0,0.0
-2026-12-20,month,recraft/recraft-v4.1-flash-v2-20261113,standard,recraft/recraft-v4.1-flash-v2-20261113,356675928,8485136400,0,0,2028261,,,,avg (unlisted),4934.81,2833.37
+2026-12-20,month,recraft/recraft-v4.1-flash-v2-20261113,standard,recraft/recraft-v4.1-flash-v2-20261113,356675928,8485136400,0,0,2028261,,,,avg (unlisted),4934.74,2833.3
 2026-12-20,month,recraft/recraft-v4.1-pro-20260514,standard,recraft/recraft-v4.1-pro-20260514,1958027,27429750,0,0,6458,,,,avg (unlisted),16.4,9.42
 2026-12-20,month,recraft/recraft-v4.1-pro-vector-20260514,standard,recraft/recraft-v4.1-pro-vector-20260514,1073522,19530650,0,0,4405,,,,avg (unlisted),11.5,6.6
 2026-12-20,month,recraft/recraft-v4.1-utility-20260514,standard,recraft/recraft-v4.1-utility-20260514,701398,15464200,0,0,3698,,,,avg (unlisted),9.02,5.18
@@ -637,27 +637,27 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,rekaai/reka-flash-3,standard,Reka Flash 3,39865023,129031372,0,0,58702,0.09999999999999999,0.19999999999999998,0.09999999999999999,list,29.79,29.79
 2026-12-20,month,relace/relace-apply-3,standard,Relace: Relace Apply 3,24007944,21539751,0,0,4922,0.85,1.25,0.85,list,47.33,47.33
 2026-12-20,month,relace/relace-search-20251208,standard,Relace: Relace Search,33647951,2230447,0,0,28479,1.0,3.0,1.0,list,40.34,40.34
-2026-12-20,month,respan/span-01-20260925,standard,respan/span-01-20260925,366470977,0,0,0,168259,,,,avg (unlisted),204.54,117.44
+2026-12-20,month,respan/span-01-20260925,standard,respan/span-01-20260925,366470977,0,0,0,168259,,,,avg (unlisted),204.53,117.43
 2026-12-20,month,respan/span-01-lite-20260925,free,respan/span-01-lite-20260925,1448137727,0,0,0,111953,0,0,0,free,0.0,0.0
-2026-12-20,month,respan/span-01-lite-20260925,standard,respan/span-01-lite-20260925,80874734231,0,0,0,8748179,,,,avg (unlisted),45137.97,25916.45
-2026-12-20,month,respan/span-02-20261015,standard,respan/span-02-20261015,58261166816,0,0,0,33567991,,,,avg (unlisted),32516.84,18669.89
+2026-12-20,month,respan/span-01-lite-20260925,standard,respan/span-01-lite-20260925,80874734231,0,0,0,8748179,,,,avg (unlisted),45137.31,25915.79
+2026-12-20,month,respan/span-02-20261015,standard,respan/span-02-20261015,58261166816,0,0,0,33567991,,,,avg (unlisted),32516.37,18669.42
 2026-12-20,month,ricursiveai/ripple-65b-preview-20261104,standard,Ricursive: Ripple 65B Preview,4058093226,509668102,0,416335148,291248,0.19999999999999998,0.6,0.02,list,1117.42,752.19
 2026-12-20,month,sakana/fugu-max-20260911,standard,Sakana: Fugu Max,2353206024,78548827,0,3434553,96947,2.0,6.0,0.25,list,5177.71,3118.65
 2026-12-20,month,sakana/fugu-ultra-20260615,standard,Sakana: Fugu Ultra,626768543,11957106,0,4055,21846,5.0,30.0,0.5,list,3492.56,2082.33
 2026-12-20,month,sakana/fugu-ultra-v2-20260911,standard,Sakana: Fugu Ultra v2,492560942,75803780,0,47730,27955,5.0,30.0,0.5,list,4736.92,3628.66
 2026-12-20,month,sakana/namazu-20260811,standard,Sakana: Sakana Namazu,134792356,41278479,0,12196,33099,1.9,6.0,0.3,list,503.78,395.94
 2026-12-20,month,sao10k/l3-lunaris-8b,standard,Sao10K: Llama 3 8B Lunaris,12166600049,1124827294,0,3000859325,5658905,0.04,0.049999999999999996,0.04,list,542.91,542.91
-2026-12-20,month,sao10k/l3.1-euryale-70b,standard,sao10k/l3.1-euryale-70b,596144874,32153738,0,11957172,184499,,,,avg (unlisted),350.67,201.34
-2026-12-20,month,scaledown/classify-1-20260928,standard,scaledown/classify-1-20260928,27290683836,5272229,0,91294201,2434280,,,,avg (unlisted),15234.48,8747.04
+2026-12-20,month,sao10k/l3.1-euryale-70b,standard,sao10k/l3.1-euryale-70b,596144874,32153738,0,11957172,184499,,,,avg (unlisted),350.66,201.33
+2026-12-20,month,scaledown/classify-1-20260928,standard,scaledown/classify-1-20260928,27290683836,5272229,0,91294201,2434280,,,,avg (unlisted),15234.25,8746.81
 2026-12-20,month,scaledown/extract-20260928,standard,ScaleDown: Extract,21073119430,1010021122,0,480810,4924272,0.04,0.0,0.04,list,842.92,842.92
 2026-12-20,month,scaledown/summarize-20260928,standard,ScaleDown: Summarize,72566348470,1731525579,0,240339,19641155,0.04,0.0,0.04,list,2902.65,2902.65
 2026-12-20,month,scaledown/toolcall-20261201,free,scaledown/toolcall-20261201,1482639638707,2271524245,0,31345,12809982,0,0,0,free,0.0,0.0
 2026-12-20,month,scaledown/toolcall-20261201,standard,scaledown/toolcall-20261201,8221190,34534,0,0,227,,,,avg (unlisted),4.61,2.65
 2026-12-20,month,scaledown/toolcall-fast-20261215,free,scaledown/toolcall-fast-20261215,78854687812,356396036,0,0,1977475,0,0,0,free,0.0,0.0
-2026-12-20,month,scaledown/toolcall-fast-20261215,standard,scaledown/toolcall-fast-20261215,2245600099,26858421,0,0,182644,,,,avg (unlisted),1268.31,728.21
+2026-12-20,month,scaledown/toolcall-fast-20261215,standard,scaledown/toolcall-fast-20261215,2245600099,26858421,0,0,182644,,,,avg (unlisted),1268.29,728.19
 2026-12-20,month,sentence-transformers/all-minilm-l12-v2-20251117,standard,sentence-transformers/all-minilm-l12-v2-20251117,423804746,0,0,0,972279,,,,avg (unlisted),236.53,135.81
-2026-12-20,month,sentence-transformers/all-minilm-l6-v2-20251117,standard,sentence-transformers/all-minilm-l6-v2-20251117,1829054042,0,0,0,4376248,,,,avg (unlisted),1020.84,586.12
-2026-12-20,month,sentence-transformers/all-mpnet-base-v2-20251117,standard,sentence-transformers/all-mpnet-base-v2-20251117,7559159445,0,0,4240,391879,,,,avg (unlisted),4218.93,2422.35
+2026-12-20,month,sentence-transformers/all-minilm-l6-v2-20251117,standard,sentence-transformers/all-minilm-l6-v2-20251117,1829054042,0,0,0,4376248,,,,avg (unlisted),1020.82,586.11
+2026-12-20,month,sentence-transformers/all-mpnet-base-v2-20251117,standard,sentence-transformers/all-mpnet-base-v2-20251117,7559159445,0,0,4240,391879,,,,avg (unlisted),4218.87,2422.28
 2026-12-20,month,sentence-transformers/multi-qa-mpnet-base-dot-v1-20251117,standard,sentence-transformers/multi-qa-mpnet-base-dot-v1-20251117,7216653,0,0,0,12838,,,,avg (unlisted),4.03,2.31
 2026-12-20,month,sentence-transformers/paraphrase-minilm-l6-v2-20251117,standard,sentence-transformers/paraphrase-minilm-l6-v2-20251117,4916342,0,0,0,14173,,,,avg (unlisted),2.74,1.58
 2026-12-20,month,sesame/csm-1b,standard,sesame/csm-1b,104026,0,0,0,6044,,,,avg (unlisted),0.06,0.03
@@ -667,25 +667,25 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,sourceful/riverflow-v2.5-pro-20260605,standard,sourceful/riverflow-v2.5-pro-20260605,8970412,76001700,0,0,18204,,,,avg (unlisted),47.42,27.23
 2026-12-20,month,sourceful/riverflow-v2.6-pro-20261029,standard,sourceful/riverflow-v2.6-pro-20261029,8575183,186067225,0,0,44567,,,,avg (unlisted),108.63,62.37
 2026-12-20,month,speechify/simba-3.5-20261111,standard,speechify/simba-3.5-20261111,27984531,0,0,0,434795,,,,avg (unlisted),15.62,8.97
-2026-12-20,month,stealth/tinsel-alpha,standard,stealth/tinsel-alpha,979199213386,27927410473,0,0,43252573,,,,avg (unlisted),562099.61,322735.47
+2026-12-20,month,stealth/tinsel-alpha,standard,stealth/tinsel-alpha,979199213386,27927410473,0,0,43252573,,,,avg (unlisted),562091.38,322727.25
 2026-12-20,month,stepfun/step-3.7-flash-20260528,standard,StepFun: Step 3.7 Flash,33507945736,3615423061,0,12443711180,2095816,0.19999999999999998,1.15,0.04,list,10859.33,8178.69
 2026-12-20,month,stepfun/step-5-20261130,standard,StepFun: Step 5,198896731582,1643029027,0,538998302,1993830,1.0,2.7,0.09999999999999999,list,203332.91,113829.38
-2026-12-20,month,stepfun/step-5-preview-20261008,standard,stepfun/step-5-preview-20261008,23042652154,638016724,0,18648697148,6738597,,,,avg (unlisted),13216.7,7588.51
+2026-12-20,month,stepfun/step-5-preview-20261008,standard,stepfun/step-5-preview-20261008,23042652154,638016724,0,18648697148,6738597,,,,avg (unlisted),13216.51,7588.32
 2026-12-20,month,stepfun/stepaudio-3-tts-20261208,standard,stepfun/stepaudio-3-tts-20261208,136977,0,0,0,4344,,,,avg (unlisted),0.08,0.04
-2026-12-20,month,tencent/hy-image-v3.5-preview-20260922,standard,tencent/hy-image-v3.5-preview-20260922,164230113,8042475000,0,0,516496,,,,avg (unlisted),4580.34,2629.85
+2026-12-20,month,tencent/hy-image-v3.5-preview-20260922,standard,tencent/hy-image-v3.5-preview-20260922,164230113,8042475000,0,0,516496,,,,avg (unlisted),4580.28,2629.79
 2026-12-20,month,tencent/hy-mt2-1.8b-20260521,standard,Tencent: Hy-MT2-1.8B,67211276,21163920,0,0,646571,0.044,0.17700000000000002,0.044,list,6.7,6.7
 2026-12-20,month,tencent/hy-mt2-30b-a3b-20260521,standard,Tencent: Hy-MT2-30B-A3B,1351851828,457460785,0,0,4834844,0.074,0.295,0.074,list,234.99,234.99
 2026-12-20,month,tencent/hy-mt2-7b-20260521,standard,Tencent: Hy-MT2-7B,401606928,89603543,0,0,2058359,0.074,0.295,0.074,list,56.15,56.15
 2026-12-20,month,tencent/hy-world-2.1-panorama-20261112,standard,tencent/hy-world-2.1-panorama-20261112,183936,411468750,0,0,855,,,,avg (unlisted),229.75,131.91
-2026-12-20,month,tencent/hy3-20260706,standard,tencent/hy3-20260706,51138244225,2269189662,0,6647600241,2946891,,,,avg (unlisted),29807.87,17114.5
-2026-12-20,month,tencent/hy3-preview-20260421,standard,tencent/hy3-preview-20260421,243562279,86091169,0,0,58699,,,,avg (unlisted),183.99,105.64
+2026-12-20,month,tencent/hy3-20260706,standard,tencent/hy3-20260706,51138244225,2269189662,0,6647600241,2946891,,,,avg (unlisted),29807.43,17114.07
+2026-12-20,month,tencent/hy3-preview-20260421,standard,tencent/hy3-preview-20260421,243562279,86091169,0,0,58699,,,,avg (unlisted),183.98,105.64
 2026-12-20,month,tencent/hy4-20261104,standard,Tencent: Hy4,4821366168203,65729185383,0,1313509157950,43764004,0.417,1.2505,0.020999999999999998,list,2092704.04,1138073.54
 2026-12-20,month,tencent/hy4-flash-20261116,standard,Tencent: Hy4 flash,66870062896310,490441452130,0,33594349726952,819970771,0.07,0.28099999999999997,0.003,list,4818718.45,2578571.34
-2026-12-20,month,tencent/hy4-preview-20260827,standard,tencent/hy4-preview-20260827,141713049682,1847153070,0,7081703690,1416717,,,,avg (unlisted),80124.12,46004.12
+2026-12-20,month,tencent/hy4-preview-20260827,standard,tencent/hy4-preview-20260827,141713049682,1847153070,0,7081703690,1416717,,,,avg (unlisted),80122.95,46002.94
 2026-12-20,month,thedrummer/cydonia-24b-v4.1,standard,TheDrummer: Cydonia 24B V4.1,5154958825,244980593,0,375060015,1485229,0.3,0.5,0.15,list,1668.98,1282.36
 2026-12-20,month,thedrummer/skyfall-36b-v2,standard,TheDrummer: Skyfall 36B V2,993498495,65361533,0,20012368,448050,0.55,0.7999999999999999,0.25,list,598.71,449.69
 2026-12-20,month,thedrummer/unslopnemo-12b,standard,TheDrummer: UnslopNemo 12B,1386316619,135256072,0,53257220,514782,0.39999999999999997,0.39999999999999997,0.39999999999999997,list,608.63,608.63
-2026-12-20,month,thenlper/gte-base-20251117,standard,thenlper/gte-base-20251117,184287078,0,0,7921504,192739,,,,avg (unlisted),102.85,59.06
+2026-12-20,month,thenlper/gte-base-20251117,standard,thenlper/gte-base-20251117,184287078,0,0,7921504,192739,,,,avg (unlisted),102.85,59.05
 2026-12-20,month,thenlper/gte-large-20251117,standard,thenlper/gte-large-20251117,24716407,0,0,0,34037,,,,avg (unlisted),13.79,7.92
 2026-12-20,month,thinkingmachines/inkling-2-mini-20261120,standard,Thinking Machines: Inkling 2 Mini,1753414792125,47384979632,0,366229561,46688970,0.02475,0.099,0.011760000000000001,list,48088.13,36699.7
 2026-12-20,month,thinkingmachines/inkling-2-mini-20261120,tee,Thinking Machines: Inkling 2 Mini (TEE),890689346,88638488,0,0,64515,0.06,0.24,0.02838,list:tee,74.71,60.63
@@ -694,30 +694,30 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,thinkingmachines/inkling-small-20260730,batch,Thinking Machines: Inkling Small (batch),1928402,11251082,0,0,4463,0.36,0.96,0.08,list:batch,11.5,11.23
 2026-12-20,month,thinkingmachines/inkling-small-20260730,standard,Thinking Machines: Inkling Small,18296163619,1451230257,0,354,3143290,0.44999999999999996,1.2,0.09999999999999999,list,9974.75,6772.92
 2026-12-20,month,tngtech/deepseek-r1t2-chimera,standard,TNG: DeepSeek R1T2 Chimera,1170620835,115820183,0,919334579,162996,1.0,2.625,0.02,list,1474.65,901.04
-2026-12-20,month,togethercomputer/tev1-4b-experimental-20260923,standard,togethercomputer/tev1-4b-experimental-20260923,1223229766,2609204,0,793,598574,,,,avg (unlisted),684.17,392.82
-2026-12-20,month,typesafe/jev-1.13-20260917,standard,typesafe/jev-1.13-20260917,13460233979285,965039476387,0,104792803176,4070060332,,,,avg (unlisted),8051063.63,4622603.84
-2026-12-20,month,typesafe/jev-1.14-20261014,standard,typesafe/jev-1.14-20261014,11392772647199,903833985259,0,224558101580,3344438648,,,,avg (unlisted),6863007.67,3940468.87
-2026-12-20,month,typesafe/jev-1.16-20261216,standard,typesafe/jev-1.16-20261216,423569871974,41296402114,0,10979525909,138883585,,,,avg (unlisted),259452.13,148967.2
-2026-12-20,month,unbiased/pareto-26.10-20261015,standard,unbiased/pareto-26.10-20261015,2757966426,21523025,0,0,44832,,,,avg (unlisted),1551.29,890.69
+2026-12-20,month,togethercomputer/tev1-4b-experimental-20260923,standard,togethercomputer/tev1-4b-experimental-20260923,1223229766,2609204,0,793,598574,,,,avg (unlisted),684.16,392.81
+2026-12-20,month,typesafe/jev-1.13-20260917,standard,typesafe/jev-1.13-20260917,13460233979285,965039476387,0,104792803176,4070060332,,,,avg (unlisted),8050945.85,4622486.06
+2026-12-20,month,typesafe/jev-1.14-20261014,standard,typesafe/jev-1.14-20261014,11392772647199,903833985259,0,224558101580,3344438648,,,,avg (unlisted),6862907.27,3940368.48
+2026-12-20,month,typesafe/jev-1.16-20261216,standard,typesafe/jev-1.16-20261216,423569871974,41296402114,0,10979525909,138883585,,,,avg (unlisted),259448.34,148963.41
+2026-12-20,month,unbiased/pareto-26.10-20261015,standard,unbiased/pareto-26.10-20261015,2757966426,21523025,0,0,44832,,,,avg (unlisted),1551.27,890.67
 2026-12-20,month,unbiased/pareto-26.10-preview-20260929,standard,unbiased/pareto-26.10-preview-20260929,57847447,3099827,0,0,7804,,,,avg (unlisted),34.02,19.53
-2026-12-20,month,unbiased/pareto-26.9-20260917,standard,unbiased/pareto-26.9-20260917,42937874,2509224,0,0,9792,,,,avg (unlisted),25.37,14.56
+2026-12-20,month,unbiased/pareto-26.9-20260917,standard,unbiased/pareto-26.9-20260917,42937874,2509224,0,0,9792,,,,avg (unlisted),25.36,14.56
 2026-12-20,month,undi95/remm-slerp-l2-13b,standard,undi95/remm-slerp-l2-13b,254197816,15104285,0,0,120600,,,,avg (unlisted),150.3,86.3
-2026-12-20,month,upstage/solar-decide-20260928,standard,upstage/solar-decide-20260928,5186061295,3166993,0,7598096,1275447,,,,avg (unlisted),2896.22,1662.9
-2026-12-20,month,upstage/solar-decide-flash-20261008,standard,upstage/solar-decide-flash-20261008,2674938871,1601796,0,1801341,745136,,,,avg (unlisted),1493.84,857.7
+2026-12-20,month,upstage/solar-decide-20260928,standard,upstage/solar-decide-20260928,5186061295,3166993,0,7598096,1275447,,,,avg (unlisted),2896.18,1662.85
+2026-12-20,month,upstage/solar-decide-flash-20261008,standard,upstage/solar-decide-flash-20261008,2674938871,1601796,0,1801341,745136,,,,avg (unlisted),1493.81,857.68
 2026-12-20,month,upstage/solar-mini-4-5-20261125,standard,Upstage: Solar Mini 4.5,3482194991150,55513340311,0,2303161456419,133419873,0.03,0.12,0.003,list,111127.45,64117.82
-2026-12-20,month,upstage/solar-mini4-20260922,standard,upstage/solar-mini4-20260922,95437876685,1516557989,0,71568593798,21564657,,,,avg (unlisted),54112.41,31069.22
+2026-12-20,month,upstage/solar-mini4-20260922,standard,upstage/solar-mini4-20260922,95437876685,1516557989,0,71568593798,21564657,,,,avg (unlisted),54111.62,31068.42
 2026-12-20,month,upstage/solar-pro-4-contributor-20261125,standard,Upstage: Solar Pro 4 Contributor,12580099900,231300858,0,0,367478,0.09,0.36,0.018,list,1215.48,762.59
 2026-12-20,month,upstage/solar-pro4-20260810,standard,Upstage: Solar Pro 4,925367797138,11131219346,0,699124995355,30898674,0.15,0.6,0.03,list,145483.9,89961.83
 2026-12-20,month,venice/uncensored,standard,Venice: Uncensored,7763087196,616841268,0,71971026,2537167,0.19999999999999998,0.8999999999999999,0.19999999999999998,list,2107.77,2107.77
-2026-12-20,month,voyageai/rerank-2.5-20260727,standard,voyageai/rerank-2.5-20260727,117007403437,0,0,24329786,25055877,,,,avg (unlisted),65304.42,37495.22
-2026-12-20,month,voyageai/rerank-2.5-lite-20260727,standard,voyageai/rerank-2.5-lite-20260727,199289037895,0,0,29462035,7392131,,,,avg (unlisted),111227.61,63862.52
-2026-12-20,month,voyageai/rerank-3-20260930,standard,voyageai/rerank-3-20260930,62371362047,0,0,24977270023,4991395,,,,avg (unlisted),34810.83,19987.01
-2026-12-20,month,voyageai/rerank-3-lite-20260930,standard,voyageai/rerank-3-lite-20260930,86942005497,0,0,4989081755,7044294,,,,avg (unlisted),48524.25,27860.72
-2026-12-20,month,voyageai/voyage-4-20260727,standard,voyageai/voyage-4-20260727,22988092149,0,0,1701639814,14715316,,,,avg (unlisted),12830.16,7366.57
-2026-12-20,month,voyageai/voyage-4-large-20260727,standard,voyageai/voyage-4-large-20260727,32581414806,0,0,2711144222,16594047,,,,avg (unlisted),18184.41,10440.77
-2026-12-20,month,voyageai/voyage-4-lite-20260727,standard,voyageai/voyage-4-lite-20260727,93619307118,0,0,4599409158,19197067,,,,avg (unlisted),52251.0,30000.47
-2026-12-20,month,voyageai/voyage-code-4-20260812,standard,voyageai/voyage-code-4-20260812,3465403289,0,0,1191330508,588637,,,,avg (unlisted),1934.12,1110.49
-2026-12-20,month,voyageai/voyage-multimodal-3.5-20260727,standard,voyageai/voyage-multimodal-3.5-20260727,7291824156,0,0,0,15832699,,,,avg (unlisted),4069.73,2336.68
+2026-12-20,month,voyageai/rerank-2.5-20260727,standard,voyageai/rerank-2.5-20260727,117007403437,0,0,24329786,25055877,,,,avg (unlisted),65303.46,37494.27
+2026-12-20,month,voyageai/rerank-2.5-lite-20260727,standard,voyageai/rerank-2.5-lite-20260727,199289037895,0,0,29462035,7392131,,,,avg (unlisted),111225.99,63860.89
+2026-12-20,month,voyageai/rerank-3-20260930,standard,voyageai/rerank-3-20260930,62371362047,0,0,24977270023,4991395,,,,avg (unlisted),34810.33,19986.5
+2026-12-20,month,voyageai/rerank-3-lite-20260930,standard,voyageai/rerank-3-lite-20260930,86942005497,0,0,4989081755,7044294,,,,avg (unlisted),48523.54,27860.01
+2026-12-20,month,voyageai/voyage-4-20260727,standard,voyageai/voyage-4-20260727,22988092149,0,0,1701639814,14715316,,,,avg (unlisted),12829.97,7366.39
+2026-12-20,month,voyageai/voyage-4-large-20260727,standard,voyageai/voyage-4-large-20260727,32581414806,0,0,2711144222,16594047,,,,avg (unlisted),18184.14,10440.5
+2026-12-20,month,voyageai/voyage-4-lite-20260727,standard,voyageai/voyage-4-lite-20260727,93619307118,0,0,4599409158,19197067,,,,avg (unlisted),52250.24,29999.7
+2026-12-20,month,voyageai/voyage-code-4-20260812,standard,voyageai/voyage-code-4-20260812,3465403289,0,0,1191330508,588637,,,,avg (unlisted),1934.09,1110.47
+2026-12-20,month,voyageai/voyage-multimodal-3.5-20260727,standard,voyageai/voyage-multimodal-3.5-20260727,7291824156,0,0,0,15832699,,,,avg (unlisted),4069.67,2336.62
 2026-12-20,month,writer/palmyra-x5-20250428,standard,Writer: Palmyra X5,174598918,33242027,0,1370408,74421,0.6,6.0,0.6,list,304.21,304.21
 2026-12-20,month,x-ai/grok-4.20-20260309,standard,SpaceXSI: Grok 4.20,79996094331,4710564964,0,15760537096,15233408,1.25,2.5,0.19999999999999998,list,111771.53,69773.58
 2026-12-20,month,x-ai/grok-4.20-multi-agent-20260309,standard,SpaceXSI: Grok 4.20 Multi-Agent,4113633052,325642665,0,28057429,60293,1.25,2.5,0.19999999999999998,list,5956.15,3796.49
@@ -728,23 +728,23 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,month,x-ai/grok-4.6-20260810,standard,SpaceXSI: Grok 4.6,139726981169,7498585679,0,13554445786,4187643,2.0,6.0,0.5,list,324445.48,219650.24
 2026-12-20,month,x-ai/grok-4.7-20260916,batch,SpaceXSI: Grok 4.7 (batch),374440594,176351049,0,4475,163626,1.5999999999999999,4.8,0.39999999999999997,list:batch,1445.59,1220.93
 2026-12-20,month,x-ai/grok-4.7-20260916,standard,SpaceXSI: Grok 4.7,857561885400,37844778611,0,53719292631,21142648,2.0,6.0,0.5,list,1942192.44,1299021.03
-2026-12-20,month,x-ai/grok-imagine-image-2.0-20260811,standard,x-ai/grok-imagine-image-2.0-20260811,260057833,4034987200,0,2970368,964315,,,,avg (unlisted),2397.16,1376.35
+2026-12-20,month,x-ai/grok-imagine-image-2.0-20260811,standard,x-ai/grok-imagine-image-2.0-20260811,260057833,4034987200,0,2970368,964315,,,,avg (unlisted),2397.12,1376.32
 2026-12-20,month,x-ai/grok-voice-tts-1.0,standard,x-ai/grok-voice-tts-1.0,50745020,0,0,30297,1577645,,,,avg (unlisted),28.32,16.26
-2026-12-20,month,xiaomi/mimo-v2.5-20260422,standard,xiaomi/mimo-v2.5-20260422,17825229681,606450805,0,0,1220117,,,,avg (unlisted),10287.13,5906.46
-2026-12-20,month,xiaomi/mimo-v2.5-pro-20260422,standard,xiaomi/mimo-v2.5-pro-20260422,7952106927,340603091,0,0,488901,,,,avg (unlisted),4628.34,2657.41
+2026-12-20,month,xiaomi/mimo-v2.5-20260422,standard,xiaomi/mimo-v2.5-20260422,17825229681,606450805,0,0,1220117,,,,avg (unlisted),10286.98,5906.31
+2026-12-20,month,xiaomi/mimo-v2.5-pro-20260422,standard,xiaomi/mimo-v2.5-pro-20260422,7952106927,340603091,0,0,488901,,,,avg (unlisted),4628.28,2657.35
 2026-12-20,month,xiaomi/mimo-v2.6-flash-20260921,standard,Xiaomi: MiMo-V2.6-Flash,6166126135806,98267490681,0,4176262417658,160181489,0.14,0.28,0.0028,list,890772.56,467776.3
 2026-12-20,month,xiaomi/mimo-v2.6-flash-mopd-20260927,standard,Xiaomi: MiMo-V2.6-Flash-MOPD,27389036015,921667408,0,5142613,765237,0.5,1.0,0.049999999999999996,list,14616.19,8453.65
 2026-12-20,month,xiaomi/mimo-v2.6-pro-20260921,standard,Xiaomi: MiMo-V2.6-Pro,3378983930816,60376175951,0,134446710645,65825115,0.435,0.87,0.0036,list,1522385.28,793538.45
 2026-12-20,month,xiaomi/mimo-v2.6-pro-ultraspeed-20260921,standard,Xiaomi: MiMo-V2.6-Pro-UltraSpeed,38232412657,594198577,0,2459546069,488429,4.35,8.7,0.036,list,171480.52,89013.21
-2026-12-20,month,z-ai/glm-4.5,standard,z-ai/glm-4.5,7814214775,818593609,0,2470,621902,,,,avg (unlisted),4818.16,2766.4
+2026-12-20,month,z-ai/glm-4.5,standard,z-ai/glm-4.5,7814214775,818593609,0,2470,621902,,,,avg (unlisted),4818.09,2766.33
 2026-12-20,month,z-ai/glm-4.5-air,standard,Z.ai: GLM 4.5 Air,10054651327,1278301797,0,26110,4081639,0.19999999999999998,1.1,0.03,list,3417.06,2562.42
-2026-12-20,month,z-ai/glm-4.5v,standard,z-ai/glm-4.5v,410224993,79420983,0,70,170812,,,,avg (unlisted),273.28,156.91
+2026-12-20,month,z-ai/glm-4.5v,standard,z-ai/glm-4.5v,410224993,79420983,0,70,170812,,,,avg (unlisted),273.28,156.9
 2026-12-20,month,z-ai/glm-4.6,standard,Z.ai: GLM 4.6,62618683419,3883826285,0,330227110,5248577,0.5,2.0,0.09999999999999999,list,39076.99,26553.26
 2026-12-20,month,z-ai/glm-4.6-20251208,standard,Z.ai: GLM 4.6V,12487069553,1035171996,0,24646,8027712,0.3,0.8999999999999999,0.049999999999999996,list,4677.78,3116.89
 2026-12-20,month,z-ai/glm-4.7-20251222,standard,Z.ai: GLM 4.7,159528028430,8466877143,0,9051432110,12604866,0.39999999999999997,1.75,0.08,list,78628.25,53103.76
 2026-12-20,month,z-ai/glm-4.7-flash-20260119,standard,Z.ai: GLM 4.7 Flash,49332670462,2722585198,0,32154903,9251688,0.060500000000000005,0.39999999999999997,0.060500000000000005,list,4073.66,4073.66
 2026-12-20,month,z-ai/glm-5-20260211,standard,Z.ai: GLM 5,130784684815,7572418190,0,333986802,7650678,0.6,1.92,0.12,list,93009.85,61621.53
-2026-12-20,month,z-ai/glm-5-turbo-20260315,standard,z-ai/glm-5-turbo-20260315,13704220832,647864081,0,5724,445969,,,,avg (unlisted),8010.22,4599.15
+2026-12-20,month,z-ai/glm-5-turbo-20260315,standard,z-ai/glm-5-turbo-20260315,13704220832,647864081,0,5724,445969,,,,avg (unlisted),8010.1,4599.03
 2026-12-20,month,z-ai/glm-5.1-20260406,standard,Z.ai: GLM 5.1,56225117034,4484495057,0,1539992698,4169457,0.966,3.036,0.1794,list,67928.39,45815.05
 2026-12-20,month,z-ai/glm-5.1-20260406,tee,Z.ai: GLM 5.1 (TEE),93614387,7273930,0,40322,39153,1.25,4.0,0.19999999999999998,list:tee,146.11,96.97
 2026-12-20,month,z-ai/glm-5.2-20260616,batch,Z.ai: GLM 5.2,12044571,7871960,0,0,34288,0.31,1.21,0.07,list x0.5 batch (assumed),13.26,11.81
@@ -812,19 +812,19 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,anthropic/claude-sonnet-5.5-20260928,standard,Anthropic: Claude Sonnet 5.5,3282240099339,54975973879,0,1101774936592,68769642,2.0,10.0,0.09999999999999999,list,7114239.94,3996111.84
 2026-12-20,week,assemblyai/assemblyai-tts-1-1-20261208,standard,assemblyai/assemblyai-tts-1-1-20261208,206353,0,0,0,6562,,,,avg (unlisted),0.1,0.06
 2026-12-20,week,assemblyai/assemblyai-tts-1-20261028,standard,assemblyai/assemblyai-tts-1-20261028,89547,0,0,422,2051,,,,avg (unlisted),0.04,0.03
-2026-12-20,week,baai/bge-base-en-v1.5-20251117,standard,baai/bge-base-en-v1.5-20251117,1127114700,0,0,0,789227,,,,avg (unlisted),560.7,322.18
+2026-12-20,week,baai/bge-base-en-v1.5-20251117,standard,baai/bge-base-en-v1.5-20251117,1127114700,0,0,0,789227,,,,avg (unlisted),560.7,322.17
 2026-12-20,week,baai/bge-large-en-v1.5-20251117,standard,baai/bge-large-en-v1.5-20251117,60985520,0,0,0,326332,,,,avg (unlisted),30.34,17.43
-2026-12-20,week,baai/bge-m3-20251117,standard,baai/bge-m3-20251117,44149755504,0,0,8517744,31287243,,,,avg (unlisted),21963.08,12619.82
+2026-12-20,week,baai/bge-m3-20251117,standard,baai/bge-m3-20251117,44149755504,0,0,8517744,31287243,,,,avg (unlisted),21962.82,12619.56
 2026-12-20,week,baidu/ernie-5.5-flash-preview-20261110,standard,Baidu: ERNIE-5.5-Flash-Preview,15709163497,226072463,0,590,297937,0.28,1.13,0.028,list,4654.03,2674.67
 2026-12-20,week,baidu/ernie-light-dt-1.0-intl-20261110,standard,Baidu: ERNIE-Light-DT-1.0,47451039,6508178,0,292,11433,1.13,3.9400000000000004,0.113,list,79.26,55.13
-2026-12-20,week,baseten/bison-1-20261120,standard,baseten/bison-1-20261120,6799343877,10478089,0,19468025,4615798,,,,avg (unlisted),3387.67,1946.53
-2026-12-20,week,baseten/elephant-1-20261021,standard,baseten/elephant-1-20261021,6755776175,5321066,0,242757,2716610,,,,avg (unlisted),3363.43,1932.6
-2026-12-20,week,baseten/groundhog-1-20261120,standard,baseten/groundhog-1-20261120,1972142933,5580529,0,70967,1407245,,,,avg (unlisted),983.85,565.31
-2026-12-20,week,baseten/joey-1-20261029,standard,baseten/joey-1-20261029,1781811800,3190910,0,123183,1934432,,,,avg (unlisted),887.98,510.23
-2026-12-20,week,baseten/mammoth-1-20261021,standard,baseten/mammoth-1-20261021,3722604997,5625089,0,21000924,2222120,,,,avg (unlisted),1854.67,1065.68
-2026-12-20,week,black-forest-labs/flux-3-1-image-20261203,standard,black-forest-labs/flux-3-1-image-20261203,88953900,1124903650,0,0,269438,,,,avg (unlisted),603.85,346.97
+2026-12-20,week,baseten/bison-1-20261120,standard,baseten/bison-1-20261120,6799343877,10478089,0,19468025,4615798,,,,avg (unlisted),3387.63,1946.49
+2026-12-20,week,baseten/elephant-1-20261021,standard,baseten/elephant-1-20261021,6755776175,5321066,0,242757,2716610,,,,avg (unlisted),3363.39,1932.56
+2026-12-20,week,baseten/groundhog-1-20261120,standard,baseten/groundhog-1-20261120,1972142933,5580529,0,70967,1407245,,,,avg (unlisted),983.84,565.3
+2026-12-20,week,baseten/joey-1-20261029,standard,baseten/joey-1-20261029,1781811800,3190910,0,123183,1934432,,,,avg (unlisted),887.97,510.22
+2026-12-20,week,baseten/mammoth-1-20261021,standard,baseten/mammoth-1-20261021,3722604997,5625089,0,21000924,2222120,,,,avg (unlisted),1854.65,1065.66
+2026-12-20,week,black-forest-labs/flux-3-1-image-20261203,standard,black-forest-labs/flux-3-1-image-20261203,88953900,1124903650,0,0,269438,,,,avg (unlisted),603.85,346.96
 2026-12-20,week,black-forest-labs/flux-3-image-20261001,standard,black-forest-labs/flux-3-image-20261001,3832389,77888800,0,0,18656,,,,avg (unlisted),40.65,23.36
-2026-12-20,week,black-forest-labs/flux-3-image-klein-20261015,standard,black-forest-labs/flux-3-image-klein-20261015,109740195,1373249350,0,0,328922,,,,avg (unlisted),737.74,423.9
+2026-12-20,week,black-forest-labs/flux-3-image-klein-20261015,standard,black-forest-labs/flux-3-image-klein-20261015,109740195,1373249350,0,0,328922,,,,avg (unlisted),737.73,423.89
 2026-12-20,week,black-forest-labs/flux.2-flex,standard,black-forest-labs/flux.2-flex,3473272,5456668,0,0,1073,,,,avg (unlisted),4.44,2.55
 2026-12-20,week,black-forest-labs/flux.2-klein-4b,standard,black-forest-labs/flux.2-klein-4b,61025304,179340566,0,0,44033,,,,avg (unlisted),119.57,68.71
 2026-12-20,week,black-forest-labs/flux.2-max,standard,black-forest-labs/flux.2-max,5328966,9930714,0,0,1482,,,,avg (unlisted),7.59,4.36
@@ -835,31 +835,31 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,bytedance-seed/seed-audio-1-0-20260630,standard,bytedance-seed/seed-audio-1-0-20260630,776759,0,0,0,10171,,,,avg (unlisted),0.39,0.22
 2026-12-20,week,bytedance-seed/seed-audio-1-5-20261128,standard,bytedance-seed/seed-audio-1-5-20261128,2536835,0,0,0,31780,,,,avg (unlisted),1.26,0.73
 2026-12-20,week,bytedance-seed/seed-tts-3-0-20261125,standard,bytedance-seed/seed-tts-3-0-20261125,7689313,0,0,0,451374,,,,avg (unlisted),3.83,2.2
-2026-12-20,week,bytedance-seed/seedream-4.5-20251203,standard,bytedance-seed/seedream-4.5-20251203,55066717,1070821424,0,0,52191,,,,avg (unlisted),560.09,321.83
-2026-12-20,week,bytedance-seed/seedream-5-0-flash-20261001,standard,bytedance-seed/seedream-5-0-flash-20261001,209041078,3401826179,0,0,325074,,,,avg (unlisted),1796.29,1032.13
-2026-12-20,week,bytedance-seed/seedream-5-0-lite-20260812,standard,bytedance-seed/seedream-5-0-lite-20260812,8527541,359352471,0,0,19466,,,,avg (unlisted),183.01,105.16
+2026-12-20,week,bytedance-seed/seedream-4.5-20251203,standard,bytedance-seed/seedream-4.5-20251203,55066717,1070821424,0,0,52191,,,,avg (unlisted),560.09,321.82
+2026-12-20,week,bytedance-seed/seedream-5-0-flash-20261001,standard,bytedance-seed/seedream-5-0-flash-20261001,209041078,3401826179,0,0,325074,,,,avg (unlisted),1796.27,1032.11
+2026-12-20,week,bytedance-seed/seedream-5-0-lite-20260812,standard,bytedance-seed/seedream-5-0-lite-20260812,8527541,359352471,0,0,19466,,,,avg (unlisted),183.01,105.15
 2026-12-20,week,bytedance-seed/seedream-5-0-pro-20260812,standard,bytedance-seed/seedream-5-0-pro-20260812,25528369,372667316,0,0,39360,,,,avg (unlisted),198.09,113.82
-2026-12-20,week,bytedance-seed/seedream-5-5-20261112,standard,bytedance-seed/seedream-5-5-20261112,226536687,3331826183,0,0,365315,,,,avg (unlisted),1770.17,1017.13
+2026-12-20,week,bytedance-seed/seedream-5-5-20261112,standard,bytedance-seed/seedream-5-5-20261112,226536687,3331826183,0,0,365315,,,,avg (unlisted),1770.15,1017.11
 2026-12-20,week,bytedance/ui-tars-1.5-7b,standard,ByteDance: UI-TARS 7B ,291842965,21464005,0,0,180292,0.09999999999999999,0.19999999999999998,0.09999999999999999,list,33.48,33.48
 2026-12-20,week,canopylabs/orpheus-3b-0.1-ft,standard,canopylabs/orpheus-3b-0.1-ft,192068,0,0,0,7989,,,,avg (unlisted),0.1,0.05
-2026-12-20,week,celeris/celeris-1.1-decision-20261203,standard,celeris/celeris-1.1-decision-20261203,2826729986,0,0,0,1104366,,,,avg (unlisted),1406.21,808.0
-2026-12-20,week,cloudflare/clairic-20261029,standard,cloudflare/clairic-20261029,6410298666,37345632,0,13905,898908,,,,avg (unlisted),3207.5,1843.0
-2026-12-20,week,cloudflare/clef,standard,cloudflare/clef,7157769251,0,0,54774171,3834370,,,,avg (unlisted),3560.76,2045.98
-2026-12-20,week,cloudflare/clef-2-20261211,standard,cloudflare/clef-2-20261211,4373642694,0,0,38792704,2342423,,,,avg (unlisted),2175.75,1250.17
-2026-12-20,week,cloudflare/clef-flash,standard,cloudflare/clef-flash,20378249117,0,0,3405290396,13700765,,,,avg (unlisted),10137.52,5824.94
-2026-12-20,week,cloudflare/clef-omni-20261009,standard,cloudflare/clef-omni-20261009,2146968566,0,0,0,780566,,,,avg (unlisted),1068.05,613.69
+2026-12-20,week,celeris/celeris-1.1-decision-20261203,standard,celeris/celeris-1.1-decision-20261203,2826729986,0,0,0,1104366,,,,avg (unlisted),1406.19,807.98
+2026-12-20,week,cloudflare/clairic-20261029,standard,cloudflare/clairic-20261029,6410298666,37345632,0,13905,898908,,,,avg (unlisted),3207.46,1842.96
+2026-12-20,week,cloudflare/clef,standard,cloudflare/clef,7157769251,0,0,54774171,3834370,,,,avg (unlisted),3560.72,2045.94
+2026-12-20,week,cloudflare/clef-2-20261211,standard,cloudflare/clef-2-20261211,4373642694,0,0,38792704,2342423,,,,avg (unlisted),2175.72,1250.14
+2026-12-20,week,cloudflare/clef-flash,standard,cloudflare/clef-flash,20378249117,0,0,3405290396,13700765,,,,avg (unlisted),10137.4,5824.82
+2026-12-20,week,cloudflare/clef-omni-20261009,standard,cloudflare/clef-omni-20261009,2146968566,0,0,0,780566,,,,avg (unlisted),1068.04,613.68
 2026-12-20,week,cohere/command-a-03-2025,standard,Cohere: Command A,29043404,2856157,0,958791,20598,2.5,10.0,2.5,list,101.17,101.17
 2026-12-20,week,cohere/command-a-plus-05-2026,standard,Cohere: Command A+,1392500024,260132240,0,14371648,232564,0.3,1.5,0.15,list,807.95,703.51
 2026-12-20,week,cohere/command-r-08-2024,standard,Cohere: Command R (08-2024),94713468,18035795,0,7844,91913,0.15,0.6,0.15,list,25.03,25.03
 2026-12-20,week,cohere/command-r-plus-08-2024,standard,Cohere: Command R+ (08-2024),12057757,1242572,0,10,9913,2.5,10.0,2.5,list,42.57,42.57
 2026-12-20,week,cohere/command-r7b-12-2024,standard,Cohere: Command R7B (12-2024),254967072,30493997,0,9802453,175977,0.0375,0.15,0.0375,list,14.14,14.14
 2026-12-20,week,cohere/embed-5-fast-20261029,standard,cohere/embed-5-fast-20261029,1010780976,0,0,633555,431891,,,,avg (unlisted),502.83,288.92
-2026-12-20,week,cohere/embed-5-pro-20261029,standard,cohere/embed-5-pro-20261029,2150125746,0,0,55389914,1057373,,,,avg (unlisted),1069.62,614.59
+2026-12-20,week,cohere/embed-5-pro-20261029,standard,cohere/embed-5-pro-20261029,2150125746,0,0,55389914,1057373,,,,avg (unlisted),1069.61,614.58
 2026-12-20,week,cohere/embed-english-v3.0-20261203,standard,cohere/embed-english-v3.0-20261203,6274418,0,0,8,15414,,,,avg (unlisted),3.12,1.79
 2026-12-20,week,cohere/embed-multilingual-v3.0-20261203,standard,cohere/embed-multilingual-v3.0-20261203,73705827,0,0,21723,75807,,,,avg (unlisted),36.67,21.07
 2026-12-20,week,cohere/embed-v4.0,standard,cohere/embed-v4.0,374313702,0,0,291518,257043,,,,avg (unlisted),186.21,106.99
-2026-12-20,week,cohere/rerank-5-fast-20261028,standard,cohere/rerank-5-fast-20261028,14302608702,0,0,5099281,925804,,,,avg (unlisted),7115.09,4088.27
-2026-12-20,week,cohere/rerank-5-pro-20261028,standard,cohere/rerank-5-pro-20261028,8662810643,0,0,7704909,535508,,,,avg (unlisted),4309.47,2476.19
+2026-12-20,week,cohere/rerank-5-fast-20261028,standard,cohere/rerank-5-fast-20261028,14302608702,0,0,5099281,925804,,,,avg (unlisted),7115.0,4088.19
+2026-12-20,week,cohere/rerank-5-pro-20261028,standard,cohere/rerank-5-pro-20261028,8662810643,0,0,7704909,535508,,,,avg (unlisted),4309.42,2476.14
 2026-12-20,week,deepgram/aura-2-20260716,standard,deepgram/aura-2-20260716,401538,0,0,5351,20043,,,,avg (unlisted),0.2,0.11
 2026-12-20,week,deepgram/flux-tts-20260812,standard,deepgram/flux-tts-20260812,1150798,0,0,0,68069,,,,avg (unlisted),0.57,0.33
 2026-12-20,week,deepseek/deepseek-chat-v3,standard,DeepSeek: DeepSeek V3,15007238285,1277056396,0,453715644,7635642,0.2574,1.0287,0.2574,list,5176.57,5176.57
@@ -880,8 +880,8 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,deepseek/deepseek-v4.1-flash-20261017,batch,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),57342210746,12511073590,0,52587868,31116345,0.035,0.149,0.0029,list:batch,3871.13,2950.78
 2026-12-20,week,deepseek/deepseek-v4.1-flash-20261017,standard,DeepSeek: DeepSeek V4.1 Flash 1017,57273003608724,821684955038,0,778903749751,1181448755,0.098,0.29400000000000004,0.0029400000000000003,list,5854329.73,3132143.87
 2026-12-20,week,deepseek/deepseek-v4.1-flash-20261017,tee,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),25521132682,236367837,0,0,263342,0.3,1.2,0.006,list:tee,7939.98,4188.37
-2026-12-20,week,deepseek/deepseek-v4.1-flash-20261214,batch,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),18462609852,6411658109,0,0,7167261,0.045,0.19999999999999998,0.002,list:batch,2113.15,1716.2
-2026-12-20,week,deepseek/deepseek-v4.1-flash-20261214,standard,DeepSeek: DeepSeek V4.1 Flash 1214,97193733796609,1084906358630,0,1173045139538,914997452,0.034,0.6,0.016499999999999997,list,3955530.76,3105085.59
+2026-12-20,week,deepseek/deepseek-v4.1-flash-20261214,batch,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),18462609852,6411658109,0,0,7167261,0.045,0.09999999999999999,0.002,list:batch,1471.98,1075.04
+2026-12-20,week,deepseek/deepseek-v4.1-flash-20261214,standard,DeepSeek: DeepSeek V4.1 Flash 1214,97193733945960,1084906563327,0,1173045139538,914997454,0.034,0.6,0.016499999999999997,list,3955530.89,3105085.72
 2026-12-20,week,deepseek/deepseek-v4.1-flash-20261214,tee,DeepSeek: DeepSeek V4.1 Flash 1214 (TEE),35508558966,193192902,0,97915,186466,0.55,1.4,0.077,list:tee,19800.18,11402.4
 2026-12-20,week,elevenlabs/eleven-flash-v2-20260930,standard,elevenlabs/eleven-flash-v2-20260930,156519,0,0,0,5214,,,,avg (unlisted),0.08,0.04
 2026-12-20,week,elevenlabs/eleven-flash-v2.5-20260930,standard,elevenlabs/eleven-flash-v2.5-20260930,8260438,0,0,6278,686814,,,,avg (unlisted),4.11,2.36
@@ -936,7 +936,7 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,google/gemini-3.8-flash-lite-tts-20260922,batch,google/gemini-3.8-flash-lite-tts-20260922,261350,2165075,0,0,5255,,,,avg (unlisted),1.21,0.69
 2026-12-20,week,google/gemini-3.8-flash-lite-tts-20260922,standard,google/gemini-3.8-flash-lite-tts-20260922,61343640,287560548,0,8728512,1100265,,,,avg (unlisted),173.57,99.73
 2026-12-20,week,google/gemini-3.8-flash-tts-20260922,standard,google/gemini-3.8-flash-tts-20260922,276276135,988634997,0,34917185,3977928,,,,avg (unlisted),629.25,361.56
-2026-12-20,week,google/gemini-3.8-live,standard,google/gemini-3.8-live,546268394,9623782,0,905147,13261,,,,avg (unlisted),276.54,158.9
+2026-12-20,week,google/gemini-3.8-live,standard,google/gemini-3.8-live,546268394,9623782,0,905147,13261,,,,avg (unlisted),276.54,158.89
 2026-12-20,week,google/gemini-4-argon-20261013,batch,Google: Gemini 4 Argon (batch),1187930001,122656080,0,110815811,203001,2.0,10.0,0.09999999999999999,list:batch,3602.42,2473.89
 2026-12-20,week,google/gemini-4-argon-20261013,standard,Google: Gemini 4 Argon,222299350046,7462072195,0,11576534510,7633931,4.0,20.0,0.19999999999999998,list,1038438.84,616070.08
 2026-12-20,week,google/gemini-4-carbon-20261110,batch,Google: Gemini 4 Carbon (batch),91898672,31819575,0,0,33077,2.0,10.0,0.09999999999999999,list:batch,501.99,414.69
@@ -945,13 +945,13 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,google/gemini-4-hydrogen-20261112,standard,Google: Gemini 4 Hydrogen,720610267228,22503935759,0,195563743031,16649655,1.5,7.5,0.075,list,1249694.92,736260.1
 2026-12-20,week,google/gemini-4-neon-20261118,batch,Google: Gemini 4 Neon (batch),557670440,337826457,0,119110772,151204,1.5,7.5,0.075,list:batch,3370.2,2972.86
 2026-12-20,week,google/gemini-4-neon-20261118,standard,Google: Gemini 4 Neon,3247271192126,48774548907,0,491634434862,28937476,3.0,15.0,0.15,list,10473431.81,5846070.36
-2026-12-20,week,google/gemini-decision-1-20261111,standard,google/gemini-decision-1-20261111,153813131988,0,0,5722715058,59668023,,,,avg (unlisted),76517.07,43966.12
-2026-12-20,week,google/gemini-decision-2-20261215,standard,google/gemini-decision-2-20261215,92916166181,0,0,6755868598,37104168,,,,avg (unlisted),46222.8,26559.26
+2026-12-20,week,google/gemini-decision-1-20261111,standard,google/gemini-decision-1-20261111,153813131988,0,0,5722715058,59668023,,,,avg (unlisted),76516.17,43965.21
+2026-12-20,week,google/gemini-decision-2-20261215,standard,google/gemini-decision-2-20261215,92916166181,0,0,6755868598,37104168,,,,avg (unlisted),46222.25,26558.72
 2026-12-20,week,google/gemini-embedding-001,batch,google/gemini-embedding-001,9032,0,0,0,260,,,,avg (unlisted),0.0,0.0
-2026-12-20,week,google/gemini-embedding-001,standard,google/gemini-embedding-001,20209056541,0,0,11435269915,54958637,,,,avg (unlisted),10053.35,5776.58
+2026-12-20,week,google/gemini-embedding-001,standard,google/gemini-embedding-001,20209056541,0,0,11435269915,54958637,,,,avg (unlisted),10053.24,5776.46
 2026-12-20,week,google/gemini-embedding-2,batch,google/gemini-embedding-2,40727632,0,0,0,626336,,,,avg (unlisted),20.26,11.64
-2026-12-20,week,google/gemini-embedding-2,standard,google/gemini-embedding-2,31766202915,0,0,13325184215,55200081,,,,avg (unlisted),15802.66,9080.09
-2026-12-20,week,google/gemini-embedding-2-preview,standard,google/gemini-embedding-2-preview,2065185101,0,0,3183275,2611245,,,,avg (unlisted),1027.36,590.31
+2026-12-20,week,google/gemini-embedding-2,standard,google/gemini-embedding-2,31766202915,0,0,13325184215,55200081,,,,avg (unlisted),15802.48,9079.9
+2026-12-20,week,google/gemini-embedding-2-preview,standard,google/gemini-embedding-2-preview,2065185101,0,0,3183275,2611245,,,,avg (unlisted),1027.35,590.3
 2026-12-20,week,google/gemini-helium-20261218,batch,Google: Gemini Helium (batch),123818732,47691993,0,52201378,53140,0.75,3.75,0.0375,list:batch,271.71,227.6
 2026-12-20,week,google/gemini-helium-20261218,standard,Google: Gemini Helium,53236435291,1967470255,0,6013167512,1292162,1.5,7.5,0.075,list,94610.68,56679.72
 2026-12-20,week,google/gemini-live-1,standard,google/gemini-live-1,198601375,5469182,0,594369,7121,,,,avg (unlisted),101.52,58.33
@@ -977,8 +977,8 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,google/lyria-4-20261215,standard,Google: Lyria 4,5461390,11725497,0,31911,18486,0.0,0.0,0.0,list,0.0,0.0
 2026-12-20,week,gryphe/mythomax-l2-13b,standard,MythoMax 13B,171517418,21349009,0,10290915,163294,0.08,0.11,0.08,list,16.07,16.07
 2026-12-20,week,hexgrad/kokoro-82m,standard,hexgrad/kokoro-82m,43505485,0,0,5296,1069474,,,,avg (unlisted),21.64,12.44
-2026-12-20,week,heygen/heygen-decision-1-20261112,standard,heygen/heygen-decision-1-20261112,1318945020,0,0,0,259791,,,,avg (unlisted),656.13,377.01
-2026-12-20,week,heygen/heygen-decision-1-turbo-20261112,standard,heygen/heygen-decision-1-turbo-20261112,1487593329,0,0,0,456527,,,,avg (unlisted),740.03,425.22
+2026-12-20,week,heygen/heygen-decision-1-20261112,standard,heygen/heygen-decision-1-20261112,1318945020,0,0,0,259791,,,,avg (unlisted),656.12,377.0
+2026-12-20,week,heygen/heygen-decision-1-turbo-20261112,standard,heygen/heygen-decision-1-turbo-20261112,1487593329,0,0,0,456527,,,,avg (unlisted),740.02,425.21
 2026-12-20,week,heygen/heygen-voice-1-20261009,standard,heygen/heygen-voice-1-20261009,1136171,0,0,0,23488,,,,avg (unlisted),0.57,0.32
 2026-12-20,week,heygen/heygen-voice-1-turbo-20261009,free,heygen/heygen-voice-1-turbo-20261009,28935599,0,0,0,198123,0,0,0,free,0.0,0.0
 2026-12-20,week,heygen/heygen-voice-1-turbo-20261009,standard,heygen/heygen-voice-1-turbo-20261009,16104902,0,0,0,317345,,,,avg (unlisted),8.01,4.6
@@ -993,8 +993,8 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,inference-net/schematron-v2-turbo-20260902,standard,Inference.net: Schematron V2 Turbo,223688115,6591455,0,0,44396,0.03,0.15,0.03,list,7.7,7.7
 2026-12-20,week,intfloat/e5-base-v2-20251117,standard,intfloat/e5-base-v2-20251117,3883572,0,0,0,12665,,,,avg (unlisted),1.93,1.11
 2026-12-20,week,intfloat/e5-large-v2-20251117,standard,intfloat/e5-large-v2-20251117,160276414,0,0,0,20311,,,,avg (unlisted),79.73,45.81
-2026-12-20,week,intfloat/multilingual-e5-large-20251117,standard,intfloat/multilingual-e5-large-20251117,2260842165,0,0,0,697476,,,,avg (unlisted),1124.7,646.24
-2026-12-20,week,jaredpalmer/kev-4b-20260924,standard,jaredpalmer/kev-4b-20260924,865370323,268192640,0,0,997381,,,,avg (unlisted),563.91,324.02
+2026-12-20,week,intfloat/multilingual-e5-large-20251117,standard,intfloat/multilingual-e5-large-20251117,2260842165,0,0,0,697476,,,,avg (unlisted),1124.68,646.23
+2026-12-20,week,jaredpalmer/kev-4b-20260924,standard,jaredpalmer/kev-4b-20260924,865370323,268192640,0,0,997381,,,,avg (unlisted),563.9,324.01
 2026-12-20,week,juice/juice-1-20261215,standard,MagicPath: Juice 1,10805235,266790918,0,0,8478,3.1999999999999997,17.6,3.1999999999999997,list,4730.1,4730.1
 2026-12-20,week,krea/k3-edit-20260914,standard,krea/k3-edit-20260914,2846739,71530275,0,0,17133,,,,avg (unlisted),37.0,21.26
 2026-12-20,week,krea/krea-2-large-20260720,standard,krea/krea-2-large-20260720,741876,14913100,0,0,3572,,,,avg (unlisted),7.79,4.47
@@ -1004,10 +1004,10 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,langchain/raven-1-20261208,free,langchain/raven-1-20261208,24913772901,0,0,0,3374877,0,0,0,free,0.0,0.0
 2026-12-20,week,langchain/raven-1-20261208,standard,langchain/raven-1-20261208,756801075,0,0,0,57246,,,,avg (unlisted),376.48,216.32
 2026-12-20,week,levanto/sage2-20261209,standard,levanto/sage2-20261209,370810685,1837135,0,0,198162,,,,avg (unlisted),185.38,106.52
-2026-12-20,week,liquid/d1-ultra-20261015,standard,liquid/d1-ultra-20261015,492327549773,0,0,0,61179508,,,,avg (unlisted),244917.08,140727.45
-2026-12-20,week,liquid/d1.2-20261116,standard,liquid/d1.2-20261116,51409272049,0,0,0,50539956,,,,avg (unlisted),25574.45,14694.88
-2026-12-20,week,liquid/d1.3-20261210,standard,liquid/d1.3-20261210,11662677734,0,0,0,5371812,,,,avg (unlisted),5801.81,3333.67
-2026-12-20,week,liquid/d1.3-ultra-20261130,standard,liquid/d1.3-ultra-20261130,69848664646,0,0,0,38067103,,,,avg (unlisted),34747.46,19965.62
+2026-12-20,week,liquid/d1-ultra-20261015,standard,liquid/d1-ultra-20261015,492327549773,0,0,0,61179508,,,,avg (unlisted),244914.19,140724.57
+2026-12-20,week,liquid/d1.2-20261116,standard,liquid/d1.2-20261116,51409272049,0,0,0,50539956,,,,avg (unlisted),25574.15,14694.58
+2026-12-20,week,liquid/d1.3-20261210,standard,liquid/d1.3-20261210,11662677734,0,0,0,5371812,,,,avg (unlisted),5801.74,3333.6
+2026-12-20,week,liquid/d1.3-ultra-20261130,standard,liquid/d1.3-ultra-20261130,69848664646,0,0,0,38067103,,,,avg (unlisted),34747.05,19965.21
 2026-12-20,week,liquid/lfm-2.5-24b-a2b-20261012,standard,LiquidAI: LFM2.5-24B-A2B,755695201,96258040,0,0,73154,0.049999999999999996,0.7,0.024999999999999998,list,105.17,95.72
 2026-12-20,week,liquid/lfm-3-1.7b-20261106,free,LiquidAI: LFM3-1.7B (free),57669708286,3637617340,0,0,2207258,0,0,0,free,0.0,0.0
 2026-12-20,week,liquid/lfm-3-1.7b-20261106,standard,LiquidAI: LFM3-1.7B,1518336827,243955655,0,0,187244,0.08,0.19999999999999998,0.02,list,170.26,124.71
@@ -1024,8 +1024,8 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,meta/muse-glimmer-1.5-20261218,standard,Meta: Muse Glimmer 1.5,8763964368,669278651,0,1936,392528,0.3,1.2,0.04,list,3432.32,2293.01
 2026-12-20,week,meta/muse-glimmer-30b-20260810,batch,Meta: Muse Glimmer 30B (batch),1245306,619092,0,0,2096,0.24,0.96,0.032,list:batch,0.89,0.76
 2026-12-20,week,meta/muse-glimmer-30b-20260810,standard,Meta: Muse Glimmer 30B,10453275038,581401500,0,3417064,1114463,0.3,1.2,0.04,list,3833.66,2474.74
-2026-12-20,week,meta/muse-image-1.0-eval-20260824,standard,meta/muse-image-1.0-eval-20260824,271762162,1079115941,0,41216146,672524,,,,avg (unlisted),672.02,386.14
-2026-12-20,week,meta/muse-image-2-20261216,standard,meta/muse-image-2-20261216,88296548,2147739188,0,10807362,203198,,,,avg (unlisted),1112.36,639.15
+2026-12-20,week,meta/muse-image-1.0-eval-20260824,standard,meta/muse-image-1.0-eval-20260824,271762162,1079115941,0,41216146,672524,,,,avg (unlisted),672.01,386.13
+2026-12-20,week,meta/muse-image-2-20261216,standard,meta/muse-image-2-20261216,88296548,2147739188,0,10807362,203198,,,,avg (unlisted),1112.34,639.14
 2026-12-20,week,meta/muse-spark-1.1-20260709,standard,Meta: Muse Spark 1.1,3863691719,78729863,0,0,128485,1.25,4.25,0.15,list,5164.22,3039.19
 2026-12-20,week,meta/muse-spark-1.2-20260805,standard,Meta: Muse Spark 1.2,1121945583,137395002,0,686566,112214,1.25,4.25,0.15,list,1986.36,1369.29
 2026-12-20,week,meta/muse-spark-1.3-20260902,standard,Meta: Muse Spark 1.3,36627339580,3085350623,0,4114850921,3992031,1.25,4.25,0.15,list,58896.91,38751.88
@@ -1040,11 +1040,11 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,microsoft/mai-voice-2-flash-20260723,standard,microsoft/mai-voice-2-flash-20260723,479885,0,0,0,27414,,,,avg (unlisted),0.24,0.14
 2026-12-20,week,microsoft/mai-voice-2.1-20261001,standard,microsoft/mai-voice-2.1-20261001,10930664,0,0,0,295942,,,,avg (unlisted),5.44,3.12
 2026-12-20,week,microsoft/mai-voice-2.1-flash-20261001,standard,microsoft/mai-voice-2.1-flash-20261001,5754201,0,0,0,223541,,,,avg (unlisted),2.86,1.64
-2026-12-20,week,microsoft/microsoft-decision-1-20261009,standard,microsoft/microsoft-decision-1-20261009,8007659319,15313844,0,10617,4142320,,,,avg (unlisted),3991.17,2293.3
-2026-12-20,week,microsoft/microsoft-decision-1.1-20261117,standard,microsoft/microsoft-decision-1.1-20261117,54087554884,145490705,0,4153759351,41136487,,,,avg (unlisted),26979.19,15502.03
+2026-12-20,week,microsoft/microsoft-decision-1-20261009,standard,microsoft/microsoft-decision-1-20261009,8007659319,15313844,0,10617,4142320,,,,avg (unlisted),3991.12,2293.25
+2026-12-20,week,microsoft/microsoft-decision-1.1-20261117,standard,microsoft/microsoft-decision-1.1-20261117,54087554884,145490705,0,4153759351,41136487,,,,avg (unlisted),26978.87,15501.72
 2026-12-20,week,microsoft/phi-4,standard,Microsoft: Phi 4,1362957965,126301289,0,0,794514,0.07,0.14,0.07,list,113.09,113.09
 2026-12-20,week,microsoft/realtime-flash-1-20261211,standard,microsoft/realtime-flash-1-20261211,5790554,196777,0,0,822,,,,avg (unlisted),2.98,1.71
-2026-12-20,week,minimax/minimax-h3-image-20261110,standard,minimax/minimax-h3-image-20261110,209673968,143867155,0,8838050,27102,,,,avg (unlisted),175.88,101.06
+2026-12-20,week,minimax/minimax-h3-image-20261110,standard,minimax/minimax-h3-image-20261110,209673968,143867155,0,8838050,27102,,,,avg (unlisted),175.87,101.05
 2026-12-20,week,minimax/minimax-h3-image-highspeed-20261110,standard,minimax/minimax-h3-image-highspeed-20261110,12917248,14155079,0,48339,2143,,,,avg (unlisted),13.47,7.74
 2026-12-20,week,minimax/minimax-m2.5-20260211,standard,MiniMax: MiniMax M2.5,4075776107,148642943,0,0,409541,0.3,1.2,0.06,list,1401.1,912.01
 2026-12-20,week,minimax/minimax-m2.7-20260318,standard,MiniMax: MiniMax M2.7,2471372238,320691354,0,0,386888,0.6,1.7999999999999998,0.6,list,2060.07,2060.07
@@ -1063,7 +1063,7 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,mistralai/ministral-8b-2512,standard,Mistral: Ministral 3 8B 2512,5773541928,305647178,0,17425137,2543347,0.15,0.15,0.015,list,911.88,522.16
 2026-12-20,week,mistralai/mistral-5-flash-20261217,standard,Mistral: Mistral 5 Flash,568864403455,10104189456,0,4593362501,9638826,0.08399999999999999,0.24,0.01,list,50209.62,29161.63
 2026-12-20,week,mistralai/mistral-5-nano-20261217,standard,Mistral: Mistral 5 Nano,579572299589,9291221533,0,313624190,9154979,0.041999999999999996,0.12,0.005,list,25456.98,14734.9
-2026-12-20,week,mistralai/mistral-embed-2312,standard,mistralai/mistral-embed-2312,1450174339,0,0,32797220,736938,,,,avg (unlisted),721.41,414.52
+2026-12-20,week,mistralai/mistral-embed-2312,standard,mistralai/mistral-embed-2312,1450174339,0,0,32797220,736938,,,,avg (unlisted),721.41,414.51
 2026-12-20,week,mistralai/mistral-large-2512,batch,Mistral: Mistral Large 3 2512 (batch),430864395,42007173,0,0,376381,0.25,0.75,0.024999999999999998,list:batch,139.22,90.75
 2026-12-20,week,mistralai/mistral-large-2512,standard,Mistral: Mistral Large 3 2512,4670055296,507365483,0,373970240,2029474,0.5,1.5,0.049999999999999996,list,3096.08,2045.31
 2026-12-20,week,mistralai/mistral-large-4-0-20261006,standard,Mistral: Mistral Large 4,127350733889,5473367714,0,6232682183,5324381,0.7,2.0999999999999996,0.07,list,100639.59,60524.1
@@ -1097,11 +1097,11 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,morph/morph-v3-large,batch,Morph: Morph V3 Large (batch),822,20,0,0,8,0.44999999999999996,0.95,0.44999999999999996,list:batch,0.0,0.0
 2026-12-20,week,morph/morph-v3-large,standard,Morph: Morph V3 Large,9887979,8641245,0,0,6671,0.8999999999999999,1.9,0.8999999999999999,list,25.32,25.32
 2026-12-20,week,morph/prism-20261205,standard,morph/prism-20261205,61524954,0,0,0,193304,,,,avg (unlisted),30.61,17.59
-2026-12-20,week,morph/reflex-20261103,standard,morph/reflex-20261103,1172298154,0,0,0,643515,,,,avg (unlisted),583.18,335.09
+2026-12-20,week,morph/reflex-20261103,standard,morph/reflex-20261103,1172298154,0,0,0,643515,,,,avg (unlisted),583.17,335.08
 2026-12-20,week,motif-technologies/motif-3,standard,Motif Technologies: Motif 3,5244428466,372697549,0,0,137340,0.3,1.2,0.06,list,2020.57,1391.23
-2026-12-20,week,nace-ai/drex-max-20261016,standard,nace-ai/drex-max-20261016,3658815246,852402245,0,9687778,1067236,,,,avg (unlisted),2244.19,1289.49
-2026-12-20,week,nace-ai/drex-max-finance-20261110,standard,nace-ai/drex-max-finance-20261110,1499281761,287617629,0,1292143,728240,,,,avg (unlisted),888.92,510.77
-2026-12-20,week,nace-ai/drex-max-v2-20261214,standard,nace-ai/drex-max-v2-20261214,7268491926,1850190353,0,2363892,4561146,,,,avg (unlisted),4536.25,2606.49
+2026-12-20,week,nace-ai/drex-max-20261016,standard,nace-ai/drex-max-20261016,3658815246,852402245,0,9687778,1067236,,,,avg (unlisted),2244.16,1289.46
+2026-12-20,week,nace-ai/drex-max-finance-20261110,standard,nace-ai/drex-max-finance-20261110,1499281761,287617629,0,1292143,728240,,,,avg (unlisted),888.91,510.76
+2026-12-20,week,nace-ai/drex-max-v2-20261214,standard,nace-ai/drex-max-v2-20261214,7268491926,1850190353,0,2363892,4561146,,,,avg (unlisted),4536.2,2606.44
 2026-12-20,week,nace-ai/drex-v1.5-20261009,standard,nace-ai/drex-v1.5-20261009,28193273,5284120,0,0,21937,,,,avg (unlisted),16.65,9.57
 2026-12-20,week,nace-ai/drex-v2.0-20261009,standard,nace-ai/drex-v2.0-20261009,105158235,27289544,0,21432,96865,,,,avg (unlisted),65.89,37.86
 2026-12-20,week,nex-agi/nex-ic-20261217,standard,Nex AGI: Nex-IC,43089854,11468315,0,0,26160,0.6,2.4,0.012,list,53.38,40.71
@@ -1113,14 +1113,14 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,nvidia/nemotron-3-ultra-550b-a55b-20260604,free,NVIDIA: Nemotron 3 Ultra (free),3312239891114,36249968901,0,20827788052,43457354,0,0,0,free,0.0,0.0
 2026-12-20,week,nvidia/nemotron-3-ultra-550b-a55b-20260604,standard,NVIDIA: Nemotron 3 Ultra,123253629947,1568194775,0,1458716601,3399673,0.3,1.2,0.06,list,38857.92,24067.49
 2026-12-20,week,nvidia/nemotron-3.5-decision-8b-20261208,free,nvidia/nemotron-3.5-decision-8b-20261208,428277864,112284,0,40682568,100158,0,0,0,free,0.0,0.0
-2026-12-20,week,nvidia/nemotron-3.5-decision-8b-20261208,standard,nvidia/nemotron-3.5-decision-8b-20261208,7905438436,5120291,0,11275000,1723636,,,,avg (unlisted),3935.25,2261.16
+2026-12-20,week,nvidia/nemotron-3.5-decision-8b-20261208,standard,nvidia/nemotron-3.5-decision-8b-20261208,7905438436,5120291,0,11275000,1723636,,,,avg (unlisted),3935.2,2261.12
 2026-12-20,week,nvidia/nemotron-3.5-embed-1b-20261021,free,nvidia/nemotron-3.5-embed-1b-20261021,680597848,0,0,12683808,193263,0,0,0,free,0.0,0.0
-2026-12-20,week,nvidia/nemotron-3.5-embed-1b-20261021,standard,nvidia/nemotron-3.5-embed-1b-20261021,681345447,0,0,0,222827,,,,avg (unlisted),338.95,194.76
+2026-12-20,week,nvidia/nemotron-3.5-embed-1b-20261021,standard,nvidia/nemotron-3.5-embed-1b-20261021,681345447,0,0,0,222827,,,,avg (unlisted),338.94,194.75
 2026-12-20,week,nvidia/nemotron-3.5-embed-8b-20261021,free,nvidia/nemotron-3.5-embed-8b-20261021,923449194,0,0,109376890,229004,0,0,0,free,0.0,0.0
 2026-12-20,week,nvidia/nemotron-3.5-lightning-20260807,free,NVIDIA: Nemotron 3.5 Lightning (free),433523701251,12512487529,0,13238827885,9733465,0,0,0,free,0.0,0.0
 2026-12-20,week,nvidia/nemotron-3.5-lightning-20260807,standard,NVIDIA: Nemotron 3.5 Lightning,35645725190,4666725789,0,138119337,3900438,0.02,0.096,0.01,list,1160.92,982.69
 2026-12-20,week,nvidia/nemotron-3.5-rerank-8b-20261021,free,nvidia/nemotron-3.5-rerank-8b-20261021,1741558659,0,0,2061732,84739,0,0,0,free,0.0,0.0
-2026-12-20,week,nvidia/nemotron-3.5-rerank-8b-20261021,standard,nvidia/nemotron-3.5-rerank-8b-20261021,1150501800,0,0,0,116500,,,,avg (unlisted),572.34,328.86
+2026-12-20,week,nvidia/nemotron-3.5-rerank-8b-20261021,standard,nvidia/nemotron-3.5-rerank-8b-20261021,1150501800,0,0,0,116500,,,,avg (unlisted),572.33,328.85
 2026-12-20,week,nvidia/nemotron-3.5-super-vl-20261015,free,NVIDIA: Nemotron 3.5 Super VL (free),3188174685522,76234078164,0,32116588266,41549882,0,0,0,free,0.0,0.0
 2026-12-20,week,nvidia/nemotron-3.5-super-vl-20261015,standard,NVIDIA: Nemotron 3.5 Super VL,114577510510,5050488478,0,1584948879,7057198,0.15,0.47,0.02,list,19560.36,12112.82
 2026-12-20,week,openai/gpt-4.1-2025-04-14,batch,OpenAI: GPT-4.1 (batch),71865,43136,0,115001,107,1.0,4.0,1.0,list:batch,0.24,0.24
@@ -1136,7 +1136,7 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,openai/gpt-4o-mini,batch,OpenAI: GPT-4o-mini (batch),4362894241,77609816,0,4440504057,1133282,0.075,0.3,0.075,list:batch,350.5,350.5
 2026-12-20,week,openai/gpt-4o-mini,standard,OpenAI: GPT-4o-mini,139521303849,7604778550,0,5540501712,70323847,0.15,0.6,0.075,list,25491.06,20259.01
 2026-12-20,week,openai/gpt-4o-mini-2024-07-18,standard,OpenAI: GPT-4o-mini (2024-07-18),7244923474,259559886,0,157543542,7221004,0.15,0.6,0.075,list,1242.47,970.79
-2026-12-20,week,openai/gpt-4o-mini-transcribe,standard,openai/gpt-4o-mini-transcribe,619246399,171048537,0,58815988,2022824,,,,avg (unlisted),393.15,225.9
+2026-12-20,week,openai/gpt-4o-mini-transcribe,standard,openai/gpt-4o-mini-transcribe,619246399,171048537,0,58815988,2022824,,,,avg (unlisted),393.14,225.89
 2026-12-20,week,openai/gpt-4o-transcribe,standard,openai/gpt-4o-transcribe,125385394,27010824,0,602727,406538,,,,avg (unlisted),75.81,43.56
 2026-12-20,week,openai/gpt-5-2025-08-07,standard,OpenAI: GPT-5,5370652217,998795325,0,322047,1196932,1.25,10.0,0.125,list,16701.27,13680.28
 2026-12-20,week,openai/gpt-5-mini-2025-08-07,standard,OpenAI: GPT-5 Mini,47903338879,6583952905,0,69471027,10897660,0.25,2.0,0.03,list,25143.74,19874.37
@@ -1180,7 +1180,7 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,openai/gpt-6-astra-pro-20260903,standard,OpenAI: GPT-6 Astra Pro,4909325233,75629755,0,1503201672,48474,10.0,50.0,1.0,list,52874.74,30782.78
 2026-12-20,week,openai/gpt-6-luna-20260922,batch,OpenAI: GPT-6 Luna (batch),76739863302,10360802604,0,39572276998,14471264,0.049999999999999996,0.25,0.005,list:batch,6427.19,4700.55
 2026-12-20,week,openai/gpt-6-luna-20260922,standard,OpenAI: GPT-6 Luna,8272487662366,339505915150,0,2797446298809,727977465,0.09999999999999999,0.5,0.01,list,997001.72,624739.78
-2026-12-20,week,openai/gpt-6-luna-decisions-20261006,standard,openai/gpt-6-luna-decisions-20261006,70242068474,0,0,16621596006,22276293,,,,avg (unlisted),34943.16,20078.07
+2026-12-20,week,openai/gpt-6-luna-decisions-20261006,standard,openai/gpt-6-luna-decisions-20261006,70242068474,0,0,16621596006,22276293,,,,avg (unlisted),34942.75,20077.66
 2026-12-20,week,openai/gpt-6-luna-pro-20260922,batch,OpenAI: GPT-6 Luna Pro (batch),6262788631,594571601,0,303035,164825,0.049999999999999996,0.25,0.005,list:batch,461.78,320.87
 2026-12-20,week,openai/gpt-6-luna-pro-20260922,standard,OpenAI: GPT-6 Luna Pro,535151293097,14281312746,0,7721180939,7584562,0.09999999999999999,0.5,0.01,list,60655.79,36573.98
 2026-12-20,week,openai/gpt-6-sol-20260922,batch,OpenAI: GPT-6 Sol (batch),63665144,10228855,0,7425896,20379,1.0,5.0,0.09999999999999999,list:batch,114.81,86.16
@@ -1208,15 +1208,15 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,openai/gpt-audio,standard,OpenAI: GPT Audio,117567750,27481714,0,1901186,169111,2.5,10.0,2.5,list,568.74,568.74
 2026-12-20,week,openai/gpt-audio-mini,standard,OpenAI: GPT Audio Mini,518454491,166553591,0,3032176,1940831,0.6,2.4,0.6,list,710.8,710.8
 2026-12-20,week,openai/gpt-chat-latest-20260505,standard,OpenAI: GPT Chat Latest,1519683040,51266675,0,48036940,172588,5.0,30.0,0.5,list,9136.42,5717.13
-2026-12-20,week,openai/gpt-image-2,standard,openai/gpt-image-2,747383737,377966308,0,42520614,579805,,,,avg (unlisted),559.83,321.67
+2026-12-20,week,openai/gpt-image-2,standard,openai/gpt-image-2,747383737,377966308,0,42520614,579805,,,,avg (unlisted),559.82,321.66
 2026-12-20,week,openai/gpt-image-2.5-flare-20260908,batch,openai/gpt-image-2.5-flare-20260908,358,7612,0,0,7,,,,avg (unlisted),0.0,0.0
-2026-12-20,week,openai/gpt-image-2.5-flare-20260908,standard,openai/gpt-image-2.5-flare-20260908,2424342929,971382789,0,201746977,1918418,,,,avg (unlisted),1689.26,970.64
+2026-12-20,week,openai/gpt-image-2.5-flare-20260908,standard,openai/gpt-image-2.5-flare-20260908,2424342929,971382789,0,201746977,1918418,,,,avg (unlisted),1689.24,970.62
 2026-12-20,week,openai/gpt-image-2.5-sunburst-20260908,batch,openai/gpt-image-2.5-sunburst-20260908,890442,990980,0,0,2713,,,,avg (unlisted),0.94,0.54
-2026-12-20,week,openai/gpt-image-2.5-sunburst-20260908,standard,openai/gpt-image-2.5-sunburst-20260908,2118736454,703638631,0,433837959,1094372,,,,avg (unlisted),1404.04,806.75
+2026-12-20,week,openai/gpt-image-2.5-sunburst-20260908,standard,openai/gpt-image-2.5-sunburst-20260908,2118736454,703638631,0,433837959,1094372,,,,avg (unlisted),1404.02,806.73
 2026-12-20,week,openai/gpt-image-2.6-flare-20261104,batch,openai/gpt-image-2.6-flare-20261104,21706,89712,0,0,47,,,,avg (unlisted),0.06,0.03
-2026-12-20,week,openai/gpt-image-2.6-flare-20261104,standard,openai/gpt-image-2.6-flare-20261104,482236801,518379124,0,158991631,351487,,,,avg (unlisted),497.77,286.02
+2026-12-20,week,openai/gpt-image-2.6-flare-20261104,standard,openai/gpt-image-2.6-flare-20261104,482236801,518379124,0,158991631,351487,,,,avg (unlisted),497.77,286.01
 2026-12-20,week,openai/gpt-image-2.6-sunburst-20261104,batch,openai/gpt-image-2.6-sunburst-20261104,399483,2936847,0,54463,772,,,,avg (unlisted),1.66,0.95
-2026-12-20,week,openai/gpt-image-2.6-sunburst-20261104,standard,openai/gpt-image-2.6-sunburst-20261104,1604755586,1057347548,0,103199953,633481,,,,avg (unlisted),1324.31,760.94
+2026-12-20,week,openai/gpt-image-2.6-sunburst-20261104,standard,openai/gpt-image-2.6-sunburst-20261104,1604755586,1057347548,0,103199953,633481,,,,avg (unlisted),1324.29,760.92
 2026-12-20,week,openai/gpt-oss-120b,batch,OpenAI: gpt-oss-120b (batch),45619181,21145490,0,0,79160,0.0296,0.136,0.0296,list:batch,4.23,4.23
 2026-12-20,week,openai/gpt-oss-120b,standard,OpenAI: gpt-oss-120b,394814265247,45703414193,0,74015726516,101183431,0.037,0.16999999999999998,0.0185,list,22377.71,18725.68
 2026-12-20,week,openai/gpt-oss-20b,batch,OpenAI: gpt-oss-20b (batch),745021485,172811037,0,0,345840,0.024,0.112,0.024,list:batch,37.24,37.24
@@ -1224,23 +1224,23 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,openai/gpt-oss-safeguard-20b,standard,OpenAI: gpt-oss-safeguard-20b,9927605369,987079400,0,514166152,4220556,0.16999999999999998,0.36,0.09,list,2043.04,1645.94
 2026-12-20,week,openai/gpt-realtime-2.1,standard,openai/gpt-realtime-2.1,88972892,4213039,0,6427031,12738,,,,avg (unlisted),46.36,26.64
 2026-12-20,week,openai/text-embedding-3-large,batch,openai/text-embedding-3-large,12475,0,0,12475,3,,,,avg (unlisted),0.01,0.0
-2026-12-20,week,openai/text-embedding-3-large,standard,openai/text-embedding-3-large,27599403919,0,0,1373636975,41729212,,,,avg (unlisted),13729.81,7889.04
-2026-12-20,week,openai/text-embedding-3-small,standard,openai/text-embedding-3-small,154249075979,0,0,7372800240,164947874,,,,avg (unlisted),76733.94,44090.73
-2026-12-20,week,openai/text-embedding-ada-002,standard,openai/text-embedding-ada-002,1787464165,0,0,276439205,8786607,,,,avg (unlisted),889.21,510.93
-2026-12-20,week,parallel/decisions-fast-20261106,standard,parallel/decisions-fast-20261106,502199207,0,0,0,79278,,,,avg (unlisted),249.83,143.55
+2026-12-20,week,openai/text-embedding-3-large,standard,openai/text-embedding-3-large,27599403919,0,0,1373636975,41729212,,,,avg (unlisted),13729.65,7888.88
+2026-12-20,week,openai/text-embedding-3-small,standard,openai/text-embedding-3-small,154249075979,0,0,7372800240,164947874,,,,avg (unlisted),76733.04,44089.82
+2026-12-20,week,openai/text-embedding-ada-002,standard,openai/text-embedding-ada-002,1787464165,0,0,276439205,8786607,,,,avg (unlisted),889.2,510.92
+2026-12-20,week,parallel/decisions-fast-20261106,standard,parallel/decisions-fast-20261106,502199207,0,0,0,79278,,,,avg (unlisted),249.82,143.55
 2026-12-20,week,particle-ai/particle-1-20261027,standard,Particle AI: Particle-1,45322431209,670970557,0,565272,685287,0.07,0.5,0.03,list,3508.06,2601.61
 2026-12-20,week,perceptron/perceptron-mk1-20260512,standard,Perceptron: Perceptron Mk1,37047724,4745778,0,0,64756,0.15,1.5,0.15,list,12.68,12.68
 2026-12-20,week,perceptron/perceptron-mk1.5-20260925,standard,Perceptron: Perceptron Mk1.5,100475429,14577128,0,0,60331,0.15,1.5,0.15,list,36.94,36.94
 2026-12-20,week,perplexity/guardian-1-decider-20261216,free,perplexity/guardian-1-decider-20261216,328160,1280,0,0,337,0,0,0,free,0.0,0.0
-2026-12-20,week,perplexity/guardian-1-decider-20261216,standard,perplexity/guardian-1-decider-20261216,6797480806,12377882,0,160,2641731,,,,avg (unlisted),3387.69,1946.54
-2026-12-20,week,perplexity/pplx-decider-flash-v1.2-20261016,standard,perplexity/pplx-decider-flash-v1.2-20261016,21468900147,62642775,0,4192199,10300908,,,,avg (unlisted),10711.25,6154.6
+2026-12-20,week,perplexity/guardian-1-decider-20261216,standard,perplexity/guardian-1-decider-20261216,6797480806,12377882,0,160,2641731,,,,avg (unlisted),3387.65,1946.5
+2026-12-20,week,perplexity/pplx-decider-flash-v1.2-20261016,standard,perplexity/pplx-decider-flash-v1.2-20261016,21468900147,62642775,0,4192199,10300908,,,,avg (unlisted),10711.12,6154.47
 2026-12-20,week,perplexity/pplx-decider-flash-v1.3-20261112,free,perplexity/pplx-decider-flash-v1.3-20261112,9850351259,19066615,0,3694929,3772158,0,0,0,free,0.0,0.0
-2026-12-20,week,perplexity/pplx-decider-v1.2-20261016,standard,perplexity/pplx-decider-v1.2-20261016,512123296126,1378299026,0,26305787097,264928434,,,,avg (unlisted),255450.48,146779.87
+2026-12-20,week,perplexity/pplx-decider-v1.2-20261016,standard,perplexity/pplx-decider-v1.2-20261016,512123296126,1378299026,0,26305787097,264928434,,,,avg (unlisted),255447.47,146776.86
 2026-12-20,week,perplexity/pplx-decider-v1.3-20261112,free,perplexity/pplx-decider-v1.3-20261112,946976866188,3357539273,0,124928391,199083814,0,0,0,free,0.0,0.0
-2026-12-20,week,perplexity/pplx-embed-v1-0.6B,standard,perplexity/pplx-embed-v1-0.6B,10145210810,0,0,1248976,9160389,,,,avg (unlisted),5046.92,2899.92
-2026-12-20,week,perplexity/pplx-embed-v1-4B,standard,perplexity/pplx-embed-v1-4B,2552308724,0,0,0,3127594,,,,avg (unlisted),1269.69,729.55
-2026-12-20,week,perplexity/pplx-embed-v2-context-0.6b-20261120,standard,perplexity/pplx-embed-v2-context-0.6b-20261120,21372492910,0,0,608151,5515732,,,,avg (unlisted),10632.13,6109.14
-2026-12-20,week,perplexity/pplx-embed-v2-context-9b-20261120,standard,perplexity/pplx-embed-v2-context-9b-20261120,2551958034,0,0,163372,2468640,,,,avg (unlisted),1269.52,729.45
+2026-12-20,week,perplexity/pplx-embed-v1-0.6B,standard,perplexity/pplx-embed-v1-0.6B,10145210810,0,0,1248976,9160389,,,,avg (unlisted),5046.86,2899.86
+2026-12-20,week,perplexity/pplx-embed-v1-4B,standard,perplexity/pplx-embed-v1-4B,2552308724,0,0,0,3127594,,,,avg (unlisted),1269.68,729.54
+2026-12-20,week,perplexity/pplx-embed-v2-context-0.6b-20261120,standard,perplexity/pplx-embed-v2-context-0.6b-20261120,21372492910,0,0,608151,5515732,,,,avg (unlisted),10632.0,6109.01
+2026-12-20,week,perplexity/pplx-embed-v2-context-9b-20261120,standard,perplexity/pplx-embed-v2-context-9b-20261120,2551958034,0,0,163372,2468640,,,,avg (unlisted),1269.5,729.44
 2026-12-20,week,perplexity/sonar,standard,Perplexity: Sonar,1280005915,906059212,0,112406213,2716732,1.0,1.0,1.0,list,2186.07,2186.07
 2026-12-20,week,perplexity/sonar-deep-research,standard,Perplexity: Sonar Deep Research,23088453,51757352,0,286908,6162,2.0,8.0,2.0,list,460.24,460.24
 2026-12-20,week,perplexity/sonar-pro,standard,Perplexity: Sonar Pro,475710381,278887428,0,11627993,866477,3.0,15.0,3.0,list,5610.44,5610.44
@@ -1276,11 +1276,11 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,qwen/qwen3-coder-480b-a35b-07-25,standard,Qwen: Qwen3 Coder 480B A35B,13496979375,168770701,0,617234,520661,0.3,1.0,0.09999999999999999,list,4217.86,2868.17
 2026-12-20,week,qwen/qwen3-coder-flash,standard,Qwen: Qwen3 Coder Flash,855084601,15909383,0,7478273,57563,0.195,0.975,0.039,list,182.25,115.56
 2026-12-20,week,qwen/qwen3-coder-next-2025-02-03,standard,Qwen: Qwen3 Coder Next,28728979130,283642586,0,5125961,826747,0.12,0.7999999999999999,0.07,list,3674.39,2956.17
-2026-12-20,week,qwen/qwen3-embedding-4b,standard,qwen/qwen3-embedding-4b,16427591857,0,0,129185,9832357,,,,avg (unlisted),8172.2,4695.68
-2026-12-20,week,qwen/qwen3-embedding-8b,standard,qwen/qwen3-embedding-8b,178127323202,0,0,166301184,71220702,,,,avg (unlisted),88612.6,50916.11
+2026-12-20,week,qwen/qwen3-embedding-4b,standard,qwen/qwen3-embedding-4b,16427591857,0,0,129185,9832357,,,,avg (unlisted),8172.1,4695.58
+2026-12-20,week,qwen/qwen3-embedding-8b,standard,qwen/qwen3-embedding-8b,178127323202,0,0,166301184,71220702,,,,avg (unlisted),88611.55,50915.07
 2026-12-20,week,qwen/qwen3-next-80b-a3b-instruct-2509,standard,Qwen: Qwen3 Next 80B A3B Instruct,7600575091,437901291,0,13358181,1810444,0.09999999999999999,1.1,0.07,list,1241.75,1127.74
 2026-12-20,week,qwen/qwen3-reranker-0.6b,standard,qwen/qwen3-reranker-0.6b,542694480,0,0,0,110025,,,,avg (unlisted),269.97,155.12
-2026-12-20,week,qwen/qwen3-reranker-8b,standard,qwen/qwen3-reranker-8b,14990721010,0,0,210781123,1539832,,,,avg (unlisted),7457.4,4284.96
+2026-12-20,week,qwen/qwen3-reranker-8b,standard,qwen/qwen3-reranker-8b,14990721010,0,0,210781123,1539832,,,,avg (unlisted),7457.31,4284.88
 2026-12-20,week,qwen/qwen3-tts-1.7b,standard,qwen/qwen3-tts-1.7b,289012,0,0,101,14648,,,,avg (unlisted),0.14,0.08
 2026-12-20,week,qwen/qwen3-vl-235b-a22b-instruct,standard,Qwen: Qwen3 VL 235B A22B Instruct,39462457915,1199870015,0,967687707,9923809,0.21,1.9,0.09999999999999999,list,10566.87,8396.43
 2026-12-20,week,qwen/qwen3-vl-30b-a3b-instruct,standard,Qwen: Qwen3 VL 30B A3B Instruct,10374167343,958636610,0,40359392,6689294,0.15,0.6,0.15,list,2131.31,2131.31
@@ -1296,7 +1296,7 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,qwen/qwen3.5-plus-20260420,standard,Qwen: Qwen3.5 Plus 2026-04-20,1047921766,103760988,0,267854,236060,0.3,1.7999999999999998,0.3,list,501.15,501.15
 2026-12-20,week,qwen/qwen3.6-27b-20260422,standard,Qwen: Qwen3.6 27B,6707419956,693318843,0,40382079,1538707,0.44999999999999996,3.1999999999999997,0.09999999999999999,list,5236.96,4063.16
 2026-12-20,week,qwen/qwen3.6-27b-20260422,tee,Qwen: Qwen3.6 27B (TEE),16685165,2808349,0,0,7948,0.31,3.04,0.1178,list:tee,13.71,12.11
-2026-12-20,week,qwen/qwen3.6-35b-a3b-20260415,standard,Qwen: Qwen3.6 35B A3B,204537921251,15909854229,0,16125694,45734066,0.12,0.8999999999999999,0.108,list,38863.42,37636.19
+2026-12-20,week,qwen/qwen3.6-35b-a3b-20260415,standard,Qwen: Qwen3.6 35B A3B,204537921251,15909854229,0,16125694,45734066,0.117,0.878,0.105,list,37899.79,36672.56
 2026-12-20,week,qwen/qwen3.6-flash,standard,Qwen: Qwen3.6 Flash,6467203195,524914550,0,40555183,1308398,0.1875,1.125,0.1875,list,1803.13,1803.13
 2026-12-20,week,qwen/qwen3.6-plus-04-02,standard,Qwen: Qwen3.6 Plus,8927736935,676965210,0,11788,1161474,0.325,1.95,0.325,list,4221.6,4221.6
 2026-12-20,week,qwen/qwen3.7-flash-20260727,standard,Qwen: Qwen3.7 Flash,289824988434,32134582827,0,20816646133,110796675,0.03,0.13,0.006,list,12872.25,9394.35
@@ -1329,8 +1329,8 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,recraft/recraft-v4-styles-vector-20260826,standard,recraft/recraft-v4-styles-vector-20260826,593196,9477250,0,0,2177,,,,avg (unlisted),5.01,2.88
 2026-12-20,week,recraft/recraft-v4-vector-20260514,standard,recraft/recraft-v4-vector-20260514,642428,1786900,0,0,418,,,,avg (unlisted),1.21,0.69
 2026-12-20,week,recraft/recraft-v4.1-20260514,standard,recraft/recraft-v4.1-20260514,874117,15414100,0,0,3510,,,,avg (unlisted),8.1,4.66
-2026-12-20,week,recraft/recraft-v4.1-flash-20260923,standard,recraft/recraft-v4.1-flash-20260923,32663754,581702750,0,0,139131,,,,avg (unlisted),305.63,175.61
-2026-12-20,week,recraft/recraft-v4.1-flash-v2-20261113,standard,recraft/recraft-v4.1-flash-v2-20261113,123439958,3189837775,0,0,763050,,,,avg (unlisted),1648.25,947.07
+2026-12-20,week,recraft/recraft-v4.1-flash-20260923,standard,recraft/recraft-v4.1-flash-20260923,32663754,581702750,0,0,139131,,,,avg (unlisted),305.62,175.61
+2026-12-20,week,recraft/recraft-v4.1-flash-v2-20261113,standard,recraft/recraft-v4.1-flash-v2-20261113,123439958,3189837775,0,0,763050,,,,avg (unlisted),1648.23,947.05
 2026-12-20,week,recraft/recraft-v4.1-pro-20260514,standard,recraft/recraft-v4.1-pro-20260514,589038,6654950,0,0,1513,,,,avg (unlisted),3.6,2.07
 2026-12-20,week,recraft/recraft-v4.1-pro-vector-20260514,standard,recraft/recraft-v4.1-pro-vector-20260514,188998,2655300,0,0,596,,,,avg (unlisted),1.41,0.81
 2026-12-20,week,recraft/recraft-v4.1-utility-20260514,standard,recraft/recraft-v4.1-utility-20260514,187999,4968250,0,0,1188,,,,avg (unlisted),2.57,1.47
@@ -1344,39 +1344,39 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,rekaai/reka-flash-3,standard,Reka Flash 3,13267110,45029744,0,0,26685,0.09999999999999999,0.19999999999999998,0.09999999999999999,list,10.33,10.33
 2026-12-20,week,relace/relace-apply-3,standard,Relace: Relace Apply 3,320984,252330,0,0,185,0.85,1.25,0.85,list,0.59,0.59
 2026-12-20,week,relace/relace-search-20251208,standard,Relace: Relace Search,4928394,307749,0,0,6598,1.0,3.0,1.0,list,5.85,5.85
-2026-12-20,week,respan/span-01-20260925,standard,respan/span-01-20260925,114369962,0,0,0,34949,,,,avg (unlisted),56.9,32.69
+2026-12-20,week,respan/span-01-20260925,standard,respan/span-01-20260925,114369962,0,0,0,34949,,,,avg (unlisted),56.89,32.69
 2026-12-20,week,respan/span-01-lite-20260925,free,respan/span-01-lite-20260925,789391042,0,0,0,28972,0,0,0,free,0.0,0.0
-2026-12-20,week,respan/span-01-lite-20260925,standard,respan/span-01-lite-20260925,11242586402,0,0,0,1732878,,,,avg (unlisted),5592.82,3213.59
-2026-12-20,week,respan/span-02-20261015,standard,respan/span-02-20261015,10037146473,0,0,0,5789334,,,,avg (unlisted),4993.16,2869.03
+2026-12-20,week,respan/span-01-lite-20260925,standard,respan/span-01-lite-20260925,11242586402,0,0,0,1732878,,,,avg (unlisted),5592.76,3213.53
+2026-12-20,week,respan/span-02-20261015,standard,respan/span-02-20261015,10037146473,0,0,0,5789334,,,,avg (unlisted),4993.1,2868.97
 2026-12-20,week,ricursiveai/ripple-65b-preview-20261104,standard,Ricursive: Ripple 65B Preview,170321156,174469361,0,54448,40673,0.19999999999999998,0.6,0.02,list,138.75,123.42
 2026-12-20,week,sakana/fugu-max-20260911,standard,Sakana: Fugu Max,652751474,24945690,0,1950426,26143,2.0,6.0,0.25,list,1455.18,884.02
 2026-12-20,week,sakana/fugu-ultra-20260615,standard,Sakana: Fugu Ultra,251995696,4706766,0,0,6896,5.0,30.0,0.5,list,1401.18,834.19
 2026-12-20,week,sakana/fugu-ultra-v2-20260911,standard,Sakana: Fugu Ultra v2,116149458,22445056,0,18685,7164,5.0,30.0,0.5,list,1254.1,992.76
 2026-12-20,week,sakana/namazu-20260811,standard,Sakana: Sakana Namazu,96034328,31423004,0,0,16819,1.9,6.0,0.3,list,371.0,294.18
 2026-12-20,week,sao10k/l3-lunaris-8b,standard,Sao10K: Llama 3 8B Lunaris,1589528934,250111480,0,5102556,935231,0.04,0.049999999999999996,0.04,list,76.09,76.09
-2026-12-20,week,scaledown/classify-1-20260928,standard,scaledown/classify-1-20260928,1180699914,524041,0,40988364,158427,,,,avg (unlisted),587.62,337.64
+2026-12-20,week,scaledown/classify-1-20260928,standard,scaledown/classify-1-20260928,1180699914,524041,0,40988364,158427,,,,avg (unlisted),587.61,337.64
 2026-12-20,week,scaledown/extract-20260928,standard,ScaleDown: Extract,322703919,41992158,0,181204,116246,0.04,0.0,0.04,list,12.91,12.91
 2026-12-20,week,scaledown/summarize-20260928,standard,ScaleDown: Summarize,9607290379,275713338,0,229958,3614699,0.04,0.0,0.04,list,384.29,384.29
 2026-12-20,week,scaledown/toolcall-20261201,free,scaledown/toolcall-20261201,665205765412,989650816,0,0,5363543,0,0,0,free,0.0,0.0
 2026-12-20,week,scaledown/toolcall-20261201,standard,scaledown/toolcall-20261201,3298287,15649,0,0,93,,,,avg (unlisted),1.65,0.95
 2026-12-20,week,scaledown/toolcall-fast-20261215,free,scaledown/toolcall-fast-20261215,78854687812,356396036,0,0,1977475,0,0,0,free,0.0,0.0
-2026-12-20,week,scaledown/toolcall-fast-20261215,standard,scaledown/toolcall-fast-20261215,2245600099,26858421,0,0,182644,,,,avg (unlisted),1130.47,649.56
+2026-12-20,week,scaledown/toolcall-fast-20261215,standard,scaledown/toolcall-fast-20261215,2245600099,26858421,0,0,182644,,,,avg (unlisted),1130.46,649.55
 2026-12-20,week,sentence-transformers/all-minilm-l12-v2-20251117,standard,sentence-transformers/all-minilm-l12-v2-20251117,31644734,0,0,0,137794,,,,avg (unlisted),15.74,9.05
-2026-12-20,week,sentence-transformers/all-minilm-l6-v2-20251117,standard,sentence-transformers/all-minilm-l6-v2-20251117,590724737,0,0,0,875414,,,,avg (unlisted),293.87,168.85
-2026-12-20,week,sentence-transformers/all-mpnet-base-v2-20251117,standard,sentence-transformers/all-mpnet-base-v2-20251117,1318995152,0,0,0,96820,,,,avg (unlisted),656.16,377.02
+2026-12-20,week,sentence-transformers/all-minilm-l6-v2-20251117,standard,sentence-transformers/all-minilm-l6-v2-20251117,590724737,0,0,0,875414,,,,avg (unlisted),293.86,168.85
+2026-12-20,week,sentence-transformers/all-mpnet-base-v2-20251117,standard,sentence-transformers/all-mpnet-base-v2-20251117,1318995152,0,0,0,96820,,,,avg (unlisted),656.15,377.02
 2026-12-20,week,sentence-transformers/multi-qa-mpnet-base-dot-v1-20251117,standard,sentence-transformers/multi-qa-mpnet-base-dot-v1-20251117,1801518,0,0,0,3866,,,,avg (unlisted),0.9,0.51
 2026-12-20,week,sentence-transformers/paraphrase-minilm-l6-v2-20251117,standard,sentence-transformers/paraphrase-minilm-l6-v2-20251117,1013276,0,0,0,4071,,,,avg (unlisted),0.5,0.29
 2026-12-20,week,sesame/csm-1b,standard,sesame/csm-1b,25174,0,0,0,1219,,,,avg (unlisted),0.01,0.01
 2026-12-20,week,sourceful/riverflow-v2-fast-20260130,standard,sourceful/riverflow-v2-fast-20260130,196916,3089500,0,0,740,,,,avg (unlisted),1.63,0.94
 2026-12-20,week,sourceful/riverflow-v2-pro-20260130,standard,sourceful/riverflow-v2-pro-20260130,183799,1285900,0,0,308,,,,avg (unlisted),0.73,0.42
 2026-12-20,week,sourceful/riverflow-v2.5-fast-20260605,standard,sourceful/riverflow-v2.5-fast-20260605,386105,6070450,0,0,1454,,,,avg (unlisted),3.21,1.85
-2026-12-20,week,sourceful/riverflow-v2.5-pro-20260605,standard,sourceful/riverflow-v2.5-pro-20260605,2734932,21517950,0,0,5154,,,,avg (unlisted),12.07,6.93
-2026-12-20,week,sourceful/riverflow-v2.6-pro-20261029,standard,sourceful/riverflow-v2.6-pro-20261029,1192985,37211775,0,0,8913,,,,avg (unlisted),19.11,10.98
+2026-12-20,week,sourceful/riverflow-v2.5-pro-20260605,standard,sourceful/riverflow-v2.5-pro-20260605,2734932,21517950,0,0,5154,,,,avg (unlisted),12.06,6.93
+2026-12-20,week,sourceful/riverflow-v2.6-pro-20261029,standard,sourceful/riverflow-v2.6-pro-20261029,1192985,37211775,0,0,8913,,,,avg (unlisted),19.1,10.98
 2026-12-20,week,speechify/simba-3.5-20261111,standard,speechify/simba-3.5-20261111,20666320,0,0,0,221823,,,,avg (unlisted),10.28,5.91
 2026-12-20,week,stepfun/step-3.7-flash-20260528,standard,StepFun: Step 3.7 Flash,4916488017,150872589,0,14034079,132339,0.19999999999999998,1.15,0.04,list,1156.8,763.48
 2026-12-20,week,stepfun/step-5-20261130,standard,StepFun: Step 5,20552739993,354536248,0,345402981,503402,1.0,2.7,0.09999999999999999,list,21509.99,12261.25
 2026-12-20,week,stepfun/stepaudio-3-tts-20261208,standard,stepfun/stepaudio-3-tts-20261208,136977,0,0,0,4344,,,,avg (unlisted),0.07,0.04
-2026-12-20,week,tencent/hy-image-v3.5-preview-20260922,standard,tencent/hy-image-v3.5-preview-20260922,38427263,1769825000,0,0,114791,,,,avg (unlisted),899.55,516.87
+2026-12-20,week,tencent/hy-image-v3.5-preview-20260922,standard,tencent/hy-image-v3.5-preview-20260922,38427263,1769825000,0,0,114791,,,,avg (unlisted),899.54,516.86
 2026-12-20,week,tencent/hy-mt2-1.8b-20260521,standard,Tencent: Hy-MT2-1.8B,11238760,3680788,0,0,111458,0.044,0.17700000000000002,0.044,list,1.15,1.15
 2026-12-20,week,tencent/hy-mt2-30b-a3b-20260521,standard,Tencent: Hy-MT2-30B-A3B,164936162,46915890,0,0,587720,0.074,0.295,0.074,list,26.05,26.05
 2026-12-20,week,tencent/hy-mt2-7b-20260521,standard,Tencent: Hy-MT2-7B,111449591,22499445,0,0,501356,0.074,0.295,0.074,list,14.88,14.88
@@ -1395,24 +1395,24 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,thinkingmachines/inkling-small-20260730,batch,Thinking Machines: Inkling Small (batch),2693,31666,0,0,34,0.36,0.96,0.08,list:batch,0.03,0.03
 2026-12-20,week,thinkingmachines/inkling-small-20260730,standard,Thinking Machines: Inkling Small,1162132651,212520198,0,0,728562,0.44999999999999996,1.2,0.09999999999999999,list,777.98,574.61
 2026-12-20,week,tngtech/deepseek-r1t2-chimera,standard,TNG: DeepSeek R1T2 Chimera,519300934,49761426,0,438444145,67069,1.0,2.625,0.02,list,649.92,395.47
-2026-12-20,week,typesafe/jev-1.13-20260917,standard,typesafe/jev-1.13-20260917,3950883362160,310413501072,0,31079837399,1089650837,,,,avg (unlisted),2119857.77,1218053.83
-2026-12-20,week,typesafe/jev-1.14-20261014,standard,typesafe/jev-1.14-20261014,3109109157262,223334241673,0,38505212640,853315381,,,,avg (unlisted),1657783.13,952549.33
-2026-12-20,week,typesafe/jev-1.16-20261216,standard,typesafe/jev-1.16-20261216,423569871974,41296402114,0,10979525909,138883585,,,,avg (unlisted),231255.98,132877.89
-2026-12-20,week,upstage/solar-decide-20260928,standard,upstage/solar-decide-20260928,1711372810,809833,0,4958022,404140,,,,avg (unlisted),851.76,489.41
-2026-12-20,week,upstage/solar-decide-flash-20261008,standard,upstage/solar-decide-flash-20261008,828195809,354649,0,1798620,161045,,,,avg (unlisted),412.18,236.83
+2026-12-20,week,typesafe/jev-1.13-20260917,standard,typesafe/jev-1.13-20260917,3950883362160,310413501072,0,31079837399,1089650837,,,,avg (unlisted),2119832.78,1218028.84
+2026-12-20,week,typesafe/jev-1.14-20261014,standard,typesafe/jev-1.14-20261014,3109109157262,223334241673,0,38505212640,853315381,,,,avg (unlisted),1657763.58,952529.78
+2026-12-20,week,typesafe/jev-1.16-20261216,standard,typesafe/jev-1.16-20261216,423569871974,41296402114,0,10979525909,138883585,,,,avg (unlisted),231253.25,132875.17
+2026-12-20,week,upstage/solar-decide-20260928,standard,upstage/solar-decide-20260928,1711372810,809833,0,4958022,404140,,,,avg (unlisted),851.75,489.4
+2026-12-20,week,upstage/solar-decide-flash-20261008,standard,upstage/solar-decide-flash-20261008,828195809,354649,0,1798620,161045,,,,avg (unlisted),412.17,236.83
 2026-12-20,week,upstage/solar-mini-4-5-20261125,standard,Upstage: Solar Mini 4.5,1316554541688,16454309748,0,888672567624,67839624,0.03,0.12,0.003,list,41471.15,23697.67
 2026-12-20,week,upstage/solar-pro-4-contributor-20261125,standard,Upstage: Solar Pro 4 Contributor,1178042808,25681648,0,0,40572,0.09,0.36,0.018,list,115.27,72.86
 2026-12-20,week,upstage/solar-pro4-20260810,standard,Upstage: Solar Pro 4,167742496788,1342798026,0,142980250020,2436914,0.15,0.6,0.03,list,25967.05,15902.5
 2026-12-20,week,venice/uncensored,standard,Venice: Uncensored,2071924155,135190240,0,17172930,544603,0.19999999999999998,0.8999999999999999,0.19999999999999998,list,536.06,536.06
-2026-12-20,week,voyageai/rerank-2.5-20260727,standard,voyageai/rerank-2.5-20260727,25361113305,0,0,8954355,6314638,,,,avg (unlisted),12616.34,7249.25
-2026-12-20,week,voyageai/rerank-2.5-lite-20260727,standard,voyageai/rerank-2.5-lite-20260727,20001625220,0,0,7534454,997966,,,,avg (unlisted),9950.16,5717.29
-2026-12-20,week,voyageai/rerank-3-20260930,standard,voyageai/rerank-3-20260930,15667051644,0,0,5471068454,1175800,,,,avg (unlisted),7793.85,4478.29
-2026-12-20,week,voyageai/rerank-3-lite-20260930,standard,voyageai/rerank-3-lite-20260930,19574778137,0,0,565363833,1597533,,,,avg (unlisted),9737.82,5595.28
-2026-12-20,week,voyageai/voyage-4-20260727,standard,voyageai/voyage-4-20260727,5011323558,0,0,361894128,3433602,,,,avg (unlisted),2492.97,1432.44
-2026-12-20,week,voyageai/voyage-4-large-20260727,standard,voyageai/voyage-4-large-20260727,4132008192,0,0,459934120,3460960,,,,avg (unlisted),2055.54,1181.1
-2026-12-20,week,voyageai/voyage-4-lite-20260727,standard,voyageai/voyage-4-lite-20260727,18951311614,0,0,108527390,5679609,,,,avg (unlisted),9427.67,5417.06
-2026-12-20,week,voyageai/voyage-code-4-20260812,standard,voyageai/voyage-code-4-20260812,710625405,0,0,288349109,131086,,,,avg (unlisted),353.51,203.13
-2026-12-20,week,voyageai/voyage-multimodal-3.5-20260727,standard,voyageai/voyage-multimodal-3.5-20260727,1624163199,0,0,0,3856619,,,,avg (unlisted),807.97,464.25
+2026-12-20,week,voyageai/rerank-2.5-20260727,standard,voyageai/rerank-2.5-20260727,25361113305,0,0,8954355,6314638,,,,avg (unlisted),12616.19,7249.1
+2026-12-20,week,voyageai/rerank-2.5-lite-20260727,standard,voyageai/rerank-2.5-lite-20260727,20001625220,0,0,7534454,997966,,,,avg (unlisted),9950.05,5717.17
+2026-12-20,week,voyageai/rerank-3-20260930,standard,voyageai/rerank-3-20260930,15667051644,0,0,5471068454,1175800,,,,avg (unlisted),7793.76,4478.2
+2026-12-20,week,voyageai/rerank-3-lite-20260930,standard,voyageai/rerank-3-lite-20260930,19574778137,0,0,565363833,1597533,,,,avg (unlisted),9737.71,5595.16
+2026-12-20,week,voyageai/voyage-4-20260727,standard,voyageai/voyage-4-20260727,5011323558,0,0,361894128,3433602,,,,avg (unlisted),2492.94,1432.41
+2026-12-20,week,voyageai/voyage-4-large-20260727,standard,voyageai/voyage-4-large-20260727,4132008192,0,0,459934120,3460960,,,,avg (unlisted),2055.52,1181.07
+2026-12-20,week,voyageai/voyage-4-lite-20260727,standard,voyageai/voyage-4-lite-20260727,18951311614,0,0,108527390,5679609,,,,avg (unlisted),9427.56,5416.95
+2026-12-20,week,voyageai/voyage-code-4-20260812,standard,voyageai/voyage-code-4-20260812,710625405,0,0,288349109,131086,,,,avg (unlisted),353.51,203.12
+2026-12-20,week,voyageai/voyage-multimodal-3.5-20260727,standard,voyageai/voyage-multimodal-3.5-20260727,1624163199,0,0,0,3856619,,,,avg (unlisted),807.96,464.24
 2026-12-20,week,writer/palmyra-x5-20250428,standard,Writer: Palmyra X5,43082153,5317742,0,122038,19937,0.6,6.0,0.6,list,57.76,57.76
 2026-12-20,week,x-ai/grok-4.20-20260309,standard,SpaceXSI: Grok 4.20,16933369453,1066300718,0,2699907168,3191045,1.25,2.5,0.19999999999999998,list,23832.46,14942.44
 2026-12-20,week,x-ai/grok-4.20-multi-agent-20260309,standard,SpaceXSI: Grok 4.20 Multi-Agent,844069547,72421780,0,7981401,12316,1.25,2.5,0.19999999999999998,list,1236.14,793.0
@@ -1423,13 +1423,13 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,x-ai/grok-4.6-20260810,standard,SpaceXSI: Grok 4.6,25795462132,1363028477,0,3502203598,832511,2.0,6.0,0.5,list,59769.1,40422.5
 2026-12-20,week,x-ai/grok-4.7-20260916,batch,SpaceXSI: Grok 4.7 (batch),152678983,51822992,0,0,48155,1.5999999999999999,4.8,0.39999999999999997,list:batch,493.04,401.43
 2026-12-20,week,x-ai/grok-4.7-20260916,standard,SpaceXSI: Grok 4.7,162049226122,8616052007,0,6094607394,4409442,2.0,6.0,0.5,list,375794.76,254257.84
-2026-12-20,week,x-ai/grok-imagine-image-2.0-20260811,standard,x-ai/grok-imagine-image-2.0-20260811,79930729,1668459425,0,1501002,398960,,,,avg (unlisted),869.77,499.76
+2026-12-20,week,x-ai/grok-imagine-image-2.0-20260811,standard,x-ai/grok-imagine-image-2.0-20260811,79930729,1668459425,0,1501002,398960,,,,avg (unlisted),869.76,499.75
 2026-12-20,week,x-ai/grok-voice-tts-1.0,standard,x-ai/grok-voice-tts-1.0,11658883,0,0,3479,293971,,,,avg (unlisted),5.8,3.33
 2026-12-20,week,xiaomi/mimo-v2.6-flash-20260921,standard,Xiaomi: MiMo-V2.6-Flash,1209481911735,18841323069,0,818882156536,32109368,0.14,0.28,0.0028,list,174603.04,91632.58
 2026-12-20,week,xiaomi/mimo-v2.6-flash-mopd-20260927,standard,Xiaomi: MiMo-V2.6-Flash-MOPD,4655688713,115218926,0,4222118,149933,0.5,1.0,0.049999999999999996,list,2443.06,1395.53
 2026-12-20,week,xiaomi/mimo-v2.6-pro-20260921,standard,Xiaomi: MiMo-V2.6-Pro,854400059238,14182692333,0,30577788298,15923131,0.435,0.87,0.0036,list,384002.97,199708.88
 2026-12-20,week,xiaomi/mimo-v2.6-pro-ultraspeed-20260921,standard,Xiaomi: MiMo-V2.6-Pro-UltraSpeed,6768555073,82636979,0,252060302,72877,4.35,8.7,0.036,list,30162.16,15562.38
-2026-12-20,week,z-ai/glm-4.5,standard,z-ai/glm-4.5,1434022561,134290051,0,0,98851,,,,avg (unlisted),780.18,448.29
+2026-12-20,week,z-ai/glm-4.5,standard,z-ai/glm-4.5,1434022561,134290051,0,0,98851,,,,avg (unlisted),780.18,448.28
 2026-12-20,week,z-ai/glm-4.5-air,standard,Z.ai: GLM 4.5 Air,1695999510,161769208,0,15116,1265395,0.19999999999999998,1.1,0.03,list,517.15,372.99
 2026-12-20,week,z-ai/glm-4.5v,standard,z-ai/glm-4.5v,130289158,20104967,0,0,55247,,,,avg (unlisted),74.82,42.99
 2026-12-20,week,z-ai/glm-4.6,standard,Z.ai: GLM 4.6,10459790691,859461300,0,22312688,1074868,0.5,2.0,0.09999999999999999,list,6948.82,4856.86
@@ -1437,7 +1437,7 @@ snapshot,window,model,variant,name,prompt_tokens,completion_tokens,reasoning_tok
 2026-12-20,week,z-ai/glm-4.7-20251222,standard,Z.ai: GLM 4.7,34994102233,1896142565,0,2219574227,2952621,0.39999999999999997,1.75,0.08,list,17315.89,11716.83
 2026-12-20,week,z-ai/glm-4.7-flash-20260119,standard,Z.ai: GLM 4.7 Flash,15420156493,622763913,0,1645682,2141624,0.060500000000000005,0.39999999999999997,0.060500000000000005,list,1182.03,1182.03
 2026-12-20,week,z-ai/glm-5-20260211,standard,Z.ai: GLM 5,26278383759,1377996691,0,27485660,1664598,0.6,1.92,0.12,list,18412.78,12105.97
-2026-12-20,week,z-ai/glm-5-turbo-20260315,standard,z-ai/glm-5-turbo-20260315,2706556950,126731283,0,0,76290,,,,avg (unlisted),1409.47,809.87
+2026-12-20,week,z-ai/glm-5-turbo-20260315,standard,z-ai/glm-5-turbo-20260315,2706556950,126731283,0,0,76290,,,,avg (unlisted),1409.45,809.85
 2026-12-20,week,z-ai/glm-5.1-20260406,standard,Z.ai: GLM 5.1,12344009414,985488795,0,773008512,923323,0.966,3.036,0.1794,list,14916.26,10061.36
 2026-12-20,week,z-ai/glm-5.1-20260406,tee,Z.ai: GLM 5.1 (TEE),47059212,3512115,0,40312,11493,1.25,4.0,0.19999999999999998,list:tee,72.87,48.17
 2026-12-20,week,z-ai/glm-5.2-20260616,standard,Z.ai: GLM 5.2,489908749668,18541068819,0,1967839429,27253459,0.62,2.42,0.14,list,348612.81,231034.71
