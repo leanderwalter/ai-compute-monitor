@@ -45,6 +45,7 @@ section{margin-top:2.2rem}
 .tile .reading{font-size:1.7rem;letter-spacing:-.02em;line-height:1.05;margin-top:.15rem}
 .tile .sub{font-size:.75rem;color:var(--muted);margin-top:.15rem;min-height:2.2em}
 .tile svg{display:block;width:100%;margin-top:.3rem;overflow:visible}
+.chart,.tile{min-width:0}
 .chart h3{font-size:1.05rem}
 .chart .cap{font-size:.75rem;color:var(--muted);margin:.15rem 0 .3rem}
 .chart svg{display:block;width:100%;overflow:visible}
@@ -64,6 +65,10 @@ td.na{color:var(--faint)}
 footer{margin-top:3rem;border-top:1px solid var(--rule);padding-top:.7rem;font-size:.75rem;color:var(--muted)}
 footer ol{padding-left:1.2em;margin:.4rem 0}
 footer li{margin:.15rem 0}
+.sb-row{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:.6rem;align-items:center;margin:.35rem 0}
+.sb-lab{font-size:.8rem;color:var(--muted)}
+.sb-bar{display:flex;height:2.1rem;border:1px solid var(--ink)}
+.sb-bar span{display:flex;align-items:center;padding-left:.35em;font-size:.72rem;white-space:nowrap;overflow:hidden;border-right:1px solid #fff}
 .tabbar{display:none}
 html{scroll-padding-top:1rem}
 @media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.two{grid-template-columns:1fr}}
@@ -114,6 +119,7 @@ html{scroll-padding-top:1rem}
   <div class="chart"><h3>Implied spend per day, by model</h3><p class="cap">Same models, valued at Nebius list prices. Expensive models dominate spend despite fewer tokens.</p><div id="c-nb-sp"></div></div>
  </div>
  <div class="two" style="margin-top:1.6rem">
+  <div class="chart" style="grid-column:1/-1"><h3>Tokens are not dollars</h3><p class="cap">Share of Nebius' OpenRouter tokens vs. share of implied spend, last 7 days, by model.</p><div id="c-nb-share"></div></div>
   <div class="chart"><h3>Annualized spend run rate</h3><p class="cap">7-day average × 365. Solid: list price. Dashed: 50&nbsp;% of input tokens as cache reads.</p><div id="c-nb-rr"></div></div>
   <div class="chart"><h3>Per model · last 7 days</h3><p class="cap">$/1M tokens at Nebius list price; "eff." is the blended price after the input/output split.</p><div class="scroll" id="t-nb"></div></div>
  </div>
@@ -123,7 +129,7 @@ html{scroll-padding-top:1rem}
  <div class="sec-head"><h2>GPU rental prices</h2>
   <p id="gpu-intro"></p></div>
  <div class="chart"><h3>On-demand list price, $ per GPU-hour</h3><p class="cap">Cheapest listed configuration per provider; underlined = cheapest in column. Marketplace rows are live offers (Vast.ai median, RunPod community).</p><div class="scroll" id="t-gpu"></div></div>
- <div class="chart" style="margin-top:1.6rem"><h3>Every price point today</h3><p class="cap">● on-demand &nbsp; ○ spot / community / marketplace minimum &nbsp; │ median on-demand. Includes small clouds aggregated by Shadeform.</p><div id="c-strip"></div></div>
+ <div class="chart" style="margin-top:1.6rem"><h3>Every price point today</h3><p class="cap">● on-demand &nbsp; ○ spot / community / marketplace minimum &nbsp; │ median on-demand. Includes small clouds aggregated by Shadeform. Hyperscalers sit slightly above the line, marketplaces slightly below; tap a dot for the provider.</p><div id="c-strip"></div></div>
  <div class="chart" style="margin-top:1.6rem"><h3>Rental price indices · Silicon Data</h3><p class="cap">Daily index, $ per GPU-hour. Public page shows 30 days; history accumulates from here.</p><ul class="grid" id="c-idx"></ul></div>
 </section>
 
@@ -136,9 +142,10 @@ html{scroll-padding-top:1rem}
   <div class="chart"><h3>DRAM contract (lagged)</h3><p class="cap" id="cap-con"></p><div class="scroll" id="t-con"></div></div>
  </div>
  <div class="grid g2" style="margin-top:1.6rem">
-  <div class="chart"><h3>Taiwan memory makers · monthly revenue, YoY</h3><p class="cap">Mandatory monthly filings (TWSE/TPEx), published by the 10th. Earliest hard data on memory pricing × volume.</p><div id="c-tw"></div></div>
-  <div class="chart"><h3>Micron · quarterly revenue and gross margin</h3><p class="cap">SEC filings (XBRL). HBM is the main margin driver; Q4 derived as full year minus nine months.</p><div id="c-mu"></div></div>
+  <div class="chart"><h3>Micron · quarterly revenue, $B</h3><p class="cap">SEC filings (XBRL). Q4 derived as full year minus nine months.</p><div id="c-mu"></div></div>
+  <div class="chart"><h3>Micron · gross margin, %</h3><p class="cap">HBM and tight DRAM supply drive the margin.</p><div id="c-mu-gm"></div></div>
  </div>
+ <div class="chart" style="margin-top:1.6rem"><h3>Taiwan memory makers · monthly revenue</h3><p class="cap">Mandatory monthly filings (TWSE/TPEx), published by the 10th: the earliest hard data on memory price × volume. Reading = latest month vs. same month a year ago.</p><ul class="grid" id="c-tw"></ul></div>
 </section>
 </main>
 
@@ -155,6 +162,7 @@ html{scroll-padding-top:1rem}
 </footer>
 
 <script>
+{
 const D=/*__DATA__*/null;
 const $=id=>document.getElementById(id);
 const NS='http://www.w3.org/2000/svg';
@@ -175,11 +183,11 @@ const tnum=s=>typeof s==='number'?s:new Date((s.length===7?s+'-15':s)+'T00:00:00
 
 // generic line chart: series=[{pts:[[x,y]],dash,est,label,w}]
 function lines(container,series,o={}){
- const W=o.w||560,H=o.h||200,ml=o.ml??44,mr=o.mr??(o.endLabels?90:8),mt=8,mb=20;
+ const W=o.w||Math.max(320,Math.min(700,container.clientWidth||560)),H=o.h||200,ml=o.ml??44,mr=o.mr??(o.endLabels?90:8),mt=8,mb=20;
  const s=svg(container,W,H);s.setAttribute('preserveAspectRatio','xMidYMid meet');
  const all=series.flatMap(x=>x.pts).filter(p=>p[1]!=null);if(!all.length){txt(s,ml,H/2,'History starts accumulating today.');return}
  const xs=all.map(p=>tnum(p[0]));let x0=Math.min(...xs),x1=Math.max(...xs);if(x0===x1){x0-=864e5;x1+=864e5}
- let y0=o.y0??Math.min(0,...all.map(p=>p[1])),y1=niceMax(Math.max(...all.map(p=>p[1]))*1.02);if(o.y1)y1=o.y1;
+ let y0=o.y0??Math.min(0,...all.map(p=>p[1])),ymx=Math.max(...all.map(p=>p[1])),y1=o.tight?ymx+(ymx-y0)*0.08:niceMax(ymx*1.02);if(o.y1)y1=o.y1;if(y1<=y0)y1=y0+1;
  const X=v=>ml+(tnum(v)-x0)/(x1-x0)*(W-ml-mr),Y=v=>H-mb-(v-y0)/(y1-y0)*(H-mb-mt);
  for(let i=0;i<=4;i++){const v=y0+(y1-y0)*i/4;el('line',{x1:ml,x2:W-mr,y1:Y(v),y2:Y(v),stroke:i?'#eee':'#000','stroke-width':i?1:1},s);txt(s,ml-5,Y(v)+3.5,(o.yf||fmt.T)(v),{'text-anchor':'end'})}
  const ticks=o.xticks||4;for(let i=0;i<=ticks;i++){const t=x0+(x1-x0)*i/ticks;const d=new Date(t);txt(s,X(t),H-5,o.xf?o.xf(d):d.toLocaleDateString('en-GB',{month:'short',year:'2-digit'}),{'text-anchor':i===0?'start':i===ticks?'end':'middle'})}
@@ -187,12 +195,27 @@ function lines(container,series,o={}){
   const d=pts.map((p,j)=>(j?'L':'M')+X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join('');
   el('path',{d,fill:'none',stroke:sr.color||'#000','stroke-width':sr.w||1.5,'stroke-dasharray':sr.dash?'4 3':'none','stroke-linejoin':'round'},s);
   if(pts.length===1||sr.dots)pts.forEach(p=>el('circle',{cx:X(p[0]),cy:Y(p[1]),r:2.6,fill:sr.est?'#fff':(sr.color||'#000'),stroke:sr.color||'#000'},s));
-  if(o.endLabels&&sr.label){const p=pts[pts.length-1];txt(s,X(p[0])+4,Y(p[1])+3.5,sr.label,{class:'lbl'})}});
+  if(o.endLabels&&sr.label){const p=pts[pts.length-1];(s._lab=s._lab||[]).push([sr.label,Y(p[1]),X(p[0])])}});
+ if(s._lab){s._lab.sort((a,b)=>a[1]-b[1]);let prev=-1e9;s._lab.forEach(l=>{const y=Math.max(l[1],prev+12);prev=y;txt(s,l[2]+4,y+3.5,l[0],{class:'lbl'})})}
 }
-function spark(container,pts,o={}){lines(container,[{pts,w:1.3,dash:o.dash}],Object.assign({w:220,h:56,ml:0,mr:0,yf:()=>'',xf:()=>'',xticks:1},o));
+function spark(container,pts,o={}){lines(container,[{pts,w:1.3,dash:o.dash}],Object.assign({w:220,h:56,ml:0,mr:0,yf:()=>'',xf:()=>'',xticks:1,y0:(()=>{const v=pts.map(p=>p[1]).filter(x=>x!=null);const mn=Math.min(...v),mx=Math.max(...v);return mn>0&&mn>mx*0.4?mn-(mx-mn)*0.15:Math.min(0,mn)})(),tight:1},o));
  container.querySelectorAll('text').forEach(t=>t.remove());container.querySelectorAll('line').forEach((l,i)=>{if(i)l.remove()})}
+function bars(container,pts,o={}){
+ const W=o.w||Math.max(320,Math.min(700,container.clientWidth||560)),H=o.h||200,ml=44,mr=8,mt=14,mb=20;const s=svg(container,W,H);s.setAttribute('preserveAspectRatio','xMidYMid meet');
+ const vals=pts.map(p=>p[1]);const y0=Math.min(0,...vals),y1=niceMax(Math.max(...vals)*1.05);const n=pts.length,bw=(W-ml-mr)/n;
+ const Y=v=>H-mb-(v-y0)/(y1-y0)*(H-mb-mt);
+ for(let i=0;i<=4;i++){const v=y0+(y1-y0)*i/4;el('line',{x1:ml,x2:W-mr,y1:Y(v),y2:Y(v),stroke:'#eee'},s);txt(s,ml-5,Y(v)+3.5,(o.yf||(v=>v))(v),{'text-anchor':'end'})}
+ el('line',{x1:ml,x2:W-mr,y1:Y(0),y2:Y(0),stroke:'#000'},s);
+ pts.forEach((p,i)=>{const x=ml+i*bw+bw*0.15,y=Y(Math.max(0,p[1])),h=Math.abs(Y(p[1])-Y(0));const r=el('rect',{x,y,width:bw*0.7,height:Math.max(h,.5),fill:i===n-1?'#000':(o.fill||'#9a9a9a')},s);el('title',{},r).textContent=p[0]+': '+(o.tf||(v=>v))(p[1]);
+  if(i%Math.ceil(n/6)===0)txt(s,x+bw*0.35,H-5,p[0],{'text-anchor':'middle'})});
+ const l=pts[n-1];txt(s,ml+(n-1)*bw+bw*0.85,Y(Math.max(0,l[1]))-4,(o.tf||(v=>v))(l[1]),{'text-anchor':'end',class:'lbl'});
+}
+function shareBars(container,rows,keys,labels){
+ let h='';keys.forEach((k,j)=>{h+=`<div class="sb-row"><div class="sb-lab">${labels[j]}</div><div class="sb-bar">`+rows.map((r,i)=>`<span style="width:${(Math.max(0,r[k])*100).toFixed(2)}%;background:${greys[i%greys.length]};color:${i<2?'#fff':'#000'}" title="${r.model}: ${fmt.pct(r[k],1)}">${r[k]>0.07?r.model+' '+fmt.pct(r[k]):''}</span>`).join('')+'</div></div>'});
+ container.innerHTML=h;
+}
 function stack(container,rows,names,o={}){
- const W=560,H=220,ml=44,mr=100,mt=8,mb=20;const s=svg(container,W,H);s.setAttribute('preserveAspectRatio','xMidYMid meet');
+ const W=Math.max(320,Math.min(700,container.clientWidth||560)),H=220,ml=44,mr=100,mt=8,mb=20;const s=svg(container,W,H);s.setAttribute('preserveAspectRatio','xMidYMid meet');
  const tot=rows.map(r=>r.slice(1).reduce((a,b)=>a+b,0));const y1=niceMax(Math.max(...tot));
  const x0=tnum(rows[0][0]),x1=tnum(rows[rows.length-1][0]);
  const X=v=>ml+(tnum(v)-x0)/(x1-x0)*(W-ml-mr),Y=v=>H-mb-v/y1*(H-mb-mt);
@@ -205,7 +228,7 @@ function stack(container,rows,names,o={}){
   lastY.push([n,(Y(up[up.length-1])+Y(base[base.length-1]))/2,up[up.length-1]-base[base.length-1]]);
   rows.forEach((r,j)=>base[j]=up[j])});
  // end labels, de-overlapped
- lastY.sort((a,b)=>b[1]-a[1]);let prev=1e9;lastY.forEach(l=>{let y=Math.min(l[1],prev-11);prev=y;txt(s,W-mr+4,y+3.5,l[0].replace(/ \(.*\)/,''),{class:'lbl'})});
+ lastY.sort((a,b)=>b[1]-a[1]);let prev=1e9;lastY.forEach(l=>{let y=Math.min(l[1],prev-11);prev=y;txt(s,W-mr+4,y+3.5,(t=>t.length>17?t.slice(0,16)+'…':t)(l[0].replace(/ \(.*\)/,'')),{class:'lbl'})});
 }
 function table(container,cols,rows,o={}){
  let h='<table><thead><tr>'+cols.map(c=>`<th class="${c.l?'l':''}">${c.h}</th>`).join('')+'</tr></thead><tbody>';
@@ -225,7 +248,7 @@ if(O.weekly_tokens&&O.weekly_tokens.length){const w=O.weekly_tokens,l=w[w.length
 if(O.summary&&O.summary.week){const s=O.summary.week;tiles.push({h:'OpenRouter implied spend, annualized',r:fmt.usd(+s.annualized_list),s:`list price · ${fmt.usd(+s.annualized_cache50)} if 50% cache hits · last 7 days`,pts:O.spend_hist.map(x=>[x[0],x[1]]),est:1})}
 if(N.runrate){tiles.push({h:'Nebius tokens per day on OpenRouter',r:fmt.T(N.tok_day),s:`7-day average · ${(N.runrate[N.runrate.length-1][3]/N.runrate[0][3]).toFixed(1)}× since ${fmt.date(N.runrate[0][0])}`,pts:N.runrate.map(x=>[x[0],x[3]])});
  tiles.push({h:'Nebius implied spend on OpenRouter, annualized',r:fmt.usd(N.annual),s:`list price · ${fmt.usd(N.annual_c50)} if 50% cache hits`,pts:N.runrate.map(x=>[x[0],x[1]]),est:1})}
-const top=N.table?N.table[0]:null;if(top)tiles.push({h:`Most valuable Nebius model: ${top.model}`,r:fmt.pct(top.spend_share),s:`of Nebius spend from ${fmt.pct(top.tok_share)} of its tokens · eff. ${fmt.p(top.usd_per_m)}/1M`,pts:null});
+const topN=N.table?N.table[0]:null;if(topN)tiles.push({h:`Most valuable Nebius model: ${topN.model}`,r:fmt.pct(topN.spend_share),s:`of Nebius spend from ${fmt.pct(topN.tok_share)} of its tokens · eff. ${fmt.p(topN.usd_per_m)}/1M`,pts:null});
 if(G.index){[['Neo-Cloud H100','H100 rental index, neocloud'],['Hyperscaler H100','H100 rental index, hyperscaler'],['Neo-Cloud B200','B200 rental index']].forEach(([k,h])=>{const p=G.index[k];if(p){const l=p[p.length-1];tiles.push({h,r:fmt.p(l[1]),s:`$/GPU-h · Silicon Data · ${fmt.date(l[0])} · ${fmt.chg((l[1]/p[0][1]-1)*100)} in 30d`,pts:p})}})}
 if(G.median&&G.median.H100)tiles.push({h:'H100 on-demand, median of all listings',r:fmt.p(G.median.H100),s:`$/GPU-h across ${G.strip.H100.filter(x=>x.k==='on-demand').length} listings today`,pts:G.median_hist.H100});
 const d5=(M.dram_spot||[]).find(x=>x.item.startsWith('DDR5 16Gb (2Gx8) 4800'));if(d5)tiles.push({h:'DDR5 16Gb spot',r:fmt.p(d5.v),s:`TrendForce session avg · ${fmt.date(d5.date)} · ${fmt.chg(d5.chg)} d/d`,pts:M.spot_hist[d5.item]});
@@ -245,6 +268,7 @@ if(O.by_spend){const S=O.summary.week;$('cap-spend').textContent=`${O.models_cou
 
 // ---------- Nebius
 if(N.stack_tok){stack($('c-nb-tok'),N.stack_tok,N.series);stack($('c-nb-sp'),N.stack_spend,N.series,{yf:fmt.usd});
+ {const t6=N.table.filter(r=>r.model!=='Others').slice(0,6);t6.push({model:'Rest',tok_share:1-t6.reduce((a,r)=>a+r.tok_share,0),spend_share:1-t6.reduce((a,r)=>a+r.spend_share,0)});shareBars($('c-nb-share'),t6,['tok_share','spend_share'],['Tokens','Spend'])}
  lines($('c-nb-rr'),[{pts:N.runrate.map(x=>[x[0],x[1]]),label:'list'},{pts:N.runrate.map(x=>[x[0],x[2]]),dash:1,label:'50% cache'}],{yf:fmt.usd,endLabels:1,xf:d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'short'})});
  const mx=N.table[0].spend_share;
  table($('t-nb'),[{h:'Model',l:1,f:r=>r.model},{h:'Tokens/day',f:r=>fmt.T(r.tok_day)},{h:'Token share',f:r=>fmt.pct(r.tok_share,1)},{h:'In / out $/1M',f:r=>r.p_in==null?'avg':fmt.p(r.p_in)+' / '+fmt.p(r.p_out)},{h:'Input',f:r=>r.in_share==null?'–':fmt.pct(r.in_share)},{h:'eff. $/1M',f:r=>fmt.p(r.usd_per_m)},{h:'Annualized',f:r=>fmt.usd(r.annual)},{h:'Spend share',f:r=>bar(r.spend_share,mx,40)+fmt.pct(r.spend_share,1)}],N.table.slice(0,12))}
@@ -256,13 +280,12 @@ if(G.matrix){$('gpu-intro').textContent=`${G.providers} price sources on ${G.dat
  rows.push({__grp:'Median of all on-demand listings incl. Shadeform clouds'});rows.push({provider:'Median',prices:Object.fromEntries(G.gpus.map(g=>[g,G.median[g]?[G.median[g],'']:null]))});
  table($('t-gpu'),cols,rows);
  // strip
- const W=900,rowH=34,gs=G.gpus.filter(g=>G.strip[g].length);const H=rowH*gs.length+26,ml=60,mr=10;const s=svg($('c-strip'),W,H);s.setAttribute('preserveAspectRatio','xMidYMid meet');
+ const W=Math.max(340,Math.min(1100,$('c-strip').clientWidth||900)),rowH=34,gs=G.gpus.filter(g=>G.strip[g].length);const H=rowH*gs.length+26,ml=60,mr=10;const s=svg($('c-strip'),W,H);s.setAttribute('preserveAspectRatio','xMidYMid meet');
  const xmax=niceMax(Math.max(...gs.flatMap(g=>G.strip[g].map(p=>p.v))));const X=v=>ml+v/xmax*(W-ml-mr);
  for(let v=0;v<=xmax;v+=xmax/10){el('line',{x1:X(v),x2:X(v),y1:4,y2:H-20,stroke:'#eee'},s);txt(s,X(v),H-6,'$'+v.toFixed(0),{'text-anchor':'middle'})}
  gs.forEach((g,i)=>{const y=12+i*rowH+rowH/2-6;txt(s,0,y+4,g,{class:'lbl'});el('line',{x1:ml,x2:W-mr,y1:y,y2:y,stroke:'#ddd'},s);
   G.strip[g].forEach(p=>{const c=el('circle',{cx:X(p.v),cy:y+(p.t==='hyperscaler'?-6:p.t==='marketplace'?6:0),r:3.2,fill:p.k==='on-demand'&&p.s!=='min'?'#000':'#fff',stroke:'#000','stroke-width':1},s);const t=el('title',{},c);t.textContent=`${p.p} · ${p.k}${p.var?' · '+p.var:''} · $${p.v.toFixed(2)}`});
   if(G.median[g]){el('line',{x1:X(G.median[g]),x2:X(G.median[g]),y1:y-12,y2:y+12,stroke:'#000','stroke-width':1.5},s)}});
- txt(s,W-mr,10,'upper row: hyperscalers · middle: neoclouds · lower: marketplaces (hover for provider)',{'text-anchor':'end'});
  // index small multiples
  Object.keys(G.index).sort().forEach(k=>{const li=document.createElement('li');li.className='tile';const p=G.index[k],l=p[p.length-1];li.innerHTML=`<h3>${k}</h3><div class="reading">${fmt.p(l[1])}</div><div class="sub">${fmt.date(l[0])} · ${fmt.chg((l[1]/p[0][1]-1)*100)} vs ${fmt.date(p[0][0])}</div>`;$('c-idx').appendChild(li);spark(li,p)})}
 
@@ -273,13 +296,16 @@ if(M.dram_spot){const sp=M.dram_spot;$('cap-spot').textContent=`$ per chip, dail
  table($('t-mod'),[{h:'Item',l:1,f:r=>r.item.replace(/^(Module|GDDR): /,'')},{h:'$',f:r=>r.v>=100?'$'+r.v.toFixed(0):fmt.p(r.v)},{h:'w/w',f:r=>fmt.chg(r.chg)}],M.modules);
  $('cap-con').textContent=M.contract.length?`Latest public period: ${M.contract[0].period} (published ${fmt.date(M.contract[0].date)}). Current month is members-only.`:'';
  table($('t-con'),[{h:'Item',l:1,f:r=>r.item},{h:'$',f:r=>fmt.p(r.v)},{h:'vs prior',f:r=>fmt.chg(r.chg)}],M.contract);
- const tw=Object.entries(M.tw_yoy).map(([k,p],i)=>({pts:p,label:k.replace(/ \d+$/,''),color:greys[Math.min(i,3)],w:i?1.2:1.8}));
- lines($('c-tw'),tw,{yf:v=>Math.round(v)+'%',endLabels:1,y0:Math.min(0,...tw.flatMap(s=>s.pts.map(p=>p[1])))});
- const mu=M.micron;lines($('c-mu'),[{pts:mu.revenue.map(x=>[x[2],x[1]/1000]),label:'revenue $B'},{pts:mu.gross_margin_pct.map(x=>[x[2],x[1]]),label:'gross margin %',dash:1}],{yf:v=>v.toFixed(0),endLabels:1,mr:95})}
+ Object.keys(M.tw_rev).sort().forEach(k=>{const rv=M.tw_rev[k],yy=M.tw_yoy[k]||[],l=rv[rv.length-1],y=yy[yy.length-1];const li=document.createElement('li');li.className='tile';
+  li.innerHTML=`<h3>${k.replace(/ \d+$/,'')}</h3><div class="reading">${y?fmt.chg(y[1]):'–'}</div><div class="sub">YoY · ${l[0]} · NT$${(l[1]/1e6).toFixed(1)}B in the month</div>`;$('c-tw').appendChild(li);spark(li,rv,{h:70})});
+ const mu=M.micron;const q=p=>p.replace(/^FY20(\d\d)Q(\d)$/,"Q$2 FY$1");
+ bars($('c-mu'),mu.revenue.map(x=>[q(x[0]),x[1]/1000]),{yf:v=>v.toFixed(0),tf:v=>'$'+v.toFixed(1)+'B'});
+ bars($('c-mu-gm'),mu.gross_margin_pct.map(x=>[q(x[0]),x[1]]),{yf:v=>v.toFixed(0)+'%',tf:v=>v.toFixed(1)+'%'})}
 
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 {const tabs=[...document.querySelectorAll('#tabbar a')];const secs=tabs.map(a=>document.querySelector(a.getAttribute('href')));
  const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){tabs.forEach(t=>t.classList.toggle('on',t.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-40% 0px -55% 0px'});secs.forEach(s=>s&&io.observe(s))}
+}
 </script>
 </body>
 </html>

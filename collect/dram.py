@@ -214,10 +214,12 @@ def collect_mops_backfill(latest):
                     mm = re.search(r"<td[^>]*>%s</td>(.*?)</tr>" % code, page, re.S)
                     if not mm:
                         continue
-                    # name, this month, last month, last year month, MoM %, YoY %, ...
-                    tds = [_cell(c) for c in re.findall(r"<t[dD][^>]*>(.*?)</t[dD]>", mm.group(1), re.S)]
+                                        tds = [_cell(c) for c in re.findall(r"<t[dD][^>]*>(.*?)</t[dD]>", mm.group(1), re.S)]
                     found[code] = tds
-                    rows += rev_rows(code, y, m, num(tds[1]), num(tds[4]), num(tds[5]), url, "MOPS t21sc03")
+                    # cells: name, this month, last month, same month last year, MoM %, YTD, YTD last year, YTD YoY %
+                    cur, ly = num(tds[1]), num(tds[3])
+                    yoy = (cur / ly - 1) * 100 if cur and ly else None
+                    rows += rev_rows(code, y, m, cur, num(tds[4]), yoy, url, "MOPS t21sc03")
                 save_raw(f"dram_mops_{mkt}_{y}_{m:02d}.json", found)
                 time.sleep(0.5)
             except Exception as e:
