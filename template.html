@@ -106,7 +106,11 @@ footer ol{padding-left:1.2em;margin:.4rem 0}
  <div class="sec-head"><h2>OpenRouter: tokens &amp; spend</h2>
   <p>All models and providers on OpenRouter. Spend = input and output tokens × each model's list price (upper bound: no cache data published).</p></div>
  <div class="g2">
+  <div>
   <div class="chart"><h3>Tokens per week</h3><p class="cap" id="cap-wk"></p><div id="c-wk"></div></div>
+  <div class="chart" style="margin-top:2rem"><h3>Average price, $ per 1M tokens</h3><p class="cap">Spend ÷ tokens per week. Falls when cheap models gain share.</p><div id="c-ppm"></div></div>
+  <div class="chart" style="margin-top:2rem"><h3>Spend on tokens per week</h3><p class="cap">Tokens × list price. Past weeks are estimated: OpenRouter only names the top 10 models per week; "Others" is valued at today's average price of the remaining models (tap for its share). Dots: measured from all models, 7-day window, from 20.12.2026 on.</p><div id="c-wsp"></div></div>
+  </div>
   <div class="chart"><h3>Annualized spend by model</h3><p class="cap" id="cap-spend"></p><div id="c-spend"></div></div>
  </div>
 </section>
@@ -220,7 +224,7 @@ function ts(c,series,o={}){o.yf=o.yf||fmt.T;const tf=o.tf||o.yf;
  const F=frame(c,xs,lo,hi,o);
  sr.forEach(x=>{el('path',{d:x.pts.map((p,j)=>(j?'L':'M')+F.X(tnum(p[0])).toFixed(1)+','+F.Y(p[1]).toFixed(1)).join(''),fill:'none',stroke:x.c||'#000','stroke-width':x.w||1.8,'stroke-dasharray':x.d||'none','stroke-linejoin':'round'},F.s);
   if(x.pts.length<3)x.pts.forEach(p=>el('circle',{cx:F.X(tnum(p[0])),cy:F.Y(p[1]),r:3,fill:x.c||'#000'},F.s))});
- hover(c,F,xs,t=>`${o.mon?new Date(t).toLocaleDateString('en-GB',{month:'long',year:'numeric'}):(o.week?'Week of ':'')+dTip(t)}<br>`+sr.filter(x=>x.m.has(t)).map(x=>(sr.length>1?`<b>${x.n}</b> `:'')+tf(x.m.get(t))).join('<br>'),t=>sr.filter(x=>x.m.has(t)).map(x=>F.Y(x.m.get(t))));
+ hover(c,F,xs,t=>`${o.mon?new Date(t).toLocaleDateString('en-GB',{month:'long',year:'numeric'}):(o.week?'Week of ':'')+dTip(t)}<br>`+sr.filter(x=>x.m.has(t)).map(x=>(sr.length>1?`<b>${x.n}</b> `:'')+tf(x.m.get(t))).join('<br>')+(o.extra?o.extra(t):''),t=>sr.filter(x=>x.m.has(t)).map(x=>F.Y(x.m.get(t))));
 }
 // stacked area: rows=[[date,v1..vk]]
 function stackTs(c,rows,names,o={}){o.yf=o.yf||fmt.T;const xs=rows.map(r=>tnum(r[0]));const tot=rows.map(r=>r.slice(1).reduce((a,b)=>a+b,0));
@@ -255,6 +259,16 @@ if(O.weekly_tokens){const w=O.weekly_tokens;$('cap-wk').textContent=`Sum over al
  mount('c-wk',c=>ranged(c,[['3M',92],['6M',183],['1Y',null]],'1Y',(b,d)=>ts(b,[{n:'Tokens',pts:cut(w,d)}],{week:1})))}
 if(O.by_spend){const S=O.summary.week;$('cap-spend').textContent=`Top 10 models, last 7 days × 52. Below each name: tokens per week and blended $ per 1M tokens. Total ${fmt.usd(+S.annualized_list)}.`;
  mount('c-spend',c=>hbars(c,O.by_spend.slice(0,10).map(r=>({l:r.model,sub:`${fmt.T(r.tokens)} tok · $${r.usd_per_m.toFixed(2)}/1M`,v:r.annual})),{f:fmt.usd,af:fmt.usd}))}
+
+if(O.weekly_spend&&O.weekly_spend.length){const ws=O.weekly_spend,ms=O.spend_measured||[],osh=new Map(ws.map(x=>[tnum(x[0]),x[3]]));
+ const ex=t=>osh.has(t)?`<br><b>valued at assumed avg price:</b> ${fmt.pct(osh.get(t))} of tokens`:'';
+ const sty=[{n:'Estimate',c:'#000'},{n:'Measured',c:'#888',d:'5 3'}];
+ mount('c-ppm',c=>ranged(c,[['3M',92],['6M',183],['1Y',null]],'1Y',(b,d)=>{const e=cut(ws.map(x=>[x[0],x[2]]),d),m=cut(ms.map(x=>[x[0],x[2]]),d);
+  legend(b,[{...sty[0],v:fmt.p(e[e.length-1][1])+' latest week'},...(m.length?[{...sty[1],v:fmt.p(m[m.length-1][1])+' last 7 days'}]:[])]);
+  ts(b,[{...sty[0],pts:e},{...sty[1],pts:m}],{yf:v=>'$'+(+v.toFixed(2)),tf:v=>fmt.p(v)+' /1M',week:1,extra:ex})}));
+ mount('c-wsp',c=>ranged(c,[['3M',92],['6M',183],['1Y',null]],'1Y',(b,d)=>{const e=cut(ws.map(x=>[x[0],x[1]]),d),m=cut(ms.map(x=>[x[0],x[1]]),d);
+  legend(b,[{...sty[0],v:fmt.usd(e[e.length-1][1])+' latest week'},...(m.length?[{...sty[1],v:fmt.usd(m[m.length-1][1])+' last 7 days'}]:[])]);
+  ts(b,[{...sty[0],pts:e},{...sty[1],pts:m}],{yf:fmt.usd,tf:v=>fmt.usd(v)+' · '+fmt.usd(v*52)+'/yr',week:1,extra:ex})}))}
 
 // ---------- Nebius
 if(N.runrate){

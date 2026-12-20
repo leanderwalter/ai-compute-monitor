@@ -164,6 +164,59 @@ def window_spend(prices):
     return splits, summary
 
 
+def weekly_spend(prices, splits):
+    """Estimated spend per week for the 52-week token history (or_weekly.csv).
+
+    The weekly history only names the top 10 models; the rest is one "Others" bucket.
+    Top-10 models: tokens x today's list price, input/output split from this week's data
+    (market-wide split if the model has no usage this week). Free variants and stealth
+    models: $0. Delisted models and "Others": today's average $/token of all models outside
+    the current top 10. Re-estimated daily with current prices; an estimate, not billed revenue.
+    """
+    import csv, collections, os
+    from .common import DATA
+    wk = collections.defaultdict(dict)
+    for r in csv.DictReader(open(os.path.join(DATA, "or_weekly.csv"))):
+        if not r["model"].startswith("__"):
+            wk[r["week"]][r["model"]] = float(r["tokens"])
+    if not wk:
+        return 0
+    cur = [r for r in csv.DictReader(open(os.path.join(DATA, "or_models.csv")))
+           if r["snapshot"] == TODAY and r["window"] == "week"]
+    top_now = set(wk[max(wk)]) - {"Others"}
+    o_tok = o_sp = all_pr = all_co = 0
+    for r in cur:
+        t = float(r["prompt_tokens"]) + float(r["completion_tokens"])
+        all_pr += float(r["prompt_tokens"]); all_co += float(r["completion_tokens"])
+        base = r["model"] + (":free" if r["variant"] == "free" else "")
+        if base not in top_now and r["model"] not in top_now:
+            o_tok += t; o_sp += float(r["spend_list"])
+    others_price = o_sp / o_tok * 1e6 if o_tok else 0  # $ per 1M tokens
+    mkt_in = all_pr / (all_pr + all_co) if all_pr + all_co else 0.9
+    rows = []
+    for w in sorted(wk):
+        tok = sp = fb = 0
+        for m, t in wk[w].items():
+            tok += t
+            if m == "Others":
+                sp += t * others_price / 1e6
+                continue
+            if m.endswith(":free") or m.split("/")[0] in ("stealth", "openrouter"):
+                continue
+            p = prices.get(m)
+            if not p:
+                sp += t * others_price / 1e6; fb += t
+                continue
+            s = splits.get(m)
+            i = s[0] / (s[0] + s[1]) if s and s[0] + s[1] else mkt_in
+            sp += t * (i * p["p_in"] + (1 - i) * p["p_out"]) / 1e6
+        rows.append({"week": w, "tokens": tok, "spend_est": round(sp, 0),
+                     "usd_per_m": round(sp / tok * 1e6, 4) if tok else "",
+                     "others_share": round((wk[w].get("Others", 0) + fb) / tok, 4) if tok else "",
+                     "others_price": round(others_price, 4), "estimated_on": TODAY})
+    return upsert_csv("or_weekly_spend.csv", list(rows[0].keys()), rows, ["week"])
+
+
 def nebius_prices(slugs, prices):
     """Nebius' own price per model from the OpenRouter endpoints API (cheapest Nebius endpoint)."""
     out = {}
@@ -267,6 +320,10 @@ def collect():
         n += len(summary)
     except Exception as e:
         log("window spend failed:", e)
+    try:
+        n += weekly_spend(prices, splits)
+    except Exception as e:
+        log("weekly spend failed:", e)
     try:
         n += nebius(prices, splits)
     except Exception as e:

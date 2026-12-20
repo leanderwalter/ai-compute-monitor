@@ -66,7 +66,10 @@ def openrouter():
     for r in rows:
         au[r["author"]] += r["spend_wk"]
     authors = [[k, v / SP] for k, v in au.most_common(8)]
-    return {"weekly_tokens": total, "open_share": open_share, "summary": S, "snapshot": last,
+    ws = [[r["week"], f(r["spend_est"]), f(r["usd_per_m"]), f(r["others_share"])] for r in sorted(rd("or_weekly_spend.csv"), key=lambda r: r["week"])]
+    meas = [[r["snapshot"], f(r["spend_list"]), f(r["spend_list"]) / f(r["tokens"]) * 1e6]
+            for r in sorted(summ, key=lambda r: r["snapshot"]) if r["window"] == "week" and f(r["tokens"])]
+    return {"weekly_spend": ws, "spend_measured": meas, "weekly_tokens": total, "open_share": open_share, "summary": S, "snapshot": last,
             "spend_hist": spend_hist, "by_spend": by_spend, "by_tokens": by_tok, "authors": authors,
             "models_count": len(rows)}
 
