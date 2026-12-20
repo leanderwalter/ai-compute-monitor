@@ -1,0 +1,888 @@
+date,model,name,tokens,prompt_share,p_in,p_out,p_cache,price_source,spend_list,spend_cache50
+2026-09-22,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,1744054740,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),114.5,77.11
+2026-09-22,google/gemma-3-27b-it,Google: Gemma 3 27B,1072624641,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,123.13,93.34
+2026-09-22,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,74759571,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,82.38,54.0
+2026-09-22,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,72447549,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,6.99,5.6
+2026-09-22,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,2585715527,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,508.61,450.68
+2026-09-22,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,1457313091,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),177.81,177.81
+2026-09-22,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,3007101487,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,367.24,367.24
+2026-09-22,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,15912753972,1.0,0.01,0,0.01,nebius endpoint catalog cheap,159.13,159.13
+2026-09-22,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,234302125,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),262.19,176.85
+2026-09-23,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,1069033187,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),70.18,47.26
+2026-09-23,google/gemma-3-27b-it,Google: Gemma 3 27B,882324521,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,101.29,76.78
+2026-09-23,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,77936496,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,85.88,56.3
+2026-09-23,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,40100472,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,3.87,3.1
+2026-09-23,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,2709096630,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,532.88,472.19
+2026-09-23,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,668503896,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),81.57,81.57
+2026-09-23,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2677577805,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,327.0,327.0
+2026-09-23,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,15944967149,1.0,0.01,0,0.01,nebius endpoint catalog cheap,159.45,159.45
+2026-09-23,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,161486277,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),180.7,121.89
+2026-09-24,Others,Others,7141734,,,,,avg of priced models,0.4,0.35
+2026-09-24,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,2464653114,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),161.81,108.97
+2026-09-24,google/gemma-3-27b-it,Google: Gemma 3 27B,541231852,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,62.13,47.1
+2026-09-24,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,82574003,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,90.99,59.65
+2026-09-24,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,39546098,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,3.82,3.06
+2026-09-24,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,1569269007,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,308.68,273.52
+2026-09-24,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,393664237,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),48.03,48.03
+2026-09-24,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,3521343952,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,430.04,430.04
+2026-09-24,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,15113964331,1.0,0.01,0,0.01,nebius endpoint catalog cheap,151.14,151.14
+2026-09-24,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,55409709,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),62.0,41.82
+2026-09-25,Others,Others,20521711,,,,,avg of priced models,0.86,0.73
+2026-09-25,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,3247120897,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),213.18,143.56
+2026-09-25,google/gemma-3-27b-it,Google: Gemma 3 27B,494393575,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,56.76,43.02
+2026-09-25,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,95655020,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,105.41,69.09
+2026-09-25,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,53069586,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,5.12,4.1
+2026-09-25,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,891524161,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,175.36,155.39
+2026-09-25,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,597911974,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),72.95,72.95
+2026-09-25,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1256238434,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,153.42,153.42
+2026-09-25,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,16534770572,1.0,0.01,0,0.01,nebius endpoint catalog cheap,165.35,165.35
+2026-09-25,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,22026987,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),24.65,16.63
+2026-09-26,Others,Others,28587606,,,,,avg of priced models,1.01,0.85
+2026-09-26,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,2246833337,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),147.51,99.34
+2026-09-26,google/gemma-3-27b-it,Google: Gemma 3 27B,552062812,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,63.38,48.04
+2026-09-26,moonshotai/kimi-k2.7-code-20260612,MoonshotAI: Kimi K2.7 Code,35108392,0.9754,0.63,3.5,0.15,model list price (no Nebius endpoint listed),24.6,16.38
+2026-09-26,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,82488023,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,90.9,59.58
+2026-09-26,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,88012482,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,8.49,6.81
+2026-09-26,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,389971581,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,76.71,67.97
+2026-09-26,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,506189033,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),61.76,61.76
+2026-09-26,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,699759403,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,85.46,85.46
+2026-09-26,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,15687818376,1.0,0.01,0,0.01,nebius endpoint catalog cheap,156.88,156.88
+2026-09-27,Others,Others,21625786,,,,,avg of priced models,1.34,1.09
+2026-09-27,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,2123121971,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),139.39,93.87
+2026-09-27,google/gemma-3-27b-it,Google: Gemma 3 27B,2167305749,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,248.8,188.59
+2026-09-27,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,84494657,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,93.11,61.03
+2026-09-27,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,126788188,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,12.23,9.81
+2026-09-27,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,285280850,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,56.12,49.72
+2026-09-27,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,573652307,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),69.99,69.99
+2026-09-27,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,810471040,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,98.98,98.98
+2026-09-27,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,6889910509,1.0,0.01,0,0.01,nebius endpoint catalog cheap,68.9,68.9
+2026-09-27,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,22621834,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),25.31,17.07
+2026-09-28,Others,Others,21868916,,,,,avg of priced models,0.98,0.84
+2026-09-28,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,997590584,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),65.49,44.11
+2026-09-28,google/gemma-3-27b-it,Google: Gemma 3 27B,1477605618,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,169.63,128.58
+2026-09-28,moonshotai/kimi-k2.7-code-20260612,MoonshotAI: Kimi K2.7 Code,24394569,0.9754,0.63,3.5,0.15,model list price (no Nebius endpoint listed),17.09,11.38
+2026-09-28,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,104037083,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,114.64,75.15
+2026-09-28,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,55654416,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,5.37,4.3
+2026-09-28,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,881406425,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,173.37,153.63
+2026-09-28,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,662657467,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),80.85,80.85
+2026-09-28,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1196034312,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,146.07,146.07
+2026-09-28,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,15331794401,1.0,0.01,0,0.01,nebius endpoint catalog cheap,153.32,153.32
+2026-09-29,Others,Others,30332193,,,,,avg of priced models,1.17,0.99
+2026-09-29,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,1033240102,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),67.83,45.68
+2026-09-29,google/gemma-3-27b-it,Google: Gemma 3 27B,2046967962,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,234.99,178.12
+2026-09-29,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,92055819,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,101.44,66.49
+2026-09-29,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,104423799,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,10.07,8.08
+2026-09-29,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,446192056,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,87.77,77.77
+2026-09-29,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,1042313028,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),127.18,127.18
+2026-09-29,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,407036834,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,49.71,49.71
+2026-09-29,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,17973004301,1.0,0.01,0,0.01,nebius endpoint catalog cheap,179.73,179.73
+2026-09-29,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,31143157,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),34.85,23.51
+2026-09-30,Others,Others,27002877,,,,,avg of priced models,1.21,1.09
+2026-09-30,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,95700070,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),6.28,4.23
+2026-09-30,google/gemma-3-27b-it,Google: Gemma 3 27B,1056065782,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,121.23,91.9
+2026-09-30,moonshotai/kimi-k2.7-code-20260612,MoonshotAI: Kimi K2.7 Code,33651439,0.9754,0.63,3.5,0.15,model list price (no Nebius endpoint listed),23.58,15.7
+2026-09-30,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,100521313,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,110.77,72.61
+2026-09-30,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,40372730,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,3.89,3.12
+2026-09-30,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,721748718,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,141.97,125.8
+2026-09-30,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,1020837348,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),124.56,124.56
+2026-09-30,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2019827611,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,246.67,246.67
+2026-09-30,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,15813403511,1.0,0.01,0,0.01,nebius endpoint catalog cheap,158.13,158.13
+2026-10-01,google/gemma-3-27b-it,Google: Gemma 3 27B,670136424,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,76.93,58.31
+2026-10-01,moonshotai/kimi-k2.7-code-20260612,MoonshotAI: Kimi K2.7 Code,50373315,0.9754,0.63,3.5,0.15,model list price (no Nebius endpoint listed),35.29,23.5
+2026-10-01,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,86774553,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,95.62,62.68
+2026-10-01,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,68502949,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,6.61,5.3
+2026-10-01,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,319176488,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,62.78,55.63
+2026-10-01,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,956077381,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),116.65,116.65
+2026-10-01,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,5402072174,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,659.73,659.73
+2026-10-01,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,11363881051,1.0,0.01,0,0.01,nebius endpoint catalog cheap,113.64,113.64
+2026-10-01,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,27583816,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),30.87,20.82
+2026-10-02,Others,Others,35197106,,,,,avg of priced models,2.1,1.65
+2026-10-02,google/gemma-3-27b-it,Google: Gemma 3 27B,1478052843,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,169.68,128.62
+2026-10-02,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,100317728,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,110.54,72.46
+2026-10-02,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,45242839,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,4.36,3.5
+2026-10-02,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,544021046,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,107.01,94.82
+2026-10-02,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,353740022,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),43.16,43.16
+2026-10-02,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,600175447,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,73.3,73.3
+2026-10-02,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,12476130424,1.0,0.01,0,0.01,nebius endpoint catalog cheap,124.76,124.76
+2026-10-02,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,131269109,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),146.89,99.08
+2026-10-02,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,110948926,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,164.58,103.09
+2026-10-03,Others,Others,41671067,,,,,avg of priced models,2.88,2.22
+2026-10-03,google/gemma-3-27b-it,Google: Gemma 3 27B,863710548,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,99.15,75.16
+2026-10-03,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,115621013,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,127.41,83.52
+2026-10-03,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,160131358,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,15.45,12.38
+2026-10-03,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,256254107,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,50.41,44.66
+2026-10-03,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,289195776,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),35.29,35.29
+2026-10-03,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,529230697,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,64.63,64.63
+2026-10-03,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,8340863234,1.0,0.01,0,0.01,nebius endpoint catalog cheap,83.41,83.41
+2026-10-03,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,88897073,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),99.48,67.1
+2026-10-03,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,114109219,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,169.26,106.03
+2026-10-04,Others,Others,17696378,,,,,avg of priced models,1.22,0.98
+2026-10-04,google/gemma-3-27b-it,Google: Gemma 3 27B,447879451,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,51.42,38.97
+2026-10-04,moonshotai/kimi-k2.7-code-20260612,MoonshotAI: Kimi K2.7 Code,27991800,0.9754,0.63,3.5,0.15,model list price (no Nebius endpoint listed),19.61,13.06
+2026-10-04,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,143801120,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,158.46,103.87
+2026-10-04,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,166220595,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,16.04,12.86
+2026-10-04,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,220383207,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,43.35,38.41
+2026-10-04,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,596291649,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),72.76,72.76
+2026-10-04,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,810358550,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,98.96,98.96
+2026-10-04,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,7132082883,1.0,0.01,0,0.01,nebius endpoint catalog cheap,71.32,71.32
+2026-10-04,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,89242276,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,132.38,82.92
+2026-10-05,Others,Others,90202448,,,,,avg of priced models,7.99,6.31
+2026-10-05,google/gemma-3-27b-it,Google: Gemma 3 27B,319875927,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,36.72,27.83
+2026-10-05,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,99305821,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,109.43,71.73
+2026-10-05,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,941021647,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,90.79,72.78
+2026-10-05,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,734113470,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,144.4,127.95
+2026-10-05,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,1026409139,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),125.24,125.24
+2026-10-05,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1537818495,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,187.81,187.81
+2026-10-05,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,10419825001,1.0,0.01,0,0.01,nebius endpoint catalog cheap,104.2,104.2
+2026-10-05,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,125648168,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),140.6,94.84
+2026-10-05,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,292145531,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,433.35,271.46
+2026-10-06,Others,Others,448163781,,,,,avg of priced models,56.59,39.14
+2026-10-06,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,416913677,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),27.37,18.43
+2026-10-06,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,798162855,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,1123.53,629.66
+2026-10-06,google/gemma-3-27b-it,Google: Gemma 3 27B,2367127860,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,271.74,205.98
+2026-10-06,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,375687724,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,36.24,29.06
+2026-10-06,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,466890574,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,91.84,81.38
+2026-10-06,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,866375157,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),105.71,105.71
+2026-10-06,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1270388333,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,155.15,155.15
+2026-10-06,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,10167579781,1.0,0.01,0,0.01,nebius endpoint catalog cheap,101.68,101.68
+2026-10-06,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,200540404,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),224.41,151.36
+2026-10-07,Others,Others,113732925,,,,,avg of priced models,12.64,9.37
+2026-10-07,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,543619282,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,765.22,428.85
+2026-10-07,google/gemma-3-27b-it,Google: Gemma 3 27B,1155907795,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,132.7,100.58
+2026-10-07,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,175860138,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,16.97,13.6
+2026-10-07,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,1000782948,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,196.86,174.43
+2026-10-07,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,984445583,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),120.12,120.12
+2026-10-07,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2460590207,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,300.5,300.5
+2026-10-07,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,10928964173,1.0,0.01,0,0.01,nebius endpoint catalog cheap,109.29,109.29
+2026-10-07,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,79289999,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),88.73,59.85
+2026-10-07,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,142191046,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,210.92,132.12
+2026-10-08,Others,Others,173589143,,,,,avg of priced models,14.71,12.17
+2026-10-08,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,105644982,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,148.71,83.34
+2026-10-08,google/gemma-3-27b-it,Google: Gemma 3 27B,758054438,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,87.02,65.96
+2026-10-08,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,284111128,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,27.41,21.97
+2026-10-08,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,478375708,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,94.1,83.38
+2026-10-08,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,623389727,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),76.06,76.06
+2026-10-08,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,5550634092,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,677.87,677.87
+2026-10-08,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,12355067418,1.0,0.01,0,0.01,nebius endpoint catalog cheap,123.55,123.55
+2026-10-08,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,229384580,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,346.23,206.99
+2026-10-08,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,104604679,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,155.17,97.2
+2026-10-09,Others,Others,154880950,,,,,avg of priced models,16.63,12.61
+2026-10-09,google/gemma-3-27b-it,Google: Gemma 3 27B,814475038,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,93.5,70.87
+2026-10-09,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,78836863,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,86.87,56.95
+2026-10-09,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,449459747,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,43.36,34.76
+2026-10-09,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,372408577,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,73.25,64.91
+2026-10-09,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,831702417,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),101.48,101.48
+2026-10-09,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2448304166,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,299.0,299.0
+2026-10-09,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,9586189186,1.0,0.01,0,0.01,nebius endpoint catalog cheap,95.86,95.86
+2026-10-09,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,297790742,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,449.48,268.72
+2026-10-09,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,257880452,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,382.53,239.62
+2026-10-10,Others,Others,172464250,,,,,avg of priced models,13.99,10.83
+2026-10-10,google/gemma-3-27b-it,Google: Gemma 3 27B,421871965,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,48.43,36.71
+2026-10-10,moonshotai/kimi-k2.7-code-20260612,MoonshotAI: Kimi K2.7 Code,159637140,0.9754,0.63,3.5,0.15,model list price (no Nebius endpoint listed),111.84,74.47
+2026-10-10,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,232624796,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,22.44,17.99
+2026-10-10,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,298734076,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,58.76,52.07
+2026-10-10,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,1349579787,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),164.67,164.67
+2026-10-10,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1339761956,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,163.62,163.62
+2026-10-10,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,11503312924,1.0,0.01,0,0.01,nebius endpoint catalog cheap,115.03,115.03
+2026-10-10,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,176370753,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,266.21,159.15
+2026-10-10,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,217614955,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,322.8,202.2
+2026-10-11,Others,Others,80443540,,,,,avg of priced models,5.69,4.82
+2026-10-11,google/gemma-3-27b-it,Google: Gemma 3 27B,321924909,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,36.96,28.01
+2026-10-11,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,189664286,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,209.0,137.0
+2026-10-11,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,367486038,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,35.45,28.42
+2026-10-11,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,272770575,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,53.65,47.54
+2026-10-11,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,1305555530,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),159.3,159.3
+2026-10-11,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2810653662,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,343.25,343.25
+2026-10-11,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,11355946493,1.0,0.01,0,0.01,nebius endpoint catalog cheap,113.56,113.56
+2026-10-11,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,82965246,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),92.84,62.62
+2026-10-11,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,95662278,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,144.39,86.32
+2026-10-12,Others,Others,80110092,,,,,avg of priced models,6.01,5.11
+2026-10-12,google/gemma-3-27b-it,Google: Gemma 3 27B,1360455091,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,156.18,118.38
+2026-10-12,moonshotai/kimi-k2.7-code-20260612,MoonshotAI: Kimi K2.7 Code,125841699,0.9754,0.63,3.5,0.15,model list price (no Nebius endpoint listed),88.17,58.71
+2026-10-12,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,161604058,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,178.08,116.73
+2026-10-12,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,217720634,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,21.0,16.84
+2026-10-12,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,880599811,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,173.22,153.49
+2026-10-12,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,1666326115,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),203.31,203.31
+2026-10-12,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1808020979,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,220.8,220.8
+2026-10-12,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,10328900280,1.0,0.01,0,0.01,nebius endpoint catalog cheap,103.29,103.29
+2026-10-12,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,93476255,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),104.6,70.55
+2026-10-13,Others,Others,11149411,,,,,avg of priced models,0.63,0.55
+2026-10-13,google/gemma-3-27b-it,Google: Gemma 3 27B,613777139,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,70.46,53.41
+2026-10-13,moonshotai/kimi-k2.7-code-20260612,MoonshotAI: Kimi K2.7 Code,104398543,0.9754,0.63,3.5,0.15,model list price (no Nebius endpoint listed),73.14,48.7
+2026-10-13,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,102716970,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,113.19,74.2
+2026-10-13,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,255265238,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,24.63,19.74
+2026-10-13,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,841863566,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,165.6,146.73
+2026-10-13,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,724116700,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),88.35,88.35
+2026-10-13,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2134460005,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,260.67,260.67
+2026-10-13,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,13128498346,1.0,0.01,0,0.01,nebius endpoint catalog cheap,131.28,131.28
+2026-10-13,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,83495065,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),93.43,63.02
+2026-10-14,Others,Others,50015562,,,,,avg of priced models,3.61,2.94
+2026-10-14,google/gemma-3-27b-it,Google: Gemma 3 27B,445239074,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,51.11,38.74
+2026-10-14,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,89829638,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,98.99,64.89
+2026-10-14,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,471079546,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,45.45,36.43
+2026-10-14,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,1316374124,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,258.93,229.44
+2026-10-14,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,718857724,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),87.71,87.71
+2026-10-14,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2305196303,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,281.52,281.52
+2026-10-14,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,14194213940,1.0,0.01,0,0.01,nebius endpoint catalog cheap,141.94,141.94
+2026-10-14,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,69062168,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),77.28,52.13
+2026-10-14,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,258477921,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,390.15,233.24
+2026-10-15,Others,Others,169916516,,,,,avg of priced models,16.01,12.1
+2026-10-15,google/gemma-3-27b-it,Google: Gemma 3 27B,589128898,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,67.63,51.26
+2026-10-15,meta/muse-spark-open-20261015,Meta: Muse Spark Open,443520498,0.9677,1.25,4.25,0.15,nebius endpoint nebius/fp4,597.32,361.25
+2026-10-15,nousresearch/hermes-4-405b,Nous: Hermes 4 405B,151711286,0.949,1.0,3.0,0.19999999999999998,nebius endpoint nebius/fp8,167.18,109.59
+2026-10-15,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,352593318,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,34.02,27.27
+2026-10-15,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,1560990660,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,307.05,272.07
+2026-10-15,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,1199579942,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),146.36,146.36
+2026-10-15,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1415682086,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,172.89,172.89
+2026-10-15,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,14739401939,1.0,0.01,0,0.01,nebius endpoint catalog cheap,147.39,147.39
+2026-10-15,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,202627363,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,305.85,182.85
+2026-10-16,Others,Others,425950340,,,,,avg of priced models,48.97,34.03
+2026-10-16,google/gemma-3-27b-it,Google: Gemma 3 27B,750781135,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,86.19,65.33
+2026-10-16,meta/muse-spark-open-20261015,Meta: Muse Spark Open,631096830,0.9677,1.25,4.25,0.15,nebius endpoint nebius/fp4,849.94,514.03
+2026-10-16,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,306065204,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,29.53,23.67
+2026-10-16,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,790687731,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,155.53,137.81
+2026-10-16,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,1157817904,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),141.27,141.27
+2026-10-16,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1225300173,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,149.64,149.64
+2026-10-16,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,20318571943,1.0,0.01,0,0.01,nebius endpoint catalog cheap,203.19,203.19
+2026-10-16,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,6554329337,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,1793.88,1159.16
+2026-10-16,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,171656816,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,259.1,154.9
+2026-10-17,Others,Others,629175300,,,,,avg of priced models,78.77,54.11
+2026-10-17,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,947912067,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),57.94,43.16
+2026-10-17,google/gemma-3-27b-it,Google: Gemma 3 27B,400877027,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,46.02,34.88
+2026-10-17,meta/muse-spark-open-20261015,Meta: Muse Spark Open,354801605,0.9677,1.25,4.25,0.15,nebius endpoint nebius/fp4,477.83,288.99
+2026-10-17,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,527561234,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,50.9,40.8
+2026-10-17,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,603229647,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,118.66,105.14
+2026-10-17,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,904665519,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),110.38,110.38
+2026-10-17,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1022483271,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,124.87,124.87
+2026-10-17,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,18127982002,1.0,0.01,0,0.01,nebius endpoint catalog cheap,181.28,181.28
+2026-10-17,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,11434292382,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,3129.5,2022.2
+2026-10-18,Others,Others,409217788,,,,,avg of priced models,39.32,29.48
+2026-10-18,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,641357062,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),39.2,29.21
+2026-10-18,google/gemma-3-27b-it,Google: Gemma 3 27B,433352525,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,49.75,37.71
+2026-10-18,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,214428202,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,20.69,16.58
+2026-10-18,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,276333287,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,54.36,48.16
+2026-10-18,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,3411581523,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),416.26,416.26
+2026-10-18,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1261852368,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,154.1,154.1
+2026-10-18,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,16250480610,1.0,0.01,0,0.01,nebius endpoint catalog cheap,162.5,162.5
+2026-10-18,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,6401546436,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,1752.07,1132.14
+2026-10-18,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,124036435,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),138.8,93.62
+2026-10-19,Others,Others,455669578,,,,,avg of priced models,29.19,22.67
+2026-10-19,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,275774415,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),16.86,12.56
+2026-10-19,google/gemma-3-27b-it,Google: Gemma 3 27B,493655783,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,56.67,42.96
+2026-10-19,meta/muse-spark-open-20261015,Meta: Muse Spark Open,216951685,0.9677,1.25,4.25,0.15,nebius endpoint nebius/fp4,292.18,176.71
+2026-10-19,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,285259017,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,27.52,22.06
+2026-10-19,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,569893329,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,112.1,99.33
+2026-10-19,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,1415984133,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),172.77,172.77
+2026-10-19,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1178234375,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,143.89,143.89
+2026-10-19,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,17678872995,1.0,0.01,0,0.01,nebius endpoint catalog cheap,176.79,176.79
+2026-10-19,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,1992498570,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,545.34,352.38
+2026-10-20,Others,Others,661446912,,,,,avg of priced models,40.51,30.73
+2026-10-20,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,301268132,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),18.41,13.72
+2026-10-20,google/gemma-3-27b-it,Google: Gemma 3 27B,462685238,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,53.12,40.26
+2026-10-20,meta/muse-spark-open-20261015,Meta: Muse Spark Open,458763686,0.9677,1.25,4.25,0.15,nebius endpoint nebius/fp4,617.85,373.67
+2026-10-20,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,303106252,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,29.24,23.44
+2026-10-20,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,503791546,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,99.1,87.81
+2026-10-20,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,857190755,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),104.59,104.59
+2026-10-20,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,909070983,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,111.02,111.02
+2026-10-20,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,17282790419,1.0,0.01,0,0.01,nebius endpoint catalog cheap,172.83,172.83
+2026-10-20,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,398466946,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,109.06,70.47
+2026-10-21,Others,Others,842365749,,,,,avg of priced models,107.31,74.59
+2026-10-21,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,372770788,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),22.78,16.97
+2026-10-21,google/gemma-3-27b-it,Google: Gemma 3 27B,392118262,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,45.01,34.12
+2026-10-21,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,430637303,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,41.55,33.31
+2026-10-21,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,515682165,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,101.44,89.88
+2026-10-21,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,970219990,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),118.38,118.38
+2026-10-21,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1703021398,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,207.98,207.98
+2026-10-21,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,15040150470,1.0,0.01,0,0.01,nebius endpoint catalog cheap,150.4,150.4
+2026-10-21,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,7740387061,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,2118.5,1368.92
+2026-10-21,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,473543449,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,714.77,427.31
+2026-10-22,Others,Others,1408111571,,,,,avg of priced models,281.34,183.68
+2026-10-22,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,2071058392,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),126.59,94.31
+2026-10-22,meta/muse-spark-open-20261015,Meta: Muse Spark Open,663902034,0.9677,1.25,4.25,0.15,nebius endpoint nebius/fp4,894.12,540.75
+2026-10-22,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,694370078,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,66.99,53.7
+2026-10-22,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,409230564,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,80.5,71.33
+2026-10-22,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1377450713,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,168.22,168.22
+2026-10-22,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,17903233751,1.0,0.01,0,0.01,nebius endpoint catalog cheap,179.03,179.03
+2026-10-22,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,18486320578,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,5059.61,3269.38
+2026-10-22,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,719552247,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,1086.09,649.3
+2026-10-22,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,619734551,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,919.28,575.85
+2026-10-23,Others,Others,1696656460,,,,,avg of priced models,483.9,292.16
+2026-10-23,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,2078897211,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),127.07,94.67
+2026-10-23,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,16649916319,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,5209.85,2797.41
+2026-10-23,meta/muse-spark-open-20261015,Meta: Muse Spark Open,5929619896,0.9677,1.25,4.25,0.15,nebius endpoint nebius/fp4,7985.81,4829.71
+2026-10-23,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,1442136003,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),113.93,66.12
+2026-10-23,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1408558019,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,172.02,172.02
+2026-10-23,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,21308594981,1.0,0.01,0,0.01,nebius endpoint catalog cheap,213.09,213.09
+2026-10-23,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,14453619058,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,3955.88,2556.18
+2026-10-23,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,399926956,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,603.65,360.88
+2026-10-23,z-ai/glm-5.3-flash-20260826,Z.ai: GLM 5.3 Flash,1757395311,0.9744,0.15,0.5,0.03,nebius endpoint nebius/fp4,279.38,176.64
+2026-10-24,Others,Others,1300501182,,,,,avg of priced models,198.97,118.14
+2026-10-24,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,3591963767,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),219.55,163.57
+2026-10-24,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,12161422673,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,3805.38,2043.29
+2026-10-24,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,1053099208,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),83.19,48.28
+2026-10-24,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,893013390,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,109.06,109.06
+2026-10-24,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,21173509417,1.0,0.01,0,0.01,nebius endpoint catalog cheap,211.74,211.74
+2026-10-24,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,1053116151,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,288.23,186.25
+2026-10-24,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,419380673,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,633.01,378.44
+2026-10-24,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,613722322,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,910.36,570.26
+2026-10-24,z-ai/glm-5.3-flash-20260826,Z.ai: GLM 5.3 Flash,1029340382,0.9744,0.15,0.5,0.03,nebius endpoint nebius/fp4,163.64,103.46
+2026-10-25,Others,Others,1511394179,,,,,avg of priced models,207.36,126.24
+2026-10-25,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,13734156173,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),839.47,625.4
+2026-10-25,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,13328671194,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,4170.62,2239.4
+2026-10-25,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,600135725,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),47.41,27.52
+2026-10-25,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,744231846,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,71.8,57.56
+2026-10-25,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1351199146,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,165.02,165.02
+2026-10-25,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,21604668796,1.0,0.01,0,0.01,nebius endpoint catalog cheap,216.05,216.05
+2026-10-25,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,3314539648,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,907.17,586.19
+2026-10-25,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,777920696,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,1174.19,701.97
+2026-10-25,z-ai/glm-5.3-flash-20260826,Z.ai: GLM 5.3 Flash,761651388,0.9744,0.15,0.5,0.03,nebius endpoint nebius/fp4,121.08,76.56
+2026-10-26,Others,Others,1783101221,,,,,avg of priced models,265.99,161.54
+2026-10-26,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,643277581,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),39.32,29.29
+2026-10-26,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,14018797351,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,4386.56,2355.35
+2026-10-26,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,1168410192,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),92.3,53.57
+2026-10-26,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,1014450653,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,97.87,78.46
+2026-10-26,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,3841268228,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,469.11,469.11
+2026-10-26,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,25242390753,1.0,0.01,0,0.01,nebius endpoint catalog cheap,252.42,252.42
+2026-10-26,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,1230923810,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,336.9,217.69
+2026-10-26,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,992195917,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,1497.62,895.33
+2026-10-26,z-ai/glm-5.3-flash-20260826,Z.ai: GLM 5.3 Flash,1104095676,0.9744,0.15,0.5,0.03,nebius endpoint nebius/fp4,175.52,110.98
+2026-10-27,Others,Others,2705086509,,,,,avg of priced models,465.18,281.45
+2026-10-27,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,803525959,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),49.11,36.59
+2026-10-27,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,15687827041,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,4908.81,2635.77
+2026-10-27,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,869907492,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),68.72,39.88
+2026-10-27,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,1639318217,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,533.32,344.91
+2026-10-27,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,2198387188,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,432.43,383.17
+2026-10-27,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1827124491,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,223.14,223.14
+2026-10-27,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,21544408718,1.0,0.01,0,0.01,nebius endpoint catalog cheap,215.44,215.44
+2026-10-27,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,1827023924,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,500.05,323.12
+2026-10-27,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,783359837,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,1182.4,706.88
+2026-10-28,Others,Others,2153196731,,,,,avg of priced models,390.23,237.88
+2026-10-28,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,2086616955,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),127.54,95.02
+2026-10-28,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,15880718106,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,4969.17,2668.18
+2026-10-28,google/gemma-3-27b-it,Google: Gemma 3 27B,1050413671,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,120.59,91.4
+2026-10-28,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,749008085,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),59.17,34.34
+2026-10-28,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,1238729180,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,403.0,260.63
+2026-10-28,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,2256009569,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,443.76,393.21
+2026-10-28,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1159111114,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,141.56,141.56
+2026-10-28,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,14869547943,1.0,0.01,0,0.01,nebius endpoint catalog cheap,148.7,148.7
+2026-10-28,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,7648409298,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,2093.33,1352.65
+2026-10-29,Others,Others,3216428394,,,,,avg of priced models,673.54,400.37
+2026-10-29,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,1045245480,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,1471.33,824.58
+2026-10-29,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,1628824295,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),99.56,74.17
+2026-10-29,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,22375283839,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,7001.35,3759.35
+2026-10-29,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,4401620768,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,1431.98,926.09
+2026-10-29,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,2262309146,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,445.0,394.31
+2026-10-29,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1100923780,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,134.45,134.45
+2026-10-29,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,20501601124,1.0,0.01,0,0.01,nebius endpoint catalog cheap,205.02,205.02
+2026-10-29,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,6411261488,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,1754.73,1133.86
+2026-10-29,z-ai/glm-5.3-flash-20260826,Z.ai: GLM 5.3 Flash,716956616,0.9744,0.15,0.5,0.03,nebius endpoint nebius/fp4,113.98,72.06
+2026-10-30,Others,Others,2084594768,,,,,avg of priced models,384.58,233.6
+2026-10-30,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,848438883,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,1194.3,669.32
+2026-10-30,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,544928104,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),33.31,24.81
+2026-10-30,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,13289241685,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,4158.28,2232.77
+2026-10-30,google/gemma-3-27b-it,Google: Gemma 3 27B,670903764,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,77.02,58.38
+2026-10-30,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,3138520593,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,1021.06,660.34
+2026-10-30,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,2082957254,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,409.72,363.05
+2026-10-30,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1039903937,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,127.0,127.0
+2026-10-30,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,19833227739,1.0,0.01,0,0.01,nebius endpoint catalog cheap,198.33,198.33
+2026-10-30,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,4794666840,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,1312.27,847.96
+2026-10-31,Others,Others,2158974692,,,,,avg of priced models,383.51,230.58
+2026-10-31,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,1312204996,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,1847.11,1035.18
+2026-10-31,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,1180786765,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),72.17,53.77
+2026-10-31,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,6938232860,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,2171.01,1165.72
+2026-10-31,google/gemma-3-27b-it,Google: Gemma 3 27B,636740596,0.926,0.09999999999999999,0.3,0.04,nebius endpoint nebius/fp8,73.1,55.41
+2026-10-31,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,1130241398,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,222.32,197.0
+2026-10-31,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,952978258,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,116.38,116.38
+2026-10-31,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,18731137310,1.0,0.01,0,0.01,nebius endpoint catalog cheap,187.31,187.31
+2026-10-31,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,921948499,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,252.33,163.05
+2026-10-31,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,531551483,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,802.32,479.66
+2026-11-01,Others,Others,2284423009,,,,,avg of priced models,306.16,204.72
+2026-11-01,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,623537508,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,877.72,491.9
+2026-11-01,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,1238682804,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),75.71,56.41
+2026-11-01,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,5257132043,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,1644.99,883.27
+2026-11-01,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,723842777,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),57.18,33.19
+2026-11-01,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,1089604147,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,105.12,84.27
+2026-11-01,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,1628374753,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,320.3,283.82
+2026-11-01,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,4616776269,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,563.82,563.82
+2026-11-01,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,14163045677,1.0,0.01,0,0.01,nebius endpoint catalog cheap,141.63,141.63
+2026-11-01,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,1044078831,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,285.76,184.65
+2026-11-02,Others,Others,4525170827,,,,,avg of priced models,1096.51,676.65
+2026-11-02,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,2236669793,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,3148.42,1764.48
+2026-11-02,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,1028671746,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),62.88,46.84
+2026-11-02,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,5845248434,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,1829.01,982.08
+2026-11-02,meta/muse-spark-open-20261015,Meta: Muse Spark Open,1185932643,0.9677,1.25,4.25,0.15,nebius endpoint nebius/fp4,1597.17,965.95
+2026-11-02,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,4162128174,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,1354.07,875.7
+2026-11-02,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,2521552831,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,495.99,439.5
+2026-11-02,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1643601302,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,200.72,200.72
+2026-11-02,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,18249880537,1.0,0.01,0,0.01,nebius endpoint catalog cheap,182.5,182.5
+2026-11-02,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,2048204507,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,560.58,362.23
+2026-11-03,Others,Others,3845821669,,,,,avg of priced models,1501.23,906.58
+2026-11-03,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,2853970862,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,4017.36,2251.45
+2026-11-03,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,9287766579,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,2906.2,1560.47
+2026-11-03,meta/muse-spark-open-20261015,Meta: Muse Spark Open,5948758073,0.9677,1.25,4.25,0.15,nebius endpoint nebius/fp4,8011.58,4845.3
+2026-11-03,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,2139619082,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,420.87,372.93
+2026-11-03,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1272239405,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,155.37,155.37
+2026-11-03,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,19292341988,1.0,0.01,0,0.01,nebius endpoint catalog cheap,192.92,192.92
+2026-11-03,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,2158739951,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,590.84,381.78
+2026-11-03,z-ai/glm-5.1-20260406,Z.ai: GLM 5.1,959575496,0.9261,0.966,3.036,0.1794,model list price (no Nebius endpoint listed),1073.77,724.27
+2026-11-03,z-ai/glm-5.3-flash-20260826,Z.ai: GLM 5.3 Flash,982188935,0.9744,0.15,0.5,0.03,nebius endpoint nebius/fp4,156.14,98.72
+2026-11-04,Others,Others,3354278722,,,,,avg of priced models,605.28,376.18
+2026-11-04,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,1407789606,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,1981.66,1110.58
+2026-11-04,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,4334805820,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),264.95,197.39
+2026-11-04,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,11997280811,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,3754.02,2015.71
+2026-11-04,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,949747322,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,91.63,73.45
+2026-11-04,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,1366721835,0.8962,0.15,0.6,0.09999999999999999,nebius endpoint nebius/fp4,268.84,238.21
+2026-11-04,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,5055972257,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,617.46,617.46
+2026-11-04,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,16039740083,1.0,0.01,0,0.01,nebius endpoint catalog cheap,160.4,160.4
+2026-11-04,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,3285326271,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,899.18,581.02
+2026-11-04,z-ai/glm-5.3-flash-20260826,Z.ai: GLM 5.3 Flash,905300290,0.9744,0.15,0.5,0.03,nebius endpoint nebius/fp4,143.92,90.99
+2026-11-05,Others,Others,6602355710,,,,,avg of priced models,1454.99,935.3
+2026-11-05,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,7922512338,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),484.24,360.76
+2026-11-05,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,11065194096,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,3462.36,1859.1
+2026-11-05,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,4485403929,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),354.34,205.65
+2026-11-05,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,34610942273,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,11260.01,7282.04
+2026-11-05,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2240341570,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,273.6,273.6
+2026-11-05,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,19803908367,1.0,0.01,0,0.01,nebius endpoint catalog cheap,198.04,198.04
+2026-11-05,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,4746805277,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,2592.5,1793.13
+2026-11-05,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,3456240667,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,945.95,611.25
+2026-11-05,z-ai/glm-5.3-flash-20260826,Z.ai: GLM 5.3 Flash,1710910135,0.9744,0.15,0.5,0.03,nebius endpoint nebius/fp4,271.99,171.97
+2026-11-06,Others,Others,6062061922,,,,,avg of priced models,1951.64,1224.6
+2026-11-06,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,2248230618,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),147.6,99.4
+2026-11-06,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,3300948691,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),201.76,150.31
+2026-11-06,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,18879175405,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),1491.43,865.58
+2026-11-06,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,4952824125,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,10429.61,6031.02
+2026-11-06,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,43614132236,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,14189.03,9176.29
+2026-11-06,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1923433200,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,234.9,234.9
+2026-11-06,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,10427445893,1.0,0.01,0,0.01,nebius endpoint catalog cheap,104.27,104.27
+2026-11-06,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,3832173699,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,2092.96,1447.62
+2026-11-06,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,3754749677,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,1027.65,664.04
+2026-11-07,Others,Others,4816153420,,,,,avg of priced models,2057.4,1285.54
+2026-11-07,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,2188794224,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),143.7,96.77
+2026-11-07,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,3706954397,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),226.58,168.8
+2026-11-07,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,11428363305,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),902.82,523.97
+2026-11-07,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,6679971692,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,14066.63,8134.15
+2026-11-07,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,14135939737,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,4598.86,2974.16
+2026-11-07,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1800766731,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,219.92,219.92
+2026-11-07,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,10386239752,1.0,0.01,0,0.01,nebius endpoint catalog cheap,103.86,103.86
+2026-11-07,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,11850773427,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,6472.37,4476.69
+2026-11-07,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,1128157611,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,308.77,199.52
+2026-11-08,Others,Others,6428372730,,,,,avg of priced models,2289.66,1451.48
+2026-11-08,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,2846219821,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),186.86,125.84
+2026-11-08,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,10824546227,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),855.12,496.29
+2026-11-08,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,5461983964,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,11501.8,6651.02
+2026-11-08,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,1654145084,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,159.58,127.93
+2026-11-08,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,7333795143,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,2385.91,1543.01
+2026-11-08,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2085182607,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,254.65,254.65
+2026-11-08,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,20397285831,1.0,0.01,0,0.01,nebius endpoint catalog cheap,203.97,203.97
+2026-11-08,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,14119938724,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,7711.69,5333.87
+2026-11-08,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,2503885520,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,685.3,442.82
+2026-11-09,Others,Others,7116586074,,,,,avg of priced models,2848.05,1777.33
+2026-11-09,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,1917132000,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),125.86,84.76
+2026-11-09,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,1611530258,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,2268.45,1271.31
+2026-11-09,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,2560891199,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,801.32,430.26
+2026-11-09,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,11177236820,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),882.98,512.46
+2026-11-09,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,4511916775,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,9501.16,5494.13
+2026-11-09,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,7277086326,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,2367.46,1531.08
+2026-11-09,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2433260315,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,297.16,297.16
+2026-11-09,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,14030160604,1.0,0.01,0,0.01,nebius endpoint catalog cheap,140.3,140.3
+2026-11-09,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,12551753010,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,6855.21,4741.48
+2026-11-10,Others,Others,6663585118,,,,,avg of priced models,2136.84,1372.54
+2026-11-10,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,1510022331,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,2125.57,1191.23
+2026-11-10,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,4234687829,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,1325.06,711.49
+2026-11-10,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,12288046429,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),970.74,563.39
+2026-11-10,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,1436602223,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,3025.18,1749.34
+2026-11-10,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,7741094261,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,2518.42,1628.7
+2026-11-10,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2686545410,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,328.09,328.09
+2026-11-10,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,12461168924,1.0,0.01,0,0.01,nebius endpoint catalog cheap,124.61,124.61
+2026-11-10,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,14547884703,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,7945.41,5495.53
+2026-11-10,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,2442507486,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,668.5,431.97
+2026-11-11,Others,Others,6775540292,,,,,avg of priced models,2327.8,1549.2
+2026-11-11,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,4445584218,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,1391.05,746.92
+2026-11-11,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,9556719897,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),754.97,438.16
+2026-11-11,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,1459132306,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,3072.63,1776.77
+2026-11-11,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,1543928480,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,148.95,119.41
+2026-11-11,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,16467407598,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,5357.36,3464.7
+2026-11-11,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,1568605198,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),191.39,191.39
+2026-11-11,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2150602956,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,262.64,262.64
+2026-11-11,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,12189658349,1.0,0.01,0,0.01,nebius endpoint catalog cheap,121.9,121.9
+2026-11-11,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,27959940887,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,15270.48,10562.0
+2026-11-12,Others,Others,5844702055,,,,,avg of priced models,1603.95,996.8
+2026-11-12,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,26113619033,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,8171.1,4387.45
+2026-11-12,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,15061023674,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),1189.8,690.52
+2026-11-12,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,1508430955,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,3176.44,1836.81
+2026-11-12,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,9517986377,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,3096.5,2002.56
+2026-11-12,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,1651431082,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),201.5,201.5
+2026-11-12,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2640679043,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,322.49,322.49
+2026-11-12,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,16555488664,1.0,0.01,0,0.01,nebius endpoint catalog cheap,165.55,165.55
+2026-11-12,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,13706686019,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,7485.99,5177.77
+2026-11-12,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,1793881774,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,490.98,317.26
+2026-11-13,Others,Others,10154545730,,,,,avg of priced models,3972.8,2463.51
+2026-11-13,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,12909727604,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,4039.53,2169.01
+2026-11-13,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,14203501237,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),1122.06,651.21
+2026-11-13,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,5437954027,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,11451.2,6621.76
+2026-11-13,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,8362168630,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,2720.47,1759.38
+2026-11-13,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,12521718666,1.0,0.01,0,0.01,nebius endpoint catalog cheap,125.22,125.22
+2026-11-13,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,17927168935,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,9791.03,6772.07
+2026-11-13,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,4034273319,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,1104.16,713.48
+2026-11-13,thinkingmachines/inkling-2-small-20261107,Thinking Machines: Inkling 2 Small,2400160533,0.9796,0.3,1.0,0.06,nebius endpoint nebius/fp4,754.27,472.12
+2026-11-13,z-ai/glm-5.3-flash-20260826,Z.ai: GLM 5.3 Flash,2890148934,0.9744,0.15,0.5,0.03,nebius endpoint nebius/fp4,459.46,290.5
+2026-11-14,Others,Others,7681001865,,,,,avg of priced models,4202.55,2536.17
+2026-11-14,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,9521552695,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,2979.35,1599.75
+2026-11-14,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,16066105640,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),1269.2,736.6
+2026-11-14,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,9995654257,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,21048.76,12171.64
+2026-11-14,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,6982154446,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,2271.51,1469.03
+2026-11-14,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1964056881,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,239.86,239.86
+2026-11-14,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,8390148268,1.0,0.01,0,0.01,nebius endpoint catalog cheap,83.9,83.9
+2026-11-14,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,11198630694,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,6116.2,4230.34
+2026-11-14,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,1857029829,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,2803.0,1675.73
+2026-11-14,z-ai/glm-5.3-flash-20260826,Z.ai: GLM 5.3 Flash,1840283825,0.9744,0.15,0.5,0.03,nebius endpoint nebius/fp4,292.56,184.97
+2026-11-15,Others,Others,7148870359,,,,,avg of priced models,2052.41,1303.35
+2026-11-15,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,8332038525,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,2607.14,1399.9
+2026-11-15,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,9769213696,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),771.75,447.9
+2026-11-15,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,4086863064,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,394.28,316.07
+2026-11-15,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,8371648428,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,2723.56,1761.37
+2026-11-15,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,8463227212,1.0,0.01,0,0.01,nebius endpoint catalog cheap,84.63,84.63
+2026-11-15,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,9187435303,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,5017.77,3470.6
+2026-11-15,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,4444492144,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,1216.43,786.03
+2026-11-15,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,2254605031,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,3403.1,2034.49
+2026-11-15,z-ai/glm-5.3-flash-20260826,Z.ai: GLM 5.3 Flash,3546345392,0.9744,0.15,0.5,0.03,nebius endpoint nebius/fp4,563.78,356.45
+2026-11-16,Others,Others,8456909207,,,,,avg of priced models,5014.82,3027.58
+2026-11-16,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,12031166234,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,3764.62,2021.4
+2026-11-16,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,6358791384,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),502.33,291.54
+2026-11-16,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,4908864610,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,15696.0,9178.1
+2026-11-16,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,3704093946,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,7800.05,4510.45
+2026-11-16,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,8888528414,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,2891.71,1870.12
+2026-11-16,qwen/qwen3-235b-a22b-07-25,Qwen: Qwen3 235B A22B Instruct 2507,3029173468,0.9304,0.09,0.55,0.09,model list price (no Nebius endpoint listed),369.6,369.6
+2026-11-16,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,11395934888,1.0,0.01,0,0.01,nebius endpoint catalog cheap,113.96,113.96
+2026-11-16,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,8559189765,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,4674.65,3233.27
+2026-11-16,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,2820194444,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,771.87,498.76
+2026-11-17,Others,Others,12078215586,,,,,avg of priced models,5799.99,3369.22
+2026-11-17,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,73432067497,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,22977.32,12337.59
+2026-11-17,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,5603498862,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),442.67,256.91
+2026-11-17,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,5951336120,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,19029.29,11127.2
+2026-11-17,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,4590639934,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,9666.93,5589.99
+2026-11-17,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,4574957517,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,441.37,353.82
+2026-11-17,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,9756701568,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,3174.16,2052.78
+2026-11-17,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,12001869320,1.0,0.01,0,0.01,nebius endpoint catalog cheap,120.02,120.02
+2026-11-17,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,8905615311,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,4863.85,3364.14
+2026-11-17,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,3769121007,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,1031.59,666.58
+2026-11-18,Others,Others,15920618093,,,,,avg of priced models,5509.78,3031.81
+2026-11-18,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,610442835167,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,191011.07,102562.75
+2026-11-18,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,15343408856,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),1212.11,703.47
+2026-11-18,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,5105188037,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,16323.75,9545.16
+2026-11-18,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,7233398175,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,15232.03,8808.06
+2026-11-18,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,10402073002,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,3384.12,2188.57
+2026-11-18,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,4127188826,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,504.03,504.03
+2026-11-18,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,10338970139,1.0,0.01,0,0.01,nebius endpoint catalog cheap,103.39,103.39
+2026-11-18,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,10184228530,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,5562.18,3847.14
+2026-11-18,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,4979919262,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,1362.98,880.72
+2026-11-19,Others,Others,20406435659,,,,,avg of priced models,8115.45,4511.29
+2026-11-19,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,27852483063,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),1828.57,1231.41
+2026-11-19,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,717485999193,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,224505.49,120547.47
+2026-11-19,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,9109707059,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),719.65,417.66
+2026-11-19,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,9264042572,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,29621.61,17320.97
+2026-11-19,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,25277674465,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,53229.51,30780.44
+2026-11-19,nvidia/nemotron-3.5-super-vl-20261015,NVIDIA: Nemotron 3.5 Super VL,10586033693,0.9578,0.3,0.8999999999999999,0.06,nebius endpoint nebius/fp4,3443.96,2227.27
+2026-11-19,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,12085305562,1.0,0.01,0,0.01,nebius endpoint catalog cheap,120.85,120.85
+2026-11-19,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,11868467317,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,6482.03,4483.37
+2026-11-19,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,6962150918,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,10327.29,6469.12
+2026-11-20,Others,Others,15211613116,,,,,avg of priced models,7693.91,4347.48
+2026-11-20,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,28692381752,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),1883.71,1268.54
+2026-11-20,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,488573940164,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,152877.59,82087.11
+2026-11-20,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,6666103085,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),526.61,305.63
+2026-11-20,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,11582893859,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,37036.09,21656.52
+2026-11-20,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,49202930844,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,103611.1,59914.06
+2026-11-20,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,12401843601,1.0,0.01,0,0.01,nebius endpoint catalog cheap,124.02,124.02
+2026-11-20,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,13863783702,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,7571.79,5237.11
+2026-11-20,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,10782648085,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,2951.15,1906.95
+2026-11-20,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,8084004439,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,11991.39,7511.53
+2026-11-21,Others,Others,8311157295,,,,,avg of priced models,5183.4,2939.04
+2026-11-21,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,24193897673,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),1588.38,1069.65
+2026-11-21,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,457154800594,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,143046.36,76808.26
+2026-11-21,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,5307693184,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),419.3,243.35
+2026-11-21,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,3621936998,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,11581.08,6771.93
+2026-11-21,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,104433022071,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,219914.15,127167.34
+2026-11-21,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,11824626517,1.0,0.01,0,0.01,nebius endpoint catalog cheap,118.25,118.25
+2026-11-21,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,13528132608,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,7388.47,5110.32
+2026-11-21,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,3515637436,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,962.21,621.75
+2026-11-21,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,4523124675,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,6709.37,4202.82
+2026-11-22,Others,Others,8978089903,,,,,avg of priced models,5137.72,2919.23
+2026-11-22,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,31613446547,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),2075.49,1397.69
+2026-11-22,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,4287931539,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),262.09,195.26
+2026-11-22,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,468991303245,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,146750.07,78796.96
+2026-11-22,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,4356728159,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),344.17,199.75
+2026-11-22,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,4920395766,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,15732.88,9199.66
+2026-11-22,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,88890146030,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,187184.1,108240.89
+2026-11-22,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1951228943,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,238.29,238.29
+2026-11-22,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,9932632183,1.0,0.01,0,0.01,nebius endpoint catalog cheap,99.33,99.33
+2026-11-22,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,30064259700,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,16419.77,11356.92
+2026-11-23,Others,Others,7725370715,,,,,avg of priced models,4029.59,2291.82
+2026-11-23,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,47302058506,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),3105.47,2091.31
+2026-11-23,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,46427147355,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),2837.75,2114.13
+2026-11-23,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,555514388909,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,173823.64,93334.02
+2026-11-23,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,10025663016,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),792.01,459.66
+2026-11-23,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,11192152404,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,35786.7,20925.95
+2026-11-23,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,78449747113,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,165198.8,95527.7
+2026-11-23,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,18709876577,1.0,0.01,0,0.01,nebius endpoint catalog cheap,187.1,187.1
+2026-11-23,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,12453978550,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,6801.81,4704.55
+2026-11-23,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,19087625927,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,28313.59,17735.92
+2026-11-24,Others,Others,10633205666,,,,,avg of priced models,6751.65,3850.03
+2026-11-24,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,37858122964,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),2485.46,1673.77
+2026-11-24,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,16029595333,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),979.77,729.93
+2026-11-24,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,577434736539,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,180682.65,97016.94
+2026-11-24,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,10187578999,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),804.8,467.08
+2026-11-24,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,18056510534,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,57735.36,33760.23
+2026-11-24,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,113963299915,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,239982.93,138772.29
+2026-11-24,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,15491278659,1.0,0.01,0,0.01,nebius endpoint catalog cheap,154.91,154.91
+2026-11-24,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,12857597336,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,7022.25,4857.02
+2026-11-24,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,22762774046,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,33765.11,21150.81
+2026-11-25,Others,Others,11849953122,,,,,avg of priced models,6319.42,3607.53
+2026-11-25,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,154716578801,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),10157.45,6840.29
+2026-11-25,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,20966990653,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),1281.56,954.76
+2026-11-25,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,538372585757,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,168459.87,90453.96
+2026-11-25,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,4278038926,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),337.96,196.14
+2026-11-25,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,12347855887,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,39482.04,23086.77
+2026-11-25,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,104705186097,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,220487.27,127498.76
+2026-11-25,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,9893018765,1.0,0.01,0,0.01,nebius endpoint catalog cheap,98.93,98.93
+2026-11-25,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,20294698982,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,11084.07,7666.42
+2026-11-25,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,10747204792,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,15941.84,9986.13
+2026-11-26,Others,Others,13078904378,,,,,avg of priced models,7621.49,4320.53
+2026-11-26,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,36510180604,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),2396.97,1614.18
+2026-11-26,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,20090542441,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),1227.99,914.85
+2026-11-26,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,520097007977,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,162741.34,87383.41
+2026-11-26,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,4728547319,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),373.55,216.8
+2026-11-26,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,5763001018,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,18427.09,10775.07
+2026-11-26,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,100867161142,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,212405.19,122825.22
+2026-11-26,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,9013384344,1.0,0.01,0,0.01,nebius endpoint catalog cheap,90.13,90.13
+2026-11-26,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,10774359921,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,5884.48,4070.07
+2026-11-26,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,9922712121,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,14718.83,9220.03
+2026-11-27,Others,Others,9040759863,,,,,avg of priced models,5018.99,2845.99
+2026-11-27,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,41784518529,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),2743.24,1847.37
+2026-11-27,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,22329130470,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),1364.81,1016.79
+2026-11-27,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,448170256392,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,140235.05,75298.74
+2026-11-27,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,2937292850,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),232.04,134.67
+2026-11-27,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,6301296135,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,20148.28,11781.52
+2026-11-27,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,84614184759,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,178179.82,103034.09
+2026-11-27,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,3095895518,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,378.09,378.09
+2026-11-27,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,9018126851,1.0,0.01,0,0.01,nebius endpoint catalog cheap,90.18,90.18
+2026-11-27,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,16533917772,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,9030.09,6245.77
+2026-11-28,Others,Others,9422781222,,,,,avg of priced models,4602.74,2591.18
+2026-11-28,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,27749814922,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),1821.83,1226.87
+2026-11-28,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,23730047284,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),1450.44,1080.58
+2026-11-28,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,459441556817,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,143761.9,77192.47
+2026-11-28,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,4121643032,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),325.6,188.97
+2026-11-28,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,64797199096,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,136449.38,78903.09
+2026-11-28,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,7739747562,1.0,0.01,0,0.01,nebius endpoint catalog cheap,77.4,77.4
+2026-11-28,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,11314509214,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,6179.48,4274.11
+2026-11-28,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,3424091125,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,5079.12,3181.61
+2026-11-28,z-ai/glm-5.3-flash-20260826,Z.ai: GLM 5.3 Flash,2824437324,0.9744,0.15,0.5,0.03,nebius endpoint nebius/fp4,449.01,283.89
+2026-11-29,Others,Others,9186063273,,,,,avg of priced models,4129.64,2319.26
+2026-11-29,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,33735214388,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),2214.78,1491.49
+2026-11-29,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,18163214481,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),1110.18,827.09
+2026-11-29,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,441245289142,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,138068.19,74135.25
+2026-11-29,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,3895614127,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,12456.15,7283.62
+2026-11-29,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,40957363363,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,86247.66,49873.49
+2026-11-29,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,8014859515,1.0,0.01,0,0.01,nebius endpoint catalog cheap,80.15,80.15
+2026-11-29,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,12637837486,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,6902.23,4774.0
+2026-11-29,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,1815395833,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,2740.15,1638.16
+2026-11-29,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,2070148694,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,3070.75,1923.55
+2026-11-30,Others,Others,9999348900,,,,,avg of priced models,5126.72,2888.92
+2026-11-30,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,33444745977,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),2195.71,1478.65
+2026-11-30,deepseek/deepseek-v4.1-flash-20260910,DeepSeek: DeepSeek V4.1 Flash,15764715934,0.9741,0.049999999999999996,0.48,0.018,model list price (no Nebius endpoint listed),963.58,717.87
+2026-11-30,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,514196003366,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,160894.88,86391.96
+2026-11-30,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,15073248426,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,48196.44,28182.43
+2026-11-30,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,54929982294,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,115671.08,66887.85
+2026-11-30,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,10551732501,1.0,0.01,0,0.01,nebius endpoint catalog cheap,105.52,105.52
+2026-11-30,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,10143963110,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,5540.18,3831.93
+2026-11-30,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,4324553755,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,1183.61,764.81
+2026-11-30,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,2914905036,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,4323.82,2708.48
+2026-12-01,Others,Others,8350790542,,,,,avg of priced models,4500.33,2603.1
+2026-12-01,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,32868204824,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),2157.86,1453.16
+2026-12-01,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,126721901937,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,39652.01,21291.01
+2026-12-01,meta/muse-spark-open-20261015,Meta: Muse Spark Open,7383335875,0.9677,1.25,4.25,0.15,nebius endpoint nebius/fp4,9943.62,6013.77
+2026-12-01,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,13162885159,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),1039.85,603.5
+2026-12-01,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,5108839180,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,16335.42,9551.99
+2026-12-01,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,24051691331,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,50647.84,29287.57
+2026-12-01,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,3036403613,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,370.82,370.82
+2026-12-01,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,11006946953,1.0,0.01,0,0.01,nebius endpoint catalog cheap,110.07,110.07
+2026-12-01,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,14197511412,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,7754.05,5363.18
+2026-12-02,Others,Others,9250492944,,,,,avg of priced models,4793.9,2780.99
+2026-12-02,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,39687694312,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),2605.58,1754.66
+2026-12-02,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,2298118761,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,3234.92,1812.95
+2026-12-02,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,116178125230,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,36352.8,19519.51
+2026-12-02,meta/muse-spark-open-20261015,Meta: Muse Spark Open,7056830397,0.9677,1.25,4.25,0.15,nebius endpoint nebius/fp4,9503.9,5747.83
+2026-12-02,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,3900618982,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),308.14,178.84
+2026-12-02,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,27889603855,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,58729.69,33960.97
+2026-12-02,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,10396654169,1.0,0.01,0,0.01,nebius endpoint catalog cheap,103.97,103.97
+2026-12-02,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,18559521708,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,10136.39,7010.95
+2026-12-02,z-ai/glm-5.3-flash-20260826,Z.ai: GLM 5.3 Flash,10778121660,0.9744,0.15,0.5,0.03,nebius endpoint nebius/fp4,1713.45,1083.34
+2026-12-03,Others,Others,7664173082,,,,,avg of priced models,5412.06,3106.44
+2026-12-03,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,36748055389,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),2412.58,1624.7
+2026-12-03,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,2762413884,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,3888.48,2179.23
+2026-12-03,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,190872917009,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,59725.23,32069.26
+2026-12-03,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,3668861810,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),289.83,168.21
+2026-12-03,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,3288547413,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,10515.07,6148.59
+2026-12-03,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,73139211881,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,154015.92,89061.09
+2026-12-03,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,9888660970,1.0,0.01,0,0.01,nebius endpoint catalog cheap,98.89,98.89
+2026-12-03,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,17448685398,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,9529.7,6591.32
+2026-12-03,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,4452968961,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,1218.75,787.53
+2026-12-04,Others,Others,6648991494,,,,,avg of priced models,4188.52,2417.34
+2026-12-04,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,28693166466,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),1883.76,1268.58
+2026-12-04,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,184649253596,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,57777.81,31023.6
+2026-12-04,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,4099216665,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),323.83,187.94
+2026-12-04,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,62797404618,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,132238.23,76467.95
+2026-12-04,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,1908166183,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,184.09,147.58
+2026-12-04,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,8145812749,1.0,0.01,0,0.01,nebius endpoint catalog cheap,81.46,81.46
+2026-12-04,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,24234903895,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,13236.03,9154.85
+2026-12-04,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,19218937715,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,5260.12,3398.95
+2026-12-04,thinkingmachines/inkling-2-small-20261107,Thinking Machines: Inkling 2 Small,2350460894,0.9796,0.3,1.0,0.06,nebius endpoint nebius/fp4,738.65,462.34
+2026-12-05,Others,Others,3317077054,,,,,avg of priced models,2360.15,1365.03
+2026-12-05,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,20378765777,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),1337.91,900.98
+2026-12-05,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,126367753714,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,39541.2,21231.51
+2026-12-05,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,13148441475,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),1038.71,602.83
+2026-12-05,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,1428902103,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,4568.89,2671.62
+2026-12-05,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,56380040772,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,118724.6,68653.57
+2026-12-05,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1269104184,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,154.99,154.99
+2026-12-05,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,6533796975,1.0,0.01,0,0.01,nebius endpoint catalog cheap,65.34,65.34
+2026-12-05,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,21765192852,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,11887.19,8221.9
+2026-12-05,thinkingmachines/inkling-2-small-20261107,Thinking Machines: Inkling 2 Small,3475766330,0.9796,0.3,1.0,0.06,nebius endpoint nebius/fp4,1092.29,683.69
+2026-12-06,Others,Others,4487165992,,,,,avg of priced models,2656.77,1538.83
+2026-12-06,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,25845008107,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),1696.78,1142.65
+2026-12-06,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,159504942969,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,49910.01,26799.01
+2026-12-06,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,3439511694,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),271.72,157.7
+2026-12-06,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,2475931981,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,7916.75,4629.25
+2026-12-06,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,40232054861,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,84720.31,48990.29
+2026-12-06,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,6738424216,1.0,0.01,0,0.01,nebius endpoint catalog cheap,67.38,67.38
+2026-12-06,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,29919868999,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,16340.91,11302.37
+2026-12-06,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,4166413193,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,1140.33,736.85
+2026-12-06,thinkingmachines/inkling-2-small-20261107,Thinking Machines: Inkling 2 Small,2976281778,0.9796,0.3,1.0,0.06,nebius endpoint nebius/fp4,935.32,585.44
+2026-12-07,Others,Others,8787090490,,,,,avg of priced models,6162.48,3521.12
+2026-12-07,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,35054689528,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),2301.41,1549.83
+2026-12-07,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,244369748794,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,76464.7,41057.46
+2026-12-07,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,3080939670,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),243.39,141.26
+2026-12-07,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,2961667552,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,9469.88,5537.42
+2026-12-07,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,82917356852,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,174606.65,100967.87
+2026-12-07,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,6339723781,1.0,0.01,0,0.01,nebius endpoint catalog cheap,63.4,63.4
+2026-12-07,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,11829881426,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,6460.96,4468.79
+2026-12-07,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,2827487960,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,773.87,500.05
+2026-12-07,z-ai/glm-5.4-20261202,Z.ai: GLM 5.4,3629321652,0.9856,1.4,4.4,0.26,nebius endpoint nebius/fp8,5238.23,3199.38
+2026-12-08,Others,Others,7601945665,,,,,avg of priced models,5226.25,2983.03
+2026-12-08,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,12357775597,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),811.31,546.36
+2026-12-08,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,246481062706,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,77125.34,41412.19
+2026-12-08,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,3668442773,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,11729.78,6858.88
+2026-12-08,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,70974114170,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,149456.67,86424.67
+2026-12-08,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1858528557,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,226.97,226.97
+2026-12-08,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,8117587828,1.0,0.01,0,0.01,nebius endpoint catalog cheap,81.18,81.18
+2026-12-08,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,13393987159,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,7315.2,5059.64
+2026-12-08,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,6425380302,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,1758.59,1136.35
+2026-12-08,z-ai/glm-5.4-20261202,Z.ai: GLM 5.4,1645135580,0.9856,1.4,4.4,0.26,nebius endpoint nebius/fp8,2374.44,1450.25
+2026-12-09,Others,Others,5886230544,,,,,avg of priced models,4562.16,2607.11
+2026-12-09,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,2821331403,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,3971.42,2225.71
+2026-12-09,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,239854211234,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,75051.76,40298.79
+2026-12-09,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,2126204102,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,6798.5,3975.36
+2026-12-09,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,86487258997,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,182124.12,105314.92
+2026-12-09,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1699687636,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,207.57,207.57
+2026-12-09,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,8332552053,1.0,0.01,0,0.01,nebius endpoint catalog cheap,83.33,83.33
+2026-12-09,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,15941776121,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,8706.69,6022.08
+2026-12-09,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,2900930856,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,793.97,513.04
+2026-12-09,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,1919974382,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,2898.0,1732.53
+2026-12-10,Others,Others,9425993118,,,,,avg of priced models,6454.67,3689.28
+2026-12-10,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,6964824730,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),457.25,307.93
+2026-12-10,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,2786136535,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,3921.87,2197.94
+2026-12-10,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,214468017141,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,67108.27,36033.56
+2026-12-10,minimax/minimax-m3.1-flash-20261019,MiniMax: MiniMax M3.1 Flash,2239299477,0.9822,0.075,0.3,0.0075,model list price (no Nebius endpoint listed),176.9,102.67
+2026-12-10,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,3623888981,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,11587.32,6775.58
+2026-12-10,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,56293130000,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,118541.58,68547.74
+2026-12-10,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,7078816636,1.0,0.01,0,0.01,nebius endpoint catalog cheap,70.79,70.79
+2026-12-10,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,18579425423,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,10147.26,7018.47
+2026-12-10,z-ai/glm-5.4-20261202,Z.ai: GLM 5.4,2189991433,0.9856,1.4,4.4,0.26,nebius endpoint nebius/fp8,3160.83,1930.56
+2026-12-11,Others,Others,4621295323,,,,,avg of priced models,3115.67,1792.22
+2026-12-11,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,29987398334,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),1968.73,1325.8
+2026-12-11,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,3295080798,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,4638.28,2599.44
+2026-12-11,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,183313625975,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,57359.89,30799.2
+2026-12-11,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,3330252040,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,10648.42,6226.57
+2026-12-11,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,58887596287,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,124004.99,71707.0
+2026-12-11,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1870083808,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,228.38,228.38
+2026-12-11,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,8237605767,1.0,0.01,0,0.01,nebius endpoint catalog cheap,82.38,82.38
+2026-12-11,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,21986191382,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,12007.89,8305.39
+2026-12-11,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,3309926772,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,905.91,585.37
+2026-12-12,Others,Others,3248358746,,,,,avg of priced models,3113.39,1805.9
+2026-12-12,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,19960479030,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),1310.45,882.49
+2026-12-12,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,1482424443,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,2086.72,1169.46
+2026-12-12,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,128681171110,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,40265.08,21620.2
+2026-12-12,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,1321108142,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,4224.22,2470.07
+2026-12-12,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,101283217012,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,213281.32,123331.85
+2026-12-12,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1391067150,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,169.88,169.88
+2026-12-12,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,7020662798,1.0,0.01,0,0.01,nebius endpoint catalog cheap,70.21,70.21
+2026-12-12,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,29702543921,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,16222.22,11220.28
+2026-12-12,z-ai/glm-5.4-20261202,Z.ai: GLM 5.4,2326522257,0.9856,1.4,4.4,0.26,nebius endpoint nebius/fp8,3357.89,2050.92
+2026-12-13,Others,Others,4268779187,,,,,avg of priced models,2520.64,1467.09
+2026-12-13,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,24445299455,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),1604.88,1080.77
+2026-12-13,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,2278191009,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,3206.87,1797.23
+2026-12-13,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,153822819417,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,48132.04,25844.34
+2026-12-13,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,39514328181,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,83208.93,48116.31
+2026-12-13,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1520762321,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,185.72,185.72
+2026-12-13,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,11241693474,1.0,0.01,0,0.01,nebius endpoint catalog cheap,112.42,112.42
+2026-12-13,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,33297386774,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,18185.56,12578.24
+2026-12-13,reflection/beam-1.0-501b-a23b-20261016,Reflection: Beam 1.0 501B A23B,2536100965,0.9684,0.25,1.0,0.049999999999999996,nebius endpoint nebius/fp4,694.12,448.52
+2026-12-13,z-ai/glm-5.3-20260816,Z.ai: GLM 5.3,3702897818,0.9722,1.4,4.4,0.26,nebius endpoint nebius/fp4,5492.69,3440.67
+2026-12-14,Others,Others,6272506462,,,,,avg of priced models,4109.44,2366.71
+2026-12-14,deepseek/deepseek-v4-flash-20260731,DeepSeek: DeepSeek V4 Flash 0731,20638736974,0.9529,0.06,0.18,0.015,model list price (no Nebius endpoint listed),1354.97,912.47
+2026-12-14,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,3681343822,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,5182.0,2904.16
+2026-12-14,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,189921180145,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,59427.43,31909.36
+2026-12-14,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,3534230096,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,11300.64,6607.94
+2026-12-14,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,49709960120,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,104678.8,60531.46
+2026-12-14,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,1874656325,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,228.94,228.94
+2026-12-14,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,11313946746,1.0,0.01,0,0.01,nebius endpoint catalog cheap,113.14,113.14
+2026-12-14,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,23835134564,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,13017.7,9003.83
+2026-12-14,z-ai/glm-5.4-20261202,Z.ai: GLM 5.4,5323945307,0.9856,1.4,4.4,0.26,nebius endpoint nebius/fp8,7684.1,4693.26
+2026-12-15,Others,Others,3975587158,,,,,avg of priced models,4107.34,2370.83
+2026-12-15,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,2196302495,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,3091.6,1732.63
+2026-12-15,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,134639360977,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,42129.43,22621.25
+2026-12-15,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,3617589549,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,11567.18,6763.8
+2026-12-15,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,96987686758,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,204235.83,118101.21
+2026-12-15,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,3175710622,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,387.83,387.83
+2026-12-15,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,10465747630,1.0,0.01,0,0.01,nebius endpoint catalog cheap,104.66,104.66
+2026-12-15,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,11335810811,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,6191.12,4282.16
+2026-12-15,thinkingmachines/inkling-2-small-20261107,Thinking Machines: Inkling 2 Small,1295210146,0.9796,0.3,1.0,0.06,nebius endpoint nebius/fp4,407.03,254.77
+2026-12-15,z-ai/glm-5.4-20261202,Z.ai: GLM 5.4,10576523939,0.9856,1.4,4.4,0.26,nebius endpoint nebius/fp8,15265.19,9323.6
+2026-12-16,Others,Others,6926350112,,,,,avg of priced models,7453.65,4303.03
+2026-12-16,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,3301640221,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,4647.52,2604.61
+2026-12-16,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,155167460601,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,48552.79,26070.26
+2026-12-16,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,3611326952,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,11547.15,6752.09
+2026-12-16,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,120951998833,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,254699.67,147282.38
+2026-12-16,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2917666029,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,356.32,356.32
+2026-12-16,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,9549430918,1.0,0.01,0,0.01,nebius endpoint catalog cheap,95.49,95.49
+2026-12-16,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,11297523308,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,6170.21,4267.69
+2026-12-16,thinkingmachines/inkling-2-small-20261107,Thinking Machines: Inkling 2 Small,2381389533,0.9796,0.3,1.0,0.06,nebius endpoint nebius/fp4,748.37,468.43
+2026-12-16,z-ai/glm-5.4-20261202,Z.ai: GLM 5.4,16064317366,0.9856,1.4,4.4,0.26,nebius endpoint nebius/fp8,23185.77,14161.3
+2026-12-17,Others,Others,5306148144,,,,,avg of priced models,5235.03,2998.81
+2026-12-17,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,1523410328,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,2144.41,1201.8
+2026-12-17,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,233172844963,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,72961.12,39176.23
+2026-12-17,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,1889562310,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,6041.84,3532.91
+2026-12-17,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,144908237196,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,305146.51,176453.72
+2026-12-17,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2004868992,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,244.84,244.84
+2026-12-17,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,7455202823,1.0,0.01,0,0.01,nebius endpoint catalog cheap,74.55,74.55
+2026-12-17,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,7865602579,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,4295.84,2971.27
+2026-12-17,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,1442937943,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,2177.97,1302.07
+2026-12-17,z-ai/glm-5.4-20261202,Z.ai: GLM 5.4,3964697158,0.9856,1.4,4.4,0.26,nebius endpoint nebius/fp8,5722.28,3495.03
+2026-12-18,Others,Others,4097711664,,,,,avg of priced models,3786.65,2169.79
+2026-12-18,deepseek/deepseek-v4-pro-20260813,DeepSeek: DeepSeek V4 Pro 0813,2036990286,0.9668,1.32,3.9600000000000004,0.04,nebius endpoint nebius/fp8,2867.35,1606.95
+2026-12-18,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,121860934842,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,38130.99,20474.3
+2026-12-18,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,2490576009,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,7963.57,4656.63
+2026-12-18,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,65236525238,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,137374.51,79438.05
+2026-12-18,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2443121561,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,298.37,298.37
+2026-12-18,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,7378419889,1.0,0.01,0,0.01,nebius endpoint catalog cheap,73.78,73.78
+2026-12-18,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,3400002789,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,1856.93,1284.37
+2026-12-18,thinkingmachines/inkling-2-small-20261107,Thinking Machines: Inkling 2 Small,1746922458,0.9796,0.3,1.0,0.06,nebius endpoint nebius/fp4,548.98,343.62
+2026-12-18,z-ai/glm-5.4-20261202,Z.ai: GLM 5.4,3459698517,0.9856,1.4,4.4,0.26,nebius endpoint nebius/fp8,4993.41,3049.85
+2026-12-19,Others,Others,2626149173,,,,,avg of priced models,2682.38,1541.22
+2026-12-19,deepseek/deepseek-v4.1-flash-20261017,DeepSeek: DeepSeek V4.1 Flash 1017,89720659625,0.9857,0.3,1.2,0.006,nebius endpoint nebius/fp4,28074.11,15074.3
+2026-12-19,moonshotai/kimi-k3-20260715,MoonshotAI: Kimi K3,3099236286,0.9835,3.0,15.0,0.3,nebius endpoint nebius/fp4,9909.75,5794.64
+2026-12-19,moonshotai/kimi-k3.1-pro-20261023,MoonshotAI: Kimi K3.1 Pro,61049052402,0.9868,2.0,10.0,0.19999999999999998,nebius endpoint nebius/fp4,128556.56,74338.99
+2026-12-19,nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,732500964,0.7974,0.06,0.24,0.012,nebius endpoint nebius/fp8,70.67,56.65
+2026-12-19,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,2431593998,0.8894,0.09999999999999999,0.3,0.09999999999999999,nebius endpoint nebius/fp8,296.96,296.96
+2026-12-19,qwen/qwen3-embedding-8b,qwen/qwen3-embedding-8b,6734926073,1.0,0.01,0,0.01,nebius endpoint catalog cheap,67.35,67.35
+2026-12-19,qwen/qwen3.8-27b-20260814,Qwen: Qwen3.8 27B,2404484029,0.9623,0.44999999999999996,3.0,0.09999999999999999,nebius endpoint nebius/fp4,1313.22,908.31
+2026-12-19,z-ai/glm-5.2-20260616,Z.ai: GLM 5.2,882551163,0.9635,1.4,4.4,0.14,nebius endpoint nebius/fp4,1332.12,796.39
+2026-12-19,z-ai/glm-5.4-20261202,Z.ai: GLM 5.4,2397577653,0.9856,1.4,4.4,0.26,nebius endpoint nebius/fp8,3460.45,2113.56

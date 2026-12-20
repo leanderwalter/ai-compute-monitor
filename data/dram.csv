@@ -1,0 +1,635 @@
+date,period,category,item,metric,value,unit,source,source_url
+2021-12-02,FY2022Q1,company_financials,Micron MU,gross_margin_pct,46.38,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2021-12-02,FY2022Q1,company_financials,Micron MU,revenue,7687,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2022-03-03,FY2022Q2,company_financials,Micron MU,gross_margin_pct,47.21,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2022-03-03,FY2022Q2,company_financials,Micron MU,revenue,7786,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2022-03-03,FY2022Q2,company_financials,Micron MU,yoy_pct,24.86,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2022-06-02,FY2022Q3,company_financials,Micron MU,gross_margin_pct,46.69,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2022-06-02,FY2022Q3,company_financials,Micron MU,revenue,8642,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2022-06-02,FY2022Q3,company_financials,Micron MU,yoy_pct,16.44,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2022-09-01,FY2022Q4,company_financials,Micron MU,gross_margin_pct,39.47,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2022-09-01,FY2022Q4,company_financials,Micron MU,revenue,6643,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2022-09-01,FY2022Q4,company_financials,Micron MU,yoy_pct,-19.71,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2022-12-01,FY2023Q1,company_financials,Micron MU,gross_margin_pct,21.86,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2022-12-01,FY2023Q1,company_financials,Micron MU,revenue,4085,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2022-12-01,FY2023Q1,company_financials,Micron MU,yoy_pct,-46.86,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2023-03-02,FY2023Q2,company_financials,Micron MU,gross_margin_pct,-32.66,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2023-03-02,FY2023Q2,company_financials,Micron MU,revenue,3693,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2023-03-02,FY2023Q2,company_financials,Micron MU,yoy_pct,-52.57,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2023-06-01,FY2023Q3,company_financials,Micron MU,gross_margin_pct,-17.8,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2023-06-01,FY2023Q3,company_financials,Micron MU,revenue,3752,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2023-06-01,FY2023Q3,company_financials,Micron MU,yoy_pct,-56.58,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2023-08-31,FY2023Q4,company_financials,Micron MU,gross_margin_pct,-10.85,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2023-08-31,FY2023Q4,company_financials,Micron MU,revenue,4010,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2023-08-31,FY2023Q4,company_financials,Micron MU,yoy_pct,-39.64,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2023-11-30,FY2024Q1,company_financials,Micron MU,gross_margin_pct,-0.74,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2023-11-30,FY2024Q1,company_financials,Micron MU,revenue,4726,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2023-11-30,FY2024Q1,company_financials,Micron MU,yoy_pct,15.69,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2024-02-29,FY2024Q2,company_financials,Micron MU,gross_margin_pct,18.53,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2024-02-29,FY2024Q2,company_financials,Micron MU,revenue,5824,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2024-02-29,FY2024Q2,company_financials,Micron MU,yoy_pct,57.7,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2024-05-30,FY2024Q3,company_financials,Micron MU,gross_margin_pct,26.9,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2024-05-30,FY2024Q3,company_financials,Micron MU,revenue,6811,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2024-05-30,FY2024Q3,company_financials,Micron MU,yoy_pct,81.53,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2024-08-29,FY2024Q4,company_financials,Micron MU,gross_margin_pct,35.32,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2024-08-29,FY2024Q4,company_financials,Micron MU,revenue,7750,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2024-08-29,FY2024Q4,company_financials,Micron MU,yoy_pct,93.27,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2024-11-28,FY2025Q1,company_financials,Micron MU,gross_margin_pct,38.44,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2024-11-28,FY2025Q1,company_financials,Micron MU,revenue,8709,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2024-11-28,FY2025Q1,company_financials,Micron MU,yoy_pct,84.28,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2024-11-30,2024-11,company_revenue,ADATA 3260,mom_pct,2.45,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_113_11_0.html
+2024-11-30,2024-11,company_revenue,ADATA 3260,revenue,3493652,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_113_11_0.html
+2024-11-30,2024-11,company_revenue,ADATA 3260,yoy_pct,37149934,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_113_11_0.html
+2024-11-30,2024-11,company_revenue,Macronix 2337,mom_pct,-8.14,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_11_0.html
+2024-11-30,2024-11,company_revenue,Macronix 2337,revenue,1961343,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_11_0.html
+2024-11-30,2024-11,company_revenue,Macronix 2337,yoy_pct,24067261,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_11_0.html
+2024-11-30,2024-11,company_revenue,Nanya 2408,mom_pct,0.23,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_11_0.html
+2024-11-30,2024-11,company_revenue,Nanya 2408,revenue,2187326,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_11_0.html
+2024-11-30,2024-11,company_revenue,Nanya 2408,yoy_pct,31926139,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_11_0.html
+2024-11-30,2024-11,company_revenue,Transcend 2451,mom_pct,4.98,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_11_0.html
+2024-11-30,2024-11,company_revenue,Transcend 2451,revenue,823676,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_11_0.html
+2024-11-30,2024-11,company_revenue,Transcend 2451,yoy_pct,9189414,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_11_0.html
+2024-11-30,2024-11,company_revenue,Winbond 2344,mom_pct,2.03,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_11_0.html
+2024-11-30,2024-11,company_revenue,Winbond 2344,revenue,6221805,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_11_0.html
+2024-11-30,2024-11,company_revenue,Winbond 2344,yoy_pct,75237515,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_11_0.html
+2024-12-31,2024-12,company_revenue,ADATA 3260,mom_pct,-17.35,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_113_12_0.html
+2024-12-31,2024-12,company_revenue,ADATA 3260,revenue,2887393,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_113_12_0.html
+2024-12-31,2024-12,company_revenue,ADATA 3260,yoy_pct,40037327,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_113_12_0.html
+2024-12-31,2024-12,company_revenue,Macronix 2337,mom_pct,-7.39,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_12_0.html
+2024-12-31,2024-12,company_revenue,Macronix 2337,revenue,1816214,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_12_0.html
+2024-12-31,2024-12,company_revenue,Macronix 2337,yoy_pct,25883475,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_12_0.html
+2024-12-31,2024-12,company_revenue,Nanya 2408,mom_pct,0.83,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_12_0.html
+2024-12-31,2024-12,company_revenue,Nanya 2408,revenue,2205531,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_12_0.html
+2024-12-31,2024-12,company_revenue,Nanya 2408,yoy_pct,34131670,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_12_0.html
+2024-12-31,2024-12,company_revenue,Transcend 2451,mom_pct,8.55,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_12_0.html
+2024-12-31,2024-12,company_revenue,Transcend 2451,revenue,894111,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_12_0.html
+2024-12-31,2024-12,company_revenue,Transcend 2451,yoy_pct,10083525,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_12_0.html
+2024-12-31,2024-12,company_revenue,Winbond 2344,mom_pct,2.41,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_12_0.html
+2024-12-31,2024-12,company_revenue,Winbond 2344,revenue,6372253,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_12_0.html
+2024-12-31,2024-12,company_revenue,Winbond 2344,yoy_pct,81609768,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_113_12_0.html
+2025-01-31,2025-01,company_revenue,ADATA 3260,mom_pct,-2.54,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_1_0.html
+2025-01-31,2025-01,company_revenue,ADATA 3260,revenue,2813961,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_1_0.html
+2025-01-31,2025-01,company_revenue,ADATA 3260,yoy_pct,2813961,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_1_0.html
+2025-01-31,2025-01,company_revenue,Macronix 2337,mom_pct,9.71,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_1_0.html
+2025-01-31,2025-01,company_revenue,Macronix 2337,revenue,1992657,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_1_0.html
+2025-01-31,2025-01,company_revenue,Macronix 2337,yoy_pct,1992657,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_1_0.html
+2025-01-31,2025-01,company_revenue,Nanya 2408,mom_pct,-1.95,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_1_0.html
+2025-01-31,2025-01,company_revenue,Nanya 2408,revenue,2162373,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_1_0.html
+2025-01-31,2025-01,company_revenue,Nanya 2408,yoy_pct,2162373,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_1_0.html
+2025-01-31,2025-01,company_revenue,Transcend 2451,mom_pct,-1.51,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_1_0.html
+2025-01-31,2025-01,company_revenue,Transcend 2451,revenue,880546,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_1_0.html
+2025-01-31,2025-01,company_revenue,Transcend 2451,yoy_pct,880546,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_1_0.html
+2025-01-31,2025-01,company_revenue,Winbond 2344,mom_pct,-4.8,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_1_0.html
+2025-01-31,2025-01,company_revenue,Winbond 2344,revenue,6066312,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_1_0.html
+2025-01-31,2025-01,company_revenue,Winbond 2344,yoy_pct,6066312,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_1_0.html
+2025-02-27,FY2025Q2,company_financials,Micron MU,gross_margin_pct,36.79,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2025-02-27,FY2025Q2,company_financials,Micron MU,revenue,8053,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2025-02-27,FY2025Q2,company_financials,Micron MU,yoy_pct,38.27,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2025-02-28,2025-02,company_revenue,ADATA 3260,mom_pct,18.79,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_2_0.html
+2025-02-28,2025-02,company_revenue,ADATA 3260,revenue,3342809,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_2_0.html
+2025-02-28,2025-02,company_revenue,ADATA 3260,yoy_pct,6156770,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_2_0.html
+2025-02-28,2025-02,company_revenue,Macronix 2337,mom_pct,-4.95,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_2_0.html
+2025-02-28,2025-02,company_revenue,Macronix 2337,revenue,1893959,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_2_0.html
+2025-02-28,2025-02,company_revenue,Macronix 2337,yoy_pct,3886617,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_2_0.html
+2025-02-28,2025-02,company_revenue,Nanya 2408,mom_pct,5.1,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_2_0.html
+2025-02-28,2025-02,company_revenue,Nanya 2408,revenue,2272734,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_2_0.html
+2025-02-28,2025-02,company_revenue,Nanya 2408,yoy_pct,4435107,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_2_0.html
+2025-02-28,2025-02,company_revenue,Transcend 2451,mom_pct,4.43,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_2_0.html
+2025-02-28,2025-02,company_revenue,Transcend 2451,revenue,919591,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_2_0.html
+2025-02-28,2025-02,company_revenue,Transcend 2451,yoy_pct,1800137,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_2_0.html
+2025-02-28,2025-02,company_revenue,Winbond 2344,mom_pct,4.73,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_2_0.html
+2025-02-28,2025-02,company_revenue,Winbond 2344,revenue,6353503,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_2_0.html
+2025-02-28,2025-02,company_revenue,Winbond 2344,yoy_pct,12419815,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_2_0.html
+2025-03-31,2025-03,company_revenue,ADATA 3260,mom_pct,11.98,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_3_0.html
+2025-03-31,2025-03,company_revenue,ADATA 3260,revenue,3743335,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_3_0.html
+2025-03-31,2025-03,company_revenue,ADATA 3260,yoy_pct,9900105,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_3_0.html
+2025-03-31,2025-03,company_revenue,Macronix 2337,mom_pct,18.83,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_3_0.html
+2025-03-31,2025-03,company_revenue,Macronix 2337,revenue,2250760,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_3_0.html
+2025-03-31,2025-03,company_revenue,Macronix 2337,yoy_pct,6137376,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_3_0.html
+2025-03-31,2025-03,company_revenue,Nanya 2408,mom_pct,21.12,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_3_0.html
+2025-03-31,2025-03,company_revenue,Nanya 2408,revenue,2752833,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_3_0.html
+2025-03-31,2025-03,company_revenue,Nanya 2408,yoy_pct,7187940,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_3_0.html
+2025-03-31,2025-03,company_revenue,Transcend 2451,mom_pct,28.61,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_3_0.html
+2025-03-31,2025-03,company_revenue,Transcend 2451,revenue,1182715,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_3_0.html
+2025-03-31,2025-03,company_revenue,Transcend 2451,yoy_pct,2982852,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_3_0.html
+2025-03-31,2025-03,company_revenue,Winbond 2344,mom_pct,19.19,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_3_0.html
+2025-03-31,2025-03,company_revenue,Winbond 2344,revenue,7572802,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_3_0.html
+2025-03-31,2025-03,company_revenue,Winbond 2344,yoy_pct,19992617,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_3_0.html
+2025-04-30,2025-04,company_revenue,ADATA 3260,mom_pct,4.62,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_4_0.html
+2025-04-30,2025-04,company_revenue,ADATA 3260,revenue,3916617,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_4_0.html
+2025-04-30,2025-04,company_revenue,ADATA 3260,yoy_pct,13816722,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_4_0.html
+2025-04-30,2025-04,company_revenue,Macronix 2337,mom_pct,3.53,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_4_0.html
+2025-04-30,2025-04,company_revenue,Macronix 2337,revenue,2330400,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_4_0.html
+2025-04-30,2025-04,company_revenue,Macronix 2337,yoy_pct,8467777,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_4_0.html
+2025-04-30,2025-04,company_revenue,Nanya 2408,mom_pct,13.29,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_4_0.html
+2025-04-30,2025-04,company_revenue,Nanya 2408,revenue,3118820,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_4_0.html
+2025-04-30,2025-04,company_revenue,Nanya 2408,yoy_pct,10306760,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_4_0.html
+2025-04-30,2025-04,company_revenue,Transcend 2451,mom_pct,-9.3,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_4_0.html
+2025-04-30,2025-04,company_revenue,Transcend 2451,revenue,1072713,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_4_0.html
+2025-04-30,2025-04,company_revenue,Transcend 2451,yoy_pct,4055565,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_4_0.html
+2025-04-30,2025-04,company_revenue,Winbond 2344,mom_pct,-9.95,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_4_0.html
+2025-04-30,2025-04,company_revenue,Winbond 2344,revenue,6819077,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_4_0.html
+2025-04-30,2025-04,company_revenue,Winbond 2344,yoy_pct,26811694,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_4_0.html
+2025-05-29,FY2025Q3,company_financials,Micron MU,gross_margin_pct,37.72,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2025-05-29,FY2025Q3,company_financials,Micron MU,revenue,9301,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2025-05-29,FY2025Q3,company_financials,Micron MU,yoy_pct,36.56,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2025-05-31,2025-05,company_revenue,ADATA 3260,mom_pct,6.44,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_5_0.html
+2025-05-31,2025-05,company_revenue,ADATA 3260,revenue,4169173,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_5_0.html
+2025-05-31,2025-05,company_revenue,ADATA 3260,yoy_pct,17985895,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_5_0.html
+2025-05-31,2025-05,company_revenue,Macronix 2337,mom_pct,-2.66,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_5_0.html
+2025-05-31,2025-05,company_revenue,Macronix 2337,revenue,2268224,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_5_0.html
+2025-05-31,2025-05,company_revenue,Macronix 2337,yoy_pct,10736001,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_5_0.html
+2025-05-31,2025-05,company_revenue,Nanya 2408,mom_pct,6.87,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_5_0.html
+2025-05-31,2025-05,company_revenue,Nanya 2408,revenue,3333121,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_5_0.html
+2025-05-31,2025-05,company_revenue,Nanya 2408,yoy_pct,13639881,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_5_0.html
+2025-05-31,2025-05,company_revenue,Transcend 2451,mom_pct,3.03,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_5_0.html
+2025-05-31,2025-05,company_revenue,Transcend 2451,revenue,1105232,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_5_0.html
+2025-05-31,2025-05,company_revenue,Transcend 2451,yoy_pct,5160797,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_5_0.html
+2025-05-31,2025-05,company_revenue,Winbond 2344,mom_pct,4.02,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_5_0.html
+2025-05-31,2025-05,company_revenue,Winbond 2344,revenue,7093516,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_5_0.html
+2025-05-31,2025-05,company_revenue,Winbond 2344,yoy_pct,33905210,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_5_0.html
+2025-06-30,2025-06,company_revenue,ADATA 3260,mom_pct,12.69,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_6_0.html
+2025-06-30,2025-06,company_revenue,ADATA 3260,revenue,4698271,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_6_0.html
+2025-06-30,2025-06,company_revenue,ADATA 3260,yoy_pct,22684166,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_6_0.html
+2025-06-30,2025-06,company_revenue,Macronix 2337,mom_pct,-2.97,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_6_0.html
+2025-06-30,2025-06,company_revenue,Macronix 2337,revenue,2200717,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_6_0.html
+2025-06-30,2025-06,company_revenue,Macronix 2337,yoy_pct,12936718,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_6_0.html
+2025-06-30,2025-06,company_revenue,Nanya 2408,mom_pct,22.23,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_6_0.html
+2025-06-30,2025-06,company_revenue,Nanya 2408,revenue,4074153,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_6_0.html
+2025-06-30,2025-06,company_revenue,Nanya 2408,yoy_pct,17714034,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_6_0.html
+2025-06-30,2025-06,company_revenue,Transcend 2451,mom_pct,-4.77,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_6_0.html
+2025-06-30,2025-06,company_revenue,Transcend 2451,revenue,1052487,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_6_0.html
+2025-06-30,2025-06,company_revenue,Transcend 2451,yoy_pct,6213284,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_6_0.html
+2025-06-30,2025-06,company_revenue,Winbond 2344,mom_pct,0.16,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_6_0.html
+2025-06-30,2025-06,company_revenue,Winbond 2344,revenue,7105364,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_6_0.html
+2025-06-30,2025-06,company_revenue,Winbond 2344,yoy_pct,41010574,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_6_0.html
+2025-07-31,2025-07,company_revenue,ADATA 3260,mom_pct,-9.29,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_7_0.html
+2025-07-31,2025-07,company_revenue,ADATA 3260,revenue,4261406,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_7_0.html
+2025-07-31,2025-07,company_revenue,ADATA 3260,yoy_pct,26945572,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_7_0.html
+2025-07-31,2025-07,company_revenue,Macronix 2337,mom_pct,25.14,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_7_0.html
+2025-07-31,2025-07,company_revenue,Macronix 2337,revenue,2754115,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_7_0.html
+2025-07-31,2025-07,company_revenue,Macronix 2337,yoy_pct,15690833,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_7_0.html
+2025-07-31,2025-07,company_revenue,Nanya 2408,mom_pct,31.37,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_7_0.html
+2025-07-31,2025-07,company_revenue,Nanya 2408,revenue,5352227,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_7_0.html
+2025-07-31,2025-07,company_revenue,Nanya 2408,yoy_pct,23066261,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_7_0.html
+2025-07-31,2025-07,company_revenue,Transcend 2451,mom_pct,21.08,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_7_0.html
+2025-07-31,2025-07,company_revenue,Transcend 2451,revenue,1274380,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_7_0.html
+2025-07-31,2025-07,company_revenue,Transcend 2451,yoy_pct,7487664,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_7_0.html
+2025-07-31,2025-07,company_revenue,Winbond 2344,mom_pct,-3.76,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_7_0.html
+2025-07-31,2025-07,company_revenue,Winbond 2344,revenue,6837785,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_7_0.html
+2025-07-31,2025-07,company_revenue,Winbond 2344,yoy_pct,47848359,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_7_0.html
+2025-08-28,FY2025Q4,company_financials,Micron MU,gross_margin_pct,44.67,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2025-08-28,FY2025Q4,company_financials,Micron MU,revenue,11315,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2025-08-28,FY2025Q4,company_financials,Micron MU,yoy_pct,46,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2025-08-31,2025-08,company_revenue,ADATA 3260,mom_pct,16.93,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_8_0.html
+2025-08-31,2025-08,company_revenue,ADATA 3260,revenue,4982863,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_8_0.html
+2025-08-31,2025-08,company_revenue,ADATA 3260,yoy_pct,31928435,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_8_0.html
+2025-08-31,2025-08,company_revenue,Macronix 2337,mom_pct,-7.15,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_8_0.html
+2025-08-31,2025-08,company_revenue,Macronix 2337,revenue,2557121,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_8_0.html
+2025-08-31,2025-08,company_revenue,Macronix 2337,yoy_pct,18247954,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_8_0.html
+2025-08-31,2025-08,company_revenue,Nanya 2408,mom_pct,26.34,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_8_0.html
+2025-08-31,2025-08,company_revenue,Nanya 2408,revenue,6762501,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_8_0.html
+2025-08-31,2025-08,company_revenue,Nanya 2408,yoy_pct,29828762,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_8_0.html
+2025-08-31,2025-08,company_revenue,Transcend 2451,mom_pct,1.09,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_8_0.html
+2025-08-31,2025-08,company_revenue,Transcend 2451,revenue,1288310,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_8_0.html
+2025-08-31,2025-08,company_revenue,Transcend 2451,yoy_pct,8775974,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_8_0.html
+2025-08-31,2025-08,company_revenue,Winbond 2344,mom_pct,2.55,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_8_0.html
+2025-08-31,2025-08,company_revenue,Winbond 2344,revenue,7012528,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_8_0.html
+2025-08-31,2025-08,company_revenue,Winbond 2344,yoy_pct,54860887,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_8_0.html
+2025-09-30,2025-09,company_revenue,ADATA 3260,mom_pct,5.24,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_9_0.html
+2025-09-30,2025-09,company_revenue,ADATA 3260,revenue,5244144,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_9_0.html
+2025-09-30,2025-09,company_revenue,ADATA 3260,yoy_pct,37172579,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_9_0.html
+2025-09-30,2025-09,company_revenue,Macronix 2337,mom_pct,13.52,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_9_0.html
+2025-09-30,2025-09,company_revenue,Macronix 2337,revenue,2902927,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_9_0.html
+2025-09-30,2025-09,company_revenue,Macronix 2337,yoy_pct,21150880,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_9_0.html
+2025-09-30,2025-09,company_revenue,Nanya 2408,mom_pct,-1.45,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_9_0.html
+2025-09-30,2025-09,company_revenue,Nanya 2408,revenue,6664140,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_9_0.html
+2025-09-30,2025-09,company_revenue,Nanya 2408,yoy_pct,36492902,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_9_0.html
+2025-09-30,2025-09,company_revenue,Transcend 2451,mom_pct,19.98,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_9_0.html
+2025-09-30,2025-09,company_revenue,Transcend 2451,revenue,1545811,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_9_0.html
+2025-09-30,2025-09,company_revenue,Transcend 2451,yoy_pct,10321785,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_9_0.html
+2025-09-30,2025-09,company_revenue,Winbond 2344,mom_pct,12.94,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_9_0.html
+2025-09-30,2025-09,company_revenue,Winbond 2344,revenue,7920210,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_9_0.html
+2025-09-30,2025-09,company_revenue,Winbond 2344,yoy_pct,62781097,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_9_0.html
+2025-10-31,2025-10,company_revenue,ADATA 3260,mom_pct,-14.89,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_10_0.html
+2025-10-31,2025-10,company_revenue,ADATA 3260,revenue,4462788,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_10_0.html
+2025-10-31,2025-10,company_revenue,ADATA 3260,yoy_pct,41635367,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_10_0.html
+2025-10-31,2025-10,company_revenue,Macronix 2337,mom_pct,-8.62,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_10_0.html
+2025-10-31,2025-10,company_revenue,Macronix 2337,revenue,2652451,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_10_0.html
+2025-10-31,2025-10,company_revenue,Macronix 2337,yoy_pct,23803331,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_10_0.html
+2025-10-31,2025-10,company_revenue,Nanya 2408,mom_pct,18.66,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_10_0.html
+2025-10-31,2025-10,company_revenue,Nanya 2408,revenue,7907729,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_10_0.html
+2025-10-31,2025-10,company_revenue,Nanya 2408,yoy_pct,44400631,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_10_0.html
+2025-10-31,2025-10,company_revenue,Transcend 2451,mom_pct,11.47,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_10_0.html
+2025-10-31,2025-10,company_revenue,Transcend 2451,revenue,1723157,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_10_0.html
+2025-10-31,2025-10,company_revenue,Transcend 2451,yoy_pct,12044942,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_10_0.html
+2025-10-31,2025-10,company_revenue,Winbond 2344,mom_pct,3.85,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_10_0.html
+2025-10-31,2025-10,company_revenue,Winbond 2344,revenue,8225204,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_10_0.html
+2025-10-31,2025-10,company_revenue,Winbond 2344,yoy_pct,71006301,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_10_0.html
+2025-11-27,FY2026Q1,company_financials,Micron MU,gross_margin_pct,56.04,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2025-11-27,FY2026Q1,company_financials,Micron MU,revenue,13643,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2025-11-27,FY2026Q1,company_financials,Micron MU,yoy_pct,56.65,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2025-11-30,2025-11,company_revenue,ADATA 3260,mom_pct,25.43,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_11_0.html
+2025-11-30,2025-11,company_revenue,ADATA 3260,revenue,5597912,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_11_0.html
+2025-11-30,2025-11,company_revenue,ADATA 3260,yoy_pct,47233279,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_11_0.html
+2025-11-30,2025-11,company_revenue,Macronix 2337,mom_pct,-7.84,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_11_0.html
+2025-11-30,2025-11,company_revenue,Macronix 2337,revenue,2444318,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_11_0.html
+2025-11-30,2025-11,company_revenue,Macronix 2337,yoy_pct,26247650,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_11_0.html
+2025-11-30,2025-11,company_revenue,Nanya 2408,mom_pct,28.59,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_11_0.html
+2025-11-30,2025-11,company_revenue,Nanya 2408,revenue,10168737,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_11_0.html
+2025-11-30,2025-11,company_revenue,Nanya 2408,yoy_pct,54569368,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_11_0.html
+2025-11-30,2025-11,company_revenue,Transcend 2451,mom_pct,17.39,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_11_0.html
+2025-11-30,2025-11,company_revenue,Transcend 2451,revenue,2022848,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_11_0.html
+2025-11-30,2025-11,company_revenue,Transcend 2451,yoy_pct,14067790,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_11_0.html
+2025-11-30,2025-11,company_revenue,Winbond 2344,mom_pct,4.91,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_11_0.html
+2025-11-30,2025-11,company_revenue,Winbond 2344,revenue,8629567,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_11_0.html
+2025-11-30,2025-11,company_revenue,Winbond 2344,yoy_pct,79635868,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_11_0.html
+2025-12-31,2025-12,company_revenue,ADATA 3260,mom_pct,3.78,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_12_0.html
+2025-12-31,2025-12,company_revenue,ADATA 3260,revenue,5809832,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_12_0.html
+2025-12-31,2025-12,company_revenue,ADATA 3260,yoy_pct,53043111,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_114_12_0.html
+2025-12-31,2025-12,company_revenue,Macronix 2337,mom_pct,7.69,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_12_0.html
+2025-12-31,2025-12,company_revenue,Macronix 2337,revenue,2632336,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_12_0.html
+2025-12-31,2025-12,company_revenue,Macronix 2337,yoy_pct,28879986,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_12_0.html
+2025-12-31,2025-12,company_revenue,Nanya 2408,mom_pct,18.17,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_12_0.html
+2025-12-31,2025-12,company_revenue,Nanya 2408,revenue,12017152,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_12_0.html
+2025-12-31,2025-12,company_revenue,Nanya 2408,yoy_pct,66586520,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_12_0.html
+2025-12-31,2025-12,company_revenue,Transcend 2451,mom_pct,51.15,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_12_0.html
+2025-12-31,2025-12,company_revenue,Transcend 2451,revenue,3057663,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_12_0.html
+2025-12-31,2025-12,company_revenue,Transcend 2451,yoy_pct,17125453,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_12_0.html
+2025-12-31,2025-12,company_revenue,Winbond 2344,mom_pct,13.21,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_12_0.html
+2025-12-31,2025-12,company_revenue,Winbond 2344,revenue,9770303,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_12_0.html
+2025-12-31,2025-12,company_revenue,Winbond 2344,yoy_pct,89406171,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_12_0.html
+2026-01-31,2026-01,company_revenue,ADATA 3260,mom_pct,44.78,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_1_0.html
+2026-01-31,2026-01,company_revenue,ADATA 3260,revenue,8411537,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_1_0.html
+2026-01-31,2026-01,company_revenue,ADATA 3260,yoy_pct,8411537,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_1_0.html
+2026-01-31,2026-01,company_revenue,Macronix 2337,mom_pct,14.61,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_1_0.html
+2026-01-31,2026-01,company_revenue,Macronix 2337,revenue,3017005,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_1_0.html
+2026-01-31,2026-01,company_revenue,Macronix 2337,yoy_pct,3017005,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_1_0.html
+2026-01-31,2026-01,company_revenue,Nanya 2408,mom_pct,27.4,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_1_0.html
+2026-01-31,2026-01,company_revenue,Nanya 2408,revenue,15309988,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_1_0.html
+2026-01-31,2026-01,company_revenue,Nanya 2408,yoy_pct,15309988,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_1_0.html
+2026-01-31,2026-01,company_revenue,Transcend 2451,mom_pct,55.68,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_1_0.html
+2026-01-31,2026-01,company_revenue,Transcend 2451,revenue,4760314,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_1_0.html
+2026-01-31,2026-01,company_revenue,Transcend 2451,yoy_pct,4760314,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_1_0.html
+2026-01-31,2026-01,company_revenue,Winbond 2344,mom_pct,20.55,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_1_0.html
+2026-01-31,2026-01,company_revenue,Winbond 2344,revenue,11778411,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_1_0.html
+2026-01-31,2026-01,company_revenue,Winbond 2344,yoy_pct,11778411,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_1_0.html
+2026-02-26,FY2026Q2,company_financials,Micron MU,gross_margin_pct,74.41,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2026-02-26,FY2026Q2,company_financials,Micron MU,revenue,23860,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2026-02-26,FY2026Q2,company_financials,Micron MU,yoy_pct,196.29,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2026-02-28,2026-02,company_revenue,ADATA 3260,mom_pct,-14.83,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_2_0.html
+2026-02-28,2026-02,company_revenue,ADATA 3260,revenue,7163670,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_2_0.html
+2026-02-28,2026-02,company_revenue,ADATA 3260,yoy_pct,15575207,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_2_0.html
+2026-02-28,2026-02,company_revenue,Macronix 2337,mom_pct,0.42,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_2_0.html
+2026-02-28,2026-02,company_revenue,Macronix 2337,revenue,3029953,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_2_0.html
+2026-02-28,2026-02,company_revenue,Macronix 2337,yoy_pct,6046959,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_2_0.html
+2026-02-28,2026-02,company_revenue,Nanya 2408,mom_pct,1.94,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_2_0.html
+2026-02-28,2026-02,company_revenue,Nanya 2408,revenue,15607184,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_2_0.html
+2026-02-28,2026-02,company_revenue,Nanya 2408,yoy_pct,30917172,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_2_0.html
+2026-02-28,2026-02,company_revenue,Transcend 2451,mom_pct,-33.1,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_2_0.html
+2026-02-28,2026-02,company_revenue,Transcend 2451,revenue,3184337,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_2_0.html
+2026-02-28,2026-02,company_revenue,Transcend 2451,yoy_pct,7944651,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_2_0.html
+2026-02-28,2026-02,company_revenue,Winbond 2344,mom_pct,1.65,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_2_0.html
+2026-02-28,2026-02,company_revenue,Winbond 2344,revenue,11973254,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_2_0.html
+2026-02-28,2026-02,company_revenue,Winbond 2344,yoy_pct,23751665,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_2_0.html
+2026-03-31,2026-03,company_revenue,ADATA 3260,mom_pct,47.08,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_3_0.html
+2026-03-31,2026-03,company_revenue,ADATA 3260,revenue,10536851,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_3_0.html
+2026-03-31,2026-03,company_revenue,ADATA 3260,yoy_pct,26112058,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_3_0.html
+2026-03-31,2026-03,company_revenue,Macronix 2337,mom_pct,45.93,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_3_0.html
+2026-03-31,2026-03,company_revenue,Macronix 2337,revenue,4421909,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_3_0.html
+2026-03-31,2026-03,company_revenue,Macronix 2337,yoy_pct,10468868,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_3_0.html
+2026-03-31,2026-03,company_revenue,Nanya 2408,mom_pct,16.41,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_3_0.html
+2026-03-31,2026-03,company_revenue,Nanya 2408,revenue,18169760,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_3_0.html
+2026-03-31,2026-03,company_revenue,Nanya 2408,yoy_pct,49086932,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_3_0.html
+2026-03-31,2026-03,company_revenue,Transcend 2451,mom_pct,78.49,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_3_0.html
+2026-03-31,2026-03,company_revenue,Transcend 2451,revenue,5683818,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_3_0.html
+2026-03-31,2026-03,company_revenue,Transcend 2451,yoy_pct,13628469,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_3_0.html
+2026-03-31,2026-03,company_revenue,Winbond 2344,mom_pct,21.11,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_3_0.html
+2026-03-31,2026-03,company_revenue,Winbond 2344,revenue,14501399,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_3_0.html
+2026-03-31,2026-03,company_revenue,Winbond 2344,yoy_pct,38253064,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_3_0.html
+2026-04-30,2026-04,company_revenue,ADATA 3260,mom_pct,0.17,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_4_0.html
+2026-04-30,2026-04,company_revenue,ADATA 3260,revenue,10555559,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_4_0.html
+2026-04-30,2026-04,company_revenue,ADATA 3260,yoy_pct,36667617,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_4_0.html
+2026-04-30,2026-04,company_revenue,Macronix 2337,mom_pct,33.7,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_4_0.html
+2026-04-30,2026-04,company_revenue,Macronix 2337,revenue,5912524,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_4_0.html
+2026-04-30,2026-04,company_revenue,Macronix 2337,yoy_pct,16381392,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_4_0.html
+2026-04-30,2026-04,company_revenue,Nanya 2408,mom_pct,40.29,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_4_0.html
+2026-04-30,2026-04,company_revenue,Nanya 2408,revenue,25491201,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_4_0.html
+2026-04-30,2026-04,company_revenue,Nanya 2408,yoy_pct,74578133,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_4_0.html
+2026-04-30,2026-04,company_revenue,Transcend 2451,mom_pct,31.06,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_4_0.html
+2026-04-30,2026-04,company_revenue,Transcend 2451,revenue,7449251,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_4_0.html
+2026-04-30,2026-04,company_revenue,Transcend 2451,yoy_pct,21077720,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_4_0.html
+2026-04-30,2026-04,company_revenue,Winbond 2344,mom_pct,32.71,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_4_0.html
+2026-04-30,2026-04,company_revenue,Winbond 2344,revenue,19245022,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_4_0.html
+2026-04-30,2026-04,company_revenue,Winbond 2344,yoy_pct,57498086,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_4_0.html
+2026-05-28,FY2026Q3,company_financials,Micron MU,gross_margin_pct,84.56,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2026-05-28,FY2026Q3,company_financials,Micron MU,revenue,41456,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2026-05-28,FY2026Q3,company_financials,Micron MU,yoy_pct,345.72,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2026-05-31,2026-05,company_revenue,ADATA 3260,mom_pct,22.61,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_5_0.html
+2026-05-31,2026-05,company_revenue,ADATA 3260,revenue,12942597,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_5_0.html
+2026-05-31,2026-05,company_revenue,ADATA 3260,yoy_pct,49610214,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_5_0.html
+2026-05-31,2026-05,company_revenue,Macronix 2337,mom_pct,5.8,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_5_0.html
+2026-05-31,2026-05,company_revenue,Macronix 2337,revenue,6255653,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_5_0.html
+2026-05-31,2026-05,company_revenue,Macronix 2337,yoy_pct,22637044,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_5_0.html
+2026-05-31,2026-05,company_revenue,Nanya 2408,mom_pct,8.54,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_5_0.html
+2026-05-31,2026-05,company_revenue,Nanya 2408,revenue,27669563,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_5_0.html
+2026-05-31,2026-05,company_revenue,Nanya 2408,yoy_pct,102247696,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_5_0.html
+2026-05-31,2026-05,company_revenue,Transcend 2451,mom_pct,-15.45,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_5_0.html
+2026-05-31,2026-05,company_revenue,Transcend 2451,revenue,6297950,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_5_0.html
+2026-05-31,2026-05,company_revenue,Transcend 2451,yoy_pct,27375670,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_5_0.html
+2026-05-31,2026-05,company_revenue,Winbond 2344,mom_pct,3.93,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_5_0.html
+2026-05-31,2026-05,company_revenue,Winbond 2344,revenue,20001444,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_5_0.html
+2026-05-31,2026-05,company_revenue,Winbond 2344,yoy_pct,77499530,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_5_0.html
+2026-06-30,2026-06,company_revenue,ADATA 3260,mom_pct,13.27,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_6_0.html
+2026-06-30,2026-06,company_revenue,ADATA 3260,revenue,14661310,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_6_0.html
+2026-06-30,2026-06,company_revenue,ADATA 3260,yoy_pct,64271524,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_6_0.html
+2026-06-30,2026-06,company_revenue,Macronix 2337,mom_pct,11.2,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_6_0.html
+2026-06-30,2026-06,company_revenue,Macronix 2337,revenue,6956348,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_6_0.html
+2026-06-30,2026-06,company_revenue,Macronix 2337,yoy_pct,29593392,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_6_0.html
+2026-06-30,2026-06,company_revenue,Nanya 2408,mom_pct,6.21,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_6_0.html
+2026-06-30,2026-06,company_revenue,Nanya 2408,revenue,29388309,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_6_0.html
+2026-06-30,2026-06,company_revenue,Nanya 2408,yoy_pct,131636005,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_6_0.html
+2026-06-30,2026-06,company_revenue,Transcend 2451,mom_pct,-19.52,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_6_0.html
+2026-06-30,2026-06,company_revenue,Transcend 2451,revenue,5068218,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_6_0.html
+2026-06-30,2026-06,company_revenue,Transcend 2451,yoy_pct,32443888,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_6_0.html
+2026-06-30,2026-06,company_revenue,Winbond 2344,mom_pct,2.97,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_6_0.html
+2026-06-30,2026-06,company_revenue,Winbond 2344,revenue,20596799,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_6_0.html
+2026-06-30,2026-06,company_revenue,Winbond 2344,yoy_pct,98096329,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_6_0.html
+2026-07-31,2026-07,company_revenue,ADATA 3260,mom_pct,25.35,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_7_0.html
+2026-07-31,2026-07,company_revenue,ADATA 3260,revenue,18379079,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_7_0.html
+2026-07-31,2026-07,company_revenue,ADATA 3260,yoy_pct,82650603,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_7_0.html
+2026-07-31,2026-07,company_revenue,Macronix 2337,mom_pct,11.04,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_7_0.html
+2026-07-31,2026-07,company_revenue,Macronix 2337,revenue,7724730,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_7_0.html
+2026-07-31,2026-07,company_revenue,Macronix 2337,yoy_pct,37318122,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_7_0.html
+2026-07-31,2026-07,company_revenue,Nanya 2408,mom_pct,49.26,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_7_0.html
+2026-07-31,2026-07,company_revenue,Nanya 2408,revenue,43867609,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_7_0.html
+2026-07-31,2026-07,company_revenue,Nanya 2408,yoy_pct,175503614,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_7_0.html
+2026-07-31,2026-07,company_revenue,Transcend 2451,mom_pct,2.5,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_7_0.html
+2026-07-31,2026-07,company_revenue,Transcend 2451,revenue,5195090,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_7_0.html
+2026-07-31,2026-07,company_revenue,Transcend 2451,yoy_pct,37638978,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_7_0.html
+2026-07-31,2026-07,company_revenue,Winbond 2344,mom_pct,29.98,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_7_0.html
+2026-07-31,2026-07,company_revenue,Winbond 2344,revenue,26773179,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_7_0.html
+2026-07-31,2026-07,company_revenue,Winbond 2344,yoy_pct,124869508,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_7_0.html
+2026-08-31,2026-08,company_revenue,ADATA 3260,mom_pct,2.97,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html
+2026-08-31,2026-08,company_revenue,ADATA 3260,revenue,18925261,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html
+2026-08-31,2026-08,company_revenue,ADATA 3260,yoy_pct,101575864,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_8_0.html
+2026-08-31,2026-08,company_revenue,Macronix 2337,mom_pct,5.44,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html
+2026-08-31,2026-08,company_revenue,Macronix 2337,revenue,8145267,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html
+2026-08-31,2026-08,company_revenue,Macronix 2337,yoy_pct,45463389,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html
+2026-08-31,2026-08,company_revenue,Nanya 2408,mom_pct,1.87,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html
+2026-08-31,2026-08,company_revenue,Nanya 2408,revenue,44690268,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html
+2026-08-31,2026-08,company_revenue,Nanya 2408,yoy_pct,220193882,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html
+2026-08-31,2026-08,company_revenue,Transcend 2451,mom_pct,-6.88,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html
+2026-08-31,2026-08,company_revenue,Transcend 2451,revenue,4837166,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html
+2026-08-31,2026-08,company_revenue,Transcend 2451,yoy_pct,42476144,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html
+2026-08-31,2026-08,company_revenue,Winbond 2344,mom_pct,2,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html
+2026-08-31,2026-08,company_revenue,Winbond 2344,revenue,27308717,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html
+2026-08-31,2026-08,company_revenue,Winbond 2344,yoy_pct,152178225,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html
+2026-09-03,FY2026Q4,company_financials,Micron MU,gross_margin_pct,86.76,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2026-09-03,FY2026Q4,company_financials,Micron MU,revenue,54229,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2026-09-03,FY2026Q4,company_financials,Micron MU,yoy_pct,379.27,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2026-09-30,2026-09,company_revenue,ADATA 3260,mom_pct,-16.88,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_9_0.html
+2026-09-30,2026-09,company_revenue,ADATA 3260,revenue,15729789,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_9_0.html
+2026-09-30,2026-09,company_revenue,ADATA 3260,yoy_pct,117305653,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_9_0.html
+2026-09-30,2026-09,company_revenue,Macronix 2337,mom_pct,2.72,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_9_0.html
+2026-09-30,2026-09,company_revenue,Macronix 2337,revenue,8367275,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_9_0.html
+2026-09-30,2026-09,company_revenue,Macronix 2337,yoy_pct,53830664,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_9_0.html
+2026-09-30,2026-09,company_revenue,Nanya 2408,mom_pct,0.89,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_9_0.html
+2026-09-30,2026-09,company_revenue,Nanya 2408,revenue,45091089,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_9_0.html
+2026-09-30,2026-09,company_revenue,Nanya 2408,yoy_pct,265284971,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_9_0.html
+2026-09-30,2026-09,company_revenue,Transcend 2451,mom_pct,24.76,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_9_0.html
+2026-09-30,2026-09,company_revenue,Transcend 2451,revenue,6035203,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_9_0.html
+2026-09-30,2026-09,company_revenue,Transcend 2451,yoy_pct,48511347,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_9_0.html
+2026-09-30,2026-09,company_revenue,Winbond 2344,mom_pct,3.44,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_9_0.html
+2026-09-30,2026-09,company_revenue,Winbond 2344,revenue,28248909,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_9_0.html
+2026-09-30,2026-09,company_revenue,Winbond 2344,yoy_pct,180427134,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_9_0.html
+2026-10-29,4Q'26,contract,PC OEM SSD: 1TB-mSATA/M.2 TLC PCIe-Value Grade,avg,335.13,USD,TrendForce/DRAMeXchange pcc_oem_ssd_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-29,4Q'26,contract,PC OEM SSD: 1TB-mSATA/M.2 TLC PCIe-Value Grade,high,385,USD,TrendForce/DRAMeXchange pcc_oem_ssd_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-29,4Q'26,contract,PC OEM SSD: 1TB-mSATA/M.2 TLC PCIe-Value Grade,low,270,USD,TrendForce/DRAMeXchange pcc_oem_ssd_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-29,4Q'26,contract,PC OEM SSD: 256GB-mSATA/M.2 TLC PCIe-Value Grade,avg,156.5,USD,TrendForce/DRAMeXchange pcc_oem_ssd_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-29,4Q'26,contract,PC OEM SSD: 256GB-mSATA/M.2 TLC PCIe-Value Grade,high,185,USD,TrendForce/DRAMeXchange pcc_oem_ssd_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-29,4Q'26,contract,PC OEM SSD: 256GB-mSATA/M.2 TLC PCIe-Value Grade,low,130,USD,TrendForce/DRAMeXchange pcc_oem_ssd_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-29,4Q'26,contract,PC OEM SSD: 512GB-mSATA/M.2 TLC PCIe-Value Grade,avg,206.88,USD,TrendForce/DRAMeXchange pcc_oem_ssd_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-29,4Q'26,contract,PC OEM SSD: 512GB-mSATA/M.2 TLC PCIe-Value Grade,high,225,USD,TrendForce/DRAMeXchange pcc_oem_ssd_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-29,4Q'26,contract,PC OEM SSD: 512GB-mSATA/M.2 TLC PCIe-Value Grade,low,170,USD,TrendForce/DRAMeXchange pcc_oem_ssd_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,DDR3 4Gb 256Mx16,avg,15.5,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR3 4Gb 256Mx16,change_pct,1.97,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR3 4Gb 256Mx16,high,16.5,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR3 4Gb 256Mx16,low,14,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR3 4Gb 256Mx16,low_change_pct,0,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 16GB SO-DIMM,avg,310,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 16GB SO-DIMM,change_pct,12.73,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 16GB SO-DIMM,high,335,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 16GB SO-DIMM,low,275,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 16GB SO-DIMM,low_change_pct,7.84,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 16Gb 2Gx8,avg,54,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 16Gb 2Gx8,change_pct,3.85,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 16Gb 2Gx8,high,62,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 16Gb 2Gx8,low,51,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 16Gb 2Gx8,low_change_pct,4.08,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 4Gb 256Mx16,avg,16,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 4Gb 256Mx16,change_pct,3.23,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 4Gb 256Mx16,high,17,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 4Gb 256Mx16,low,14,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 4Gb 256Mx16,low_change_pct,0,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 8GB SO-DIMM,avg,170,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 8GB SO-DIMM,change_pct,14.87,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 8GB SO-DIMM,high,175,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 8GB SO-DIMM,low,160,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 8GB SO-DIMM,low_change_pct,21.21,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 8Gb 1Gx8,avg,27.5,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 8Gb 1Gx8,change_pct,5.77,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 8Gb 1Gx8,high,36,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 8Gb 1Gx8,low,25,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR4 8Gb 1Gx8,low_change_pct,6.38,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR5 8GB SO-DIMM,avg,165,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR5 8GB SO-DIMM,change_pct,24.06,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR5 8GB SO-DIMM,high,175,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR5 8GB SO-DIMM,low,160,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,DDR5 8GB SO-DIMM,low_change_pct,35.59,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 128Gb 16Gx8 MLC,avg,30.608,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 128Gb 16Gx8 MLC,change_pct,0,pct,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 128Gb 16Gx8 MLC,high,30.8,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 128Gb 16Gx8 MLC,low,30.3,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 128Gb 16Gx8 MLC,low_change_pct,0,pct,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 32Gb 4Gx8 MLC,avg,18.208,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 32Gb 4Gx8 MLC,change_pct,0,pct,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 32Gb 4Gx8 MLC,high,18.4,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 32Gb 4Gx8 MLC,low,18,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 32Gb 4Gx8 MLC,low_change_pct,0,pct,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 64Gb 8Gx8 MLC,avg,23.528,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 64Gb 8Gx8 MLC,change_pct,0,pct,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 64Gb 8Gx8 MLC,high,23.7,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 64Gb 8Gx8 MLC,low,23.3,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 64Gb 8Gx8 MLC,low_change_pct,0,pct,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-10-31,2026-10,company_revenue,ADATA 3260,mom_pct,8.47,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html
+2026-10-31,2026-10,company_revenue,ADATA 3260,revenue,17063103,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html
+2026-10-31,2026-10,company_revenue,ADATA 3260,yoy_pct,134368756,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html
+2026-10-31,2026-10,company_revenue,Macronix 2337,mom_pct,0.55,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html
+2026-10-31,2026-10,company_revenue,Macronix 2337,revenue,8413362,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html
+2026-10-31,2026-10,company_revenue,Macronix 2337,yoy_pct,62244026,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html
+2026-10-31,2026-10,company_revenue,Nanya 2408,mom_pct,3.07,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html
+2026-10-31,2026-10,company_revenue,Nanya 2408,revenue,46476051,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html
+2026-10-31,2026-10,company_revenue,Nanya 2408,yoy_pct,311761022,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html
+2026-10-31,2026-10,company_revenue,Transcend 2451,mom_pct,-16.73,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html
+2026-10-31,2026-10,company_revenue,Transcend 2451,revenue,5025142,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html
+2026-10-31,2026-10,company_revenue,Transcend 2451,yoy_pct,53536489,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html
+2026-10-31,2026-10,company_revenue,Winbond 2344,mom_pct,3.93,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html
+2026-10-31,2026-10,company_revenue,Winbond 2344,revenue,29360613,TWD_k,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html
+2026-10-31,2026-10,company_revenue,Winbond 2344,yoy_pct,209787747,pct,MOPS t21sc03,https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html
+2026-11-30,2026-11,company_revenue,ADATA 3260,mom_pct,-8.06,pct,TPEx OpenAPI t187ap05_O,https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O
+2026-11-30,2026-11,company_revenue,ADATA 3260,revenue,15687538,TWD_k,TPEx OpenAPI t187ap05_O,https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O
+2026-11-30,2026-11,company_revenue,ADATA 3260,yoy_pct,180.24,pct,TPEx OpenAPI t187ap05_O,https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O
+2026-11-30,2026-11,company_revenue,Macronix 2337,mom_pct,-5.15,pct,TWSE OpenAPI t187ap05_L,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-30,2026-11,company_revenue,Macronix 2337,revenue,7980369,TWD_k,TWSE OpenAPI t187ap05_L,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-30,2026-11,company_revenue,Macronix 2337,yoy_pct,226.49,pct,TWSE OpenAPI t187ap05_L,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-30,2026-11,company_revenue,Nanya 2408,mom_pct,1.83,pct,TWSE OpenAPI t187ap05_L,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-30,2026-11,company_revenue,Nanya 2408,revenue,47328491,TWD_k,TWSE OpenAPI t187ap05_L,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-30,2026-11,company_revenue,Nanya 2408,yoy_pct,365.43,pct,TWSE OpenAPI t187ap05_L,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-30,2026-11,company_revenue,Transcend 2451,mom_pct,-22.16,pct,TWSE OpenAPI t187ap05_L,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-30,2026-11,company_revenue,Transcend 2451,revenue,3911426,TWD_k,TWSE OpenAPI t187ap05_L,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-30,2026-11,company_revenue,Transcend 2451,yoy_pct,93.36,pct,TWSE OpenAPI t187ap05_L,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-30,2026-11,company_revenue,Winbond 2344,mom_pct,3.95,pct,TWSE OpenAPI t187ap05_L,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-30,2026-11,company_revenue,Winbond 2344,revenue,30520196,TWD_k,TWSE OpenAPI t187ap05_L,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-11-30,2026-11,company_revenue,Winbond 2344,yoy_pct,253.67,pct,TWSE OpenAPI t187ap05_L,https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+2026-12-03,FY2027Q1,company_financials,Micron MU,gross_margin_pct,86.72,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
+2026-12-03,FY2027Q1,company_financials,Micron MU,revenue,63613,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2026-12-03,FY2027Q1,company_financials,Micron MU,yoy_pct,366.27,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
+2026-12-07,weekly,spot,GDDR: GDDR5 8Gb,avg,12.336,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,GDDR: GDDR5 8Gb,change_pct,0,pct,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,GDDR: GDDR5 8Gb,high,17.5,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,GDDR: GDDR5 8Gb,low,10.3,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,GDDR: GDDR5 8Gb,week_high,17.5,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,GDDR: GDDR5 8Gb,week_low,10.3,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,GDDR: GDDR6 8Gb,avg,12.585,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,GDDR: GDDR6 8Gb,change_pct,0.18,pct,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,GDDR: GDDR6 8Gb,high,18,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,GDDR: GDDR6 8Gb,low,10.5,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,GDDR: GDDR6 8Gb,week_high,18,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,GDDR: GDDR6 8Gb,week_low,10.5,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,daily,spot,Memory card: MicroSD 128GB,avg,8.9,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 128GB,change_pct,-2.2,pct,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 128GB,day_high,10.5,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 128GB,day_low,7.7,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 128GB,high,10.5,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 128GB,low,7.7,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 16GB,avg,2.135,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 16GB,change_pct,-2.96,pct,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 16GB,day_high,2.4,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 16GB,day_low,1.9,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 16GB,high,2.4,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 16GB,low,1.9,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 32GB,avg,3,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 32GB,change_pct,-3.23,pct,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 32GB,day_high,4.1,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 32GB,day_low,2.5,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 32GB,high,4.1,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 32GB,low,2.5,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 64GB,avg,4.45,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 64GB,change_pct,-2.2,pct,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 64GB,day_high,5.8,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 64GB,day_low,3.9,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 64GB,high,5.8,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,Memory card: MicroSD 64GB,low,3.9,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,Module: DDR4 UDIMM 16GB 3200,avg,162.356,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR4 UDIMM 16GB 3200,change_pct,-0.19,pct,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR4 UDIMM 16GB 3200,high,180,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR4 UDIMM 16GB 3200,low,152,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR4 UDIMM 16GB 3200,week_high,180,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR4 UDIMM 16GB 3200,week_low,152,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR5 RDIMM 32GB 4800/5600,avg,1365,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR5 RDIMM 32GB 4800/5600,change_pct,-12.78,pct,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR5 RDIMM 32GB 4800/5600,high,1450,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR5 RDIMM 32GB 4800/5600,low,1280,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR5 RDIMM 32GB 4800/5600,week_high,1450,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR5 RDIMM 32GB 4800/5600,week_low,1280,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR5 UDIMM 16GB 4800/5600,avg,243.667,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR5 UDIMM 16GB 4800/5600,change_pct,-0.14,pct,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR5 UDIMM 16GB 4800/5600,high,279,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR5 UDIMM 16GB 4800/5600,low,225,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR5 UDIMM 16GB 4800/5600,week_high,279,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,Module: DDR5 UDIMM 16GB 4800/5600,week_low,225,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-07,weekly,spot,NAND wafer: 128Gb TLC,avg,9.967,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 128Gb TLC,change_pct,0,pct,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 128Gb TLC,high,15,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 128Gb TLC,low,8,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 128Gb TLC,week_high,15,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 128Gb TLC,week_low,8,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 256Gb TLC,avg,12.696,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 256Gb TLC,change_pct,-23.73,pct,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 256Gb TLC,high,15.5,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 256Gb TLC,low,8.5,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 256Gb TLC,week_high,15.5,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 256Gb TLC,week_low,8.5,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 512Gb TLC,avg,10.069,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 512Gb TLC,change_pct,-20.46,pct,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 512Gb TLC,high,15,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 512Gb TLC,low,8,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 512Gb TLC,week_high,15,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,weekly,spot,NAND wafer: 512Gb TLC,week_low,8,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: MLC 32Gb 4GBx8,avg,21.2,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: MLC 32Gb 4GBx8,change_pct,0.63,pct,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: MLC 32Gb 4GBx8,day_high,24,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: MLC 32Gb 4GBx8,day_low,20.6,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: MLC 32Gb 4GBx8,high,24,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: MLC 32Gb 4GBx8,low,20.6,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: MLC 64Gb 8GBx8,avg,45.087,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: MLC 64Gb 8GBx8,change_pct,0.41,pct,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: MLC 64Gb 8GBx8,day_high,55,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: MLC 64Gb 8GBx8,day_low,42.3,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: MLC 64Gb 8GBx8,high,55,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: MLC 64Gb 8GBx8,low,42.3,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: SLC 1Gb 128MBx8,avg,3.338,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: SLC 1Gb 128MBx8,change_pct,0,pct,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: SLC 1Gb 128MBx8,day_high,3.65,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: SLC 1Gb 128MBx8,day_low,2.9,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: SLC 1Gb 128MBx8,high,3.65,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: SLC 1Gb 128MBx8,low,2.9,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: SLC 2Gb 256MBx8,avg,4.59,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: SLC 2Gb 256MBx8,change_pct,-0.11,pct,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: SLC 2Gb 256MBx8,day_high,4.75,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: SLC 2Gb 256MBx8,day_low,4.4,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: SLC 2Gb 256MBx8,high,4.75,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-07,daily,spot,NAND: SLC 2Gb 256MBx8,low,4.4,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-18,daily,spot,DDR3 4Gb 512Mx8 1600/1866,avg,13.849,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR3 4Gb 512Mx8 1600/1866,change_pct,-0.3,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR3 4Gb 512Mx8 1600/1866,day_high,23.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR3 4Gb 512Mx8 1600/1866,day_low,9.15,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR3 4Gb 512Mx8 1600/1866,high,23.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR3 4Gb 512Mx8 1600/1866,low,9.15,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 16Gb (2Gx8) 3200,avg,67,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 16Gb (2Gx8) 3200,change_pct,-0.74,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 16Gb (2Gx8) 3200,day_high,95,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 16Gb (2Gx8) 3200,day_low,38,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 16Gb (2Gx8) 3200,high,95,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 16Gb (2Gx8) 3200,low,38,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 16Gb (2Gx8) eTT,avg,10.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 16Gb (2Gx8) eTT,change_pct,-0.94,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 16Gb (2Gx8) eTT,day_high,11,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 16Gb (2Gx8) eTT,day_low,9.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 16Gb (2Gx8) eTT,high,11,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 16Gb (2Gx8) eTT,low,9.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 8Gb (1Gx8) 3200,avg,39,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 8Gb (1Gx8) 3200,change_pct,-0.92,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 8Gb (1Gx8) 3200,day_high,65,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 8Gb (1Gx8) 3200,day_low,23.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 8Gb (1Gx8) 3200,high,65,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 8Gb (1Gx8) 3200,low,23.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 8Gb (1Gx8) eTT,avg,4.46,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 8Gb (1Gx8) eTT,change_pct,-1.33,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 8Gb (1Gx8) eTT,day_high,4.7,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 8Gb (1Gx8) eTT,day_low,4.1,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 8Gb (1Gx8) eTT,high,4.7,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR4 8Gb (1Gx8) eTT,low,4.1,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR5 16Gb (2Gx8) 4800/5600,avg,51.333,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR5 16Gb (2Gx8) 4800/5600,change_pct,-1.28,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR5 16Gb (2Gx8) 4800/5600,day_high,65,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR5 16Gb (2Gx8) 4800/5600,day_low,35,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR5 16Gb (2Gx8) 4800/5600,high,65,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR5 16Gb (2Gx8) 4800/5600,low,35,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR5 16Gb (2Gx8) eTT,avg,30.15,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR5 16Gb (2Gx8) eTT,change_pct,-0.33,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR5 16Gb (2Gx8) eTT,day_high,32,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR5 16Gb (2Gx8) eTT,day_low,29,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR5 16Gb (2Gx8) eTT,high,32,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-18,daily,spot,DDR5 16Gb (2Gx8) eTT,low,29,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
