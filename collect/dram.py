@@ -214,7 +214,7 @@ def collect_mops_backfill(latest):
                     mm = re.search(r"<td[^>]*>%s</td>(.*?)</tr>" % code, page, re.S)
                     if not mm:
                         continue
-                                        tds = [_cell(c) for c in re.findall(r"<t[dD][^>]*>(.*?)</t[dD]>", mm.group(1), re.S)]
+                    tds = [_cell(c) for c in re.findall(r"<t[dD][^>]*>(.*?)</t[dD]>", mm.group(1), re.S)]
                     found[code] = tds
                     # cells: name, this month, last month, same month last year, MoM %, YTD, YTD last year, YTD YoY %
                     cur, ly = num(tds[1]), num(tds[3])
