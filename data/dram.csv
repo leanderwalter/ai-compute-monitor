@@ -591,6 +591,102 @@ date,period,category,item,metric,value,unit,source,source_url
 2026-12-07,daily,spot,NAND: SLC 2Gb 256MBx8,day_low,4.4,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
 2026-12-07,daily,spot,NAND: SLC 2Gb 256MBx8,high,4.75,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
 2026-12-07,daily,spot,NAND: SLC 2Gb 256MBx8,low,4.4,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,GDDR: GDDR5 8Gb,avg,12.382,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,GDDR: GDDR5 8Gb,change_pct,0.37,pct,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,GDDR: GDDR5 8Gb,high,17.5,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,GDDR: GDDR5 8Gb,low,10.5,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,GDDR: GDDR5 8Gb,week_high,17.5,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,GDDR: GDDR5 8Gb,week_low,10.5,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,GDDR: GDDR6 8Gb,avg,12.683,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,GDDR: GDDR6 8Gb,change_pct,0.78,pct,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,GDDR: GDDR6 8Gb,high,18,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,GDDR: GDDR6 8Gb,low,10.8,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,GDDR: GDDR6 8Gb,week_high,18,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,GDDR: GDDR6 8Gb,week_low,10.8,USD,TrendForce/DRAMeXchange gddr_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,daily,spot,Memory card: MicroSD 128GB,avg,8.65,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 128GB,change_pct,-2.81,pct,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 128GB,day_high,10.5,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 128GB,day_low,7.4,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 128GB,high,10.5,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 128GB,low,7.4,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 16GB,avg,2.05,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 16GB,change_pct,-3.98,pct,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 16GB,day_high,2.4,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 16GB,day_low,1.7,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 16GB,high,2.4,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 16GB,low,1.7,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 32GB,avg,2.8,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 32GB,change_pct,-6.67,pct,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 32GB,day_high,4.1,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 32GB,day_low,2.1,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 32GB,high,4.1,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 32GB,low,2.1,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 64GB,avg,4.05,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 64GB,change_pct,-8.99,pct,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 64GB,day_high,5.7,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 64GB,day_low,3.6,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 64GB,high,5.7,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,Memory card: MicroSD 64GB,low,3.6,USD,TrendForce/DRAMeXchange memCard_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,Module: DDR4 UDIMM 16GB 3200,avg,162.05,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR4 UDIMM 16GB 3200,change_pct,-0.19,pct,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR4 UDIMM 16GB 3200,high,178,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR4 UDIMM 16GB 3200,low,151,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR4 UDIMM 16GB 3200,week_high,178,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR4 UDIMM 16GB 3200,week_low,151,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR5 RDIMM 32GB 4800/5600,avg,1320,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR5 RDIMM 32GB 4800/5600,change_pct,-3.3,pct,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR5 RDIMM 32GB 4800/5600,high,1400,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR5 RDIMM 32GB 4800/5600,low,1150,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR5 RDIMM 32GB 4800/5600,week_high,1400,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR5 RDIMM 32GB 4800/5600,week_low,1150,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR5 UDIMM 16GB 4800/5600,avg,243.6,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR5 UDIMM 16GB 4800/5600,change_pct,-0.03,pct,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR5 UDIMM 16GB 4800/5600,high,278,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR5 UDIMM 16GB 4800/5600,low,225,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR5 UDIMM 16GB 4800/5600,week_high,278,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,Module: DDR5 UDIMM 16GB 4800/5600,week_low,225,USD,TrendForce/DRAMeXchange module_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-14,weekly,spot,NAND wafer: 128Gb TLC,avg,9.967,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 128Gb TLC,change_pct,0,pct,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 128Gb TLC,high,15,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 128Gb TLC,low,8,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 128Gb TLC,week_high,15,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 128Gb TLC,week_low,8,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 256Gb TLC,avg,11.571,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 256Gb TLC,change_pct,-8.86,pct,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 256Gb TLC,high,14,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 256Gb TLC,low,7.5,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 256Gb TLC,week_high,14,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 256Gb TLC,week_low,7.5,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 512Gb TLC,avg,9.375,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 512Gb TLC,change_pct,-6.89,pct,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 512Gb TLC,high,14,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 512Gb TLC,low,7.5,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 512Gb TLC,week_high,14,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,weekly,spot,NAND wafer: 512Gb TLC,week_low,7.5,USD,TrendForce/DRAMeXchange wafer_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: MLC 32Gb 4GBx8,avg,21.283,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: MLC 32Gb 4GBx8,change_pct,0.39,pct,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: MLC 32Gb 4GBx8,day_high,24,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: MLC 32Gb 4GBx8,day_low,20.65,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: MLC 32Gb 4GBx8,high,24,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: MLC 32Gb 4GBx8,low,20.65,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: MLC 64Gb 8GBx8,avg,45.333,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: MLC 64Gb 8GBx8,change_pct,0.55,pct,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: MLC 64Gb 8GBx8,day_high,55,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: MLC 64Gb 8GBx8,day_low,42.8,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: MLC 64Gb 8GBx8,high,55,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: MLC 64Gb 8GBx8,low,42.8,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: SLC 1Gb 128MBx8,avg,3.335,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: SLC 1Gb 128MBx8,change_pct,-0.09,pct,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: SLC 1Gb 128MBx8,day_high,3.65,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: SLC 1Gb 128MBx8,day_low,2.8,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: SLC 1Gb 128MBx8,high,3.65,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: SLC 1Gb 128MBx8,low,2.8,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: SLC 2Gb 256MBx8,avg,4.588,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: SLC 2Gb 256MBx8,change_pct,-0.04,pct,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: SLC 2Gb 256MBx8,day_high,4.75,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: SLC 2Gb 256MBx8,day_low,4.4,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: SLC 2Gb 256MBx8,high,4.75,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
+2026-12-14,daily,spot,NAND: SLC 2Gb 256MBx8,low,4.4,USD,TrendForce/DRAMeXchange flash_spot,https://www.trendforce.com/price/flash/flash_spot
 2026-12-18,daily,spot,DDR3 4Gb 512Mx8 1600/1866,avg,13.849,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
 2026-12-18,daily,spot,DDR3 4Gb 512Mx8 1600/1866,change_pct,-0.3,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
 2026-12-18,daily,spot,DDR3 4Gb 512Mx8 1600/1866,day_high,23.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
@@ -675,3 +771,45 @@ date,period,category,item,metric,value,unit,source,source_url
 2026-12-21,daily,spot,DDR5 16Gb (2Gx8) eTT,day_low,28.7,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
 2026-12-21,daily,spot,DDR5 16Gb (2Gx8) eTT,high,31.8,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
 2026-12-21,daily,spot,DDR5 16Gb (2Gx8) eTT,low,28.7,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR3 4Gb 512Mx8 1600/1866,avg,13.849,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR3 4Gb 512Mx8 1600/1866,change_pct,0,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR3 4Gb 512Mx8 1600/1866,day_high,23.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR3 4Gb 512Mx8 1600/1866,day_low,9.15,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR3 4Gb 512Mx8 1600/1866,high,23.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR3 4Gb 512Mx8 1600/1866,low,9.15,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 16Gb (2Gx8) 3200,avg,66,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 16Gb (2Gx8) 3200,change_pct,-0.38,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 16Gb (2Gx8) 3200,day_high,94,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 16Gb (2Gx8) 3200,day_low,37,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 16Gb (2Gx8) 3200,high,94,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 16Gb (2Gx8) 3200,low,37,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 16Gb (2Gx8) eTT,avg,10.313,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 16Gb (2Gx8) eTT,change_pct,-0.84,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 16Gb (2Gx8) eTT,day_high,10.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 16Gb (2Gx8) eTT,day_low,9.4,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 16Gb (2Gx8) eTT,high,10.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 16Gb (2Gx8) eTT,low,9.4,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 8Gb (1Gx8) 3200,avg,38.6,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 8Gb (1Gx8) 3200,change_pct,-0.52,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 8Gb (1Gx8) 3200,day_high,61,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 8Gb (1Gx8) 3200,day_low,23.4,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 8Gb (1Gx8) 3200,high,61,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 8Gb (1Gx8) 3200,low,23.4,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 8Gb (1Gx8) eTT,avg,4.36,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 8Gb (1Gx8) eTT,change_pct,-0.91,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 8Gb (1Gx8) eTT,day_high,4.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 8Gb (1Gx8) eTT,day_low,4,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 8Gb (1Gx8) eTT,high,4.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR4 8Gb (1Gx8) eTT,low,4,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR5 16Gb (2Gx8) 4800/5600,avg,50.167,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR5 16Gb (2Gx8) 4800/5600,change_pct,-1.31,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR5 16Gb (2Gx8) 4800/5600,day_high,63,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR5 16Gb (2Gx8) 4800/5600,day_low,34.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR5 16Gb (2Gx8) 4800/5600,high,63,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR5 16Gb (2Gx8) 4800/5600,low,34.5,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR5 16Gb (2Gx8) eTT,avg,30,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR5 16Gb (2Gx8) eTT,change_pct,0,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR5 16Gb (2Gx8) eTT,day_high,31.8,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR5 16Gb (2Gx8) eTT,day_low,28.7,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR5 16Gb (2Gx8) eTT,high,31.8,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-22,daily,spot,DDR5 16Gb (2Gx8) eTT,low,28.7,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot

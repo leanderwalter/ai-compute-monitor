@@ -323,6 +323,11 @@ date,provider,tier,gpu,variant,pricing,usd_per_gpu_hr,stat,source_url
 2026-12-21,Shadeform:verda,neocloud,B300,,on-demand,12.8663,min,https://api.shadeform.ai/v1/instances/types
 2026-12-21,Shadeform:verda,neocloud,H100,SXM,on-demand,5.42,min,https://api.shadeform.ai/v1/instances/types
 2026-12-21,Shadeform:verda,neocloud,H200,SXM,on-demand,7.045,min,https://api.shadeform.ai/v1/instances/types
+2026-12-21,Silicon Data Hyperscaler,index,H100,,index,7.13,index,https://www.silicondata.com/products/silicon-index/h100?segment=hyperscaler
+2026-12-21,Silicon Data Neo-Cloud,index,B200,,index,7.57,index,https://www.silicondata.com/products/silicon-index/b200
+2026-12-21,Silicon Data Neo-Cloud,index,B300,,index,8.65,index,https://www.silicondata.com/products/silicon-index/b300
+2026-12-21,Silicon Data Neo-Cloud,index,H100,,index,3.19,index,https://www.silicondata.com/products/silicon-index/h100
+2026-12-21,Silicon Data Neo-Cloud,index,H200,,index,3.74,index,https://www.silicondata.com/products/silicon-index/h200
 2026-12-21,Together,neocloud,B200,,on-demand,9.29,list,https://www.together.ai/pricing
 2026-12-21,Together,neocloud,B200,,spot,4.65,list,https://www.together.ai/pricing
 2026-12-21,Together,neocloud,B300,,on-demand,11.49,list,https://www.together.ai/pricing
@@ -354,3 +359,103 @@ date,provider,tier,gpu,variant,pricing,usd_per_gpu_hr,stat,source_url
 2026-12-21,Vast.ai,marketplace,H200,NVL,on-demand,3.6052,min,https://vast.ai/pricing
 2026-12-21,Vast.ai,marketplace,H200,SXM,on-demand,4.6719,median,https://vast.ai/pricing
 2026-12-21,Vast.ai,marketplace,H200,SXM,on-demand,4.4772,min,https://vast.ai/pricing
+2026-12-22,AWS,hyperscaler,B200,,on-demand,14.2416,list,https://aws.amazon.com/ec2/pricing/on-demand/ (us-east-1)
+2026-12-22,AWS,hyperscaler,B300,,on-demand,17.802,list,https://aws.amazon.com/ec2/pricing/on-demand/ (us-east-1)
+2026-12-22,AWS,hyperscaler,H100,SXM,on-demand,6.88,list,https://aws.amazon.com/ec2/pricing/on-demand/ (us-east-1)
+2026-12-22,AWS,hyperscaler,H200,SXM,on-demand,7.912,list,https://aws.amazon.com/ec2/pricing/on-demand/ (us-east-1)
+2026-12-22,Azure,hyperscaler,GB200,,on-demand,27.04,list,https://prices.azure.com/api/retail/prices?armRegionName=eastus&armSkuName=Standard_ND128isr_NDR_GB200_v6
+2026-12-22,Azure,hyperscaler,GB200,,reserved-1y,17.3056,list,https://prices.azure.com/api/retail/prices?armRegionName=eastus&armSkuName=Standard_ND128isr_NDR_GB200_v6
+2026-12-22,Azure,hyperscaler,H100,NVL,on-demand,6.98,list,https://prices.azure.com/api/retail/prices?armRegionName=eastus&armSkuName=Standard_NC40ads_H100_v5
+2026-12-22,Azure,hyperscaler,H100,NVL,reserved-1y,5.235,list,https://prices.azure.com/api/retail/prices?armRegionName=eastus&armSkuName=Standard_NC40ads_H100_v5
+2026-12-22,Azure,hyperscaler,H100,NVL,spot,1.56,list,https://prices.azure.com/api/retail/prices?armRegionName=eastus&armSkuName=Standard_NC40ads_H100_v5
+2026-12-22,Azure,hyperscaler,H100,SXM,on-demand,12.29,list,https://prices.azure.com/api/retail/prices?armRegionName=eastus&armSkuName=Standard_ND96isr_H100_v5
+2026-12-22,Azure,hyperscaler,H100,SXM,reserved-1y,7.8656,list,https://prices.azure.com/api/retail/prices?armRegionName=eastus&armSkuName=Standard_ND96isr_H100_v5
+2026-12-22,Azure,hyperscaler,H100,SXM,spot,2.2712,list,https://prices.azure.com/api/retail/prices?armRegionName=eastus&armSkuName=Standard_ND96isr_H100_v5
+2026-12-22,Azure,hyperscaler,H200,SXM,on-demand,10.6,list,https://prices.azure.com/api/retail/prices?armRegionName=eastus2&armSkuName=Standard_ND96isr_H200_v5
+2026-12-22,Azure,hyperscaler,H200,SXM,reserved-1y,5.8152,list,https://prices.azure.com/api/retail/prices?armRegionName=eastus2&armSkuName=Standard_ND96isr_H200_v5
+2026-12-22,CoreWeave,neocloud,B200,,on-demand,14.38,list,https://www.coreweave.com/pricing
+2026-12-22,CoreWeave,neocloud,B200,,spot,5.01,list,https://www.coreweave.com/pricing
+2026-12-22,CoreWeave,neocloud,B300,,on-demand,18.8,list,https://www.coreweave.com/pricing
+2026-12-22,CoreWeave,neocloud,B300,,spot,5.4,list,https://www.coreweave.com/pricing
+2026-12-22,CoreWeave,neocloud,GB200,,on-demand,13.77,list,https://www.coreweave.com/pricing
+2026-12-22,CoreWeave,neocloud,GB200,,spot,5.85,list,https://www.coreweave.com/pricing
+2026-12-22,CoreWeave,neocloud,GB300,,spot,7.69,list,https://www.coreweave.com/pricing
+2026-12-22,CoreWeave,neocloud,H100,SXM,on-demand,8.07,list,https://www.coreweave.com/pricing
+2026-12-22,CoreWeave,neocloud,H100,SXM,spot,2.78,list,https://www.coreweave.com/pricing
+2026-12-22,CoreWeave,neocloud,H200,SXM,on-demand,8.14,list,https://www.coreweave.com/pricing
+2026-12-22,CoreWeave,neocloud,H200,SXM,spot,2.96,list,https://www.coreweave.com/pricing
+2026-12-22,Lambda,neocloud,B200,,on-demand,7.69,list,https://lambda.ai/pricing
+2026-12-22,Lambda,neocloud,B300,,on-demand,9.5,list,https://lambda.ai/pricing
+2026-12-22,Lambda,neocloud,H100,PCIe,on-demand,3.79,list,https://lambda.ai/pricing
+2026-12-22,Lambda,neocloud,H100,SXM,on-demand,4.59,list,https://lambda.ai/pricing
+2026-12-22,Nebius,neocloud,B200,,on-demand,8.5,list,https://nebius.com/prices
+2026-12-22,Nebius,neocloud,B300,,on-demand,9.5,list,https://nebius.com/prices
+2026-12-22,Nebius,neocloud,H100,SXM,on-demand,4.5,list,https://nebius.com/prices
+2026-12-22,Nebius,neocloud,H200,SXM,on-demand,5.4,list,https://nebius.com/prices
+2026-12-22,RunPod,neocloud,B200,,on-demand,8.99,list,https://www.runpod.io/pricing
+2026-12-22,RunPod,neocloud,B300,,on-demand,9.29,list,https://www.runpod.io/pricing
+2026-12-22,RunPod,neocloud,H100,NVL,on-demand,3.19,list,https://www.runpod.io/pricing
+2026-12-22,RunPod,neocloud,H100,PCIe,on-demand,2.89,list,https://www.runpod.io/pricing
+2026-12-22,RunPod,neocloud,H100,SXM,on-demand,4.39,list,https://www.runpod.io/pricing
+2026-12-22,RunPod,neocloud,H200,NVL,on-demand,3.79,list,https://www.runpod.io/pricing
+2026-12-22,RunPod,neocloud,H200,SXM,on-demand,5.29,list,https://www.runpod.io/pricing
+2026-12-22,RunPod Community,marketplace,B200,,community,5.98,list,https://www.runpod.io/pricing
+2026-12-22,RunPod Community,marketplace,B300,,community,6.94,list,https://www.runpod.io/pricing
+2026-12-22,RunPod Community,marketplace,H100,NVL,community,2.59,list,https://www.runpod.io/pricing
+2026-12-22,RunPod Community,marketplace,H100,PCIe,community,1.99,list,https://www.runpod.io/pricing
+2026-12-22,RunPod Community,marketplace,H100,SXM,community,2.69,list,https://www.runpod.io/pricing
+2026-12-22,RunPod Community,marketplace,H200,SXM,community,3.59,list,https://www.runpod.io/pricing
+2026-12-22,Shadeform:boostrun,neocloud,H200,SXM,on-demand,4.25,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:denvr,neocloud,H100,SXM,on-demand,3.05,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:digitalocean,neocloud,H100,SXM,on-demand,4.41,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:digitalocean,neocloud,H200,SXM,on-demand,4.47,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:excesssupply,neocloud,B200,,on-demand,4.5137,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:excesssupply,neocloud,B300,,on-demand,9.0,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:excesssupply,neocloud,H100,SXM,on-demand,3.0,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:excesssupply,neocloud,H200,SXM,on-demand,4.0,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:hyperstack,neocloud,H100,PCIe,on-demand,2.7,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:hyperstack,neocloud,H100,SXM,on-demand,3.84,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:imwt,neocloud,H100,PCIe,on-demand,3.13,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:lambdalabs,neocloud,B200,,on-demand,6.69,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:lambdalabs,neocloud,H100,PCIe,on-demand,4.29,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:lambdalabs,neocloud,H100,SXM,on-demand,3.99,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:massedcompute,neocloud,H100,NVL,on-demand,3.31,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:massedcompute,neocloud,H100,PCIe,on-demand,3.13,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:massedcompute,neocloud,H100,SXM,on-demand,3.14,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:paperspace,neocloud,H100,PCIe,on-demand,5.99,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:scaleway,neocloud,H100,PCIe,on-demand,3.3,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:verda,neocloud,B200,,on-demand,9.9062,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:verda,neocloud,B300,,on-demand,12.8663,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:verda,neocloud,H100,SXM,on-demand,5.42,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Shadeform:verda,neocloud,H200,SXM,on-demand,7.045,min,https://api.shadeform.ai/v1/instances/types
+2026-12-22,Together,neocloud,B200,,on-demand,9.29,list,https://www.together.ai/pricing
+2026-12-22,Together,neocloud,B200,,spot,4.65,list,https://www.together.ai/pricing
+2026-12-22,Together,neocloud,B300,,on-demand,11.49,list,https://www.together.ai/pricing
+2026-12-22,Together,neocloud,B300,,spot,5.75,list,https://www.together.ai/pricing
+2026-12-22,Together,neocloud,H100,SXM,on-demand,3.99,list,https://www.together.ai/pricing
+2026-12-22,Together,neocloud,H100,SXM,spot,2.0,list,https://www.together.ai/pricing
+2026-12-22,Together,neocloud,H200,SXM,on-demand,5.99,list,https://www.together.ai/pricing
+2026-12-22,Together,neocloud,H200,SXM,spot,3.0,list,https://www.together.ai/pricing
+2026-12-22,Together Inference,neocloud,B200,,on-demand,9.29,list,https://www.together.ai/pricing
+2026-12-22,Together Inference,neocloud,B300,,on-demand,11.49,list,https://www.together.ai/pricing
+2026-12-22,Together Inference,neocloud,GB300,,on-demand,15.79,list,https://www.together.ai/pricing
+2026-12-22,Together Inference,neocloud,H100,SXM,on-demand,5.49,list,https://www.together.ai/pricing
+2026-12-22,Together Inference,neocloud,H200,SXM,on-demand,5.99,list,https://www.together.ai/pricing
+2026-12-22,Vast.ai,marketplace,B200,,on-demand,7.5013,median,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,B200,,on-demand,7.4639,min,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,B300,,on-demand,9.3785,median,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,B300,,on-demand,8.8752,min,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,GB200,,on-demand,9.3802,median,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,GB200,,on-demand,9.3776,min,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,GB300,,on-demand,9.7528,median,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,GB300,,on-demand,9.7528,min,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,H100,NVL,on-demand,3.2885,median,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,H100,NVL,on-demand,3.1664,min,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,H100,PCIe,on-demand,2.6671,median,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,H100,PCIe,on-demand,2.4571,min,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,H100,SXM,on-demand,2.2067,median,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,H100,SXM,on-demand,1.6006,min,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,H200,NVL,on-demand,4.105,median,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,H200,NVL,on-demand,3.3389,min,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,H200,SXM,on-demand,4.5413,median,https://vast.ai/pricing
+2026-12-22,Vast.ai,marketplace,H200,SXM,on-demand,4.0802,min,https://vast.ai/pricing
