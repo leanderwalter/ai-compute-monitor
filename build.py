@@ -23,16 +23,19 @@ def f(x):
 
 # ---------------------------------------------------------------- OpenRouter
 def openrouter():
+    summ = rd("or_summary.csv")
+    snaps = sorted({r["snapshot"] for r in summ})
+    last = snaps[-1] if snaps else None
+    ref_day = datetime.date.fromisoformat(last) if last else datetime.date.today()
+    complete_week = lambda w: datetime.date.fromisoformat(w) + datetime.timedelta(days=7) <= ref_day
     wk = collections.defaultdict(dict)
     for r in rd("or_weekly.csv"):
-        wk[r["week"]][r["model"]] = f(r["tokens"])
+        if complete_week(r["week"]):
+            wk[r["week"]][r["model"]] = f(r["tokens"])
     weeks = sorted(wk)
     total = [[w, sum(v for k, v in wk[w].items() if not k.startswith("__"))] for w in weeks]
     open_share = [[w, wk[w]["__open"] / (wk[w]["__open"] + wk[w]["__closed"])]
                   for w in weeks if "__open" in wk[w] and "__closed" in wk[w]]
-    summ = rd("or_summary.csv")
-    snaps = sorted({r["snapshot"] for r in summ})
-    last = snaps[-1] if snaps else None
     S = {r["window"]: r for r in summ if r["snapshot"] == last}
     spend_hist = [[r["snapshot"], f(r["annualized_list"]), f(r["annualized_cache50"])]
                   for r in sorted(summ, key=lambda r: r["snapshot"]) if r["window"] == "week"]
@@ -66,7 +69,8 @@ def openrouter():
     for r in rows:
         au[r["author"]] += r["spend_wk"]
     authors = [[k, v / SP] for k, v in au.most_common(8)]
-    ws = [[r["week"], f(r["spend_est"]), f(r["usd_per_m"]), f(r["others_share"])] for r in sorted(rd("or_weekly_spend.csv"), key=lambda r: r["week"])]
+    ws = [[r["week"], f(r["spend_est"]), f(r["usd_per_m"]), f(r["others_share"])]
+          for r in sorted(rd("or_weekly_spend.csv"), key=lambda r: r["week"]) if complete_week(r["week"])]
     meas = [[r["snapshot"], f(r["spend_list"]), f(r["spend_list"]) / f(r["tokens"]) * 1e6]
             for r in sorted(summ, key=lambda r: r["snapshot"]) if r["window"] == "week" and f(r["tokens"])]
     return {"weekly_spend": ws, "spend_measured": meas, "weekly_tokens": total, "open_share": open_share, "summary": S, "snapshot": last,
