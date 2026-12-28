@@ -205,14 +205,11 @@ def memory():
     for r in rows:
         if r["category"] == "spot" and r["metric"] == "avg" and r["item"].startswith(("DDR5", "DDR4 16Gb (2Gx8) 3200", "Module: DDR5 RDIMM")):
             sh[r["item"]].append([r["date"], f(r["value"])])
-    rev = collections.defaultdict(list)
-    yoy = collections.defaultdict(list)
+    # contract history (monthly)
+    ch = collections.defaultdict(list)
     for r in rows:
-        if r["category"] == "company_revenue":
-            if r["metric"] == "revenue":
-                rev[r["item"]].append([r["period"], f(r["value"])])
-            elif r["metric"] == "yoy_pct":
-                yoy[r["item"]].append([r["period"], f(r["value"])])
+        if r["category"] == "contract" and r["metric"] == "avg" and r["item"].startswith("DDR"):
+            ch[r["item"]].append([r["date"], f(r["value"]), r["period"]])
     mu = collections.defaultdict(list)
     for r in rows:
         if r["item"].startswith("Micron") and r["category"] == "company_financials":
@@ -221,7 +218,7 @@ def memory():
         mu[k].sort(key=lambda x: x[2])
     return {"dram_spot": dram_spot, "modules": modules, "contract": contract,
             "spot_hist": {k: sorted(v) for k, v in sh.items()},
-            "tw_rev": {k: sorted(v) for k, v in rev.items()}, "tw_yoy": {k: sorted(v) for k, v in yoy.items()},
+            "contract_hist": {k: sorted(v) for k, v in ch.items()},
             "micron": dict(mu)}
 
 

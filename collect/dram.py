@@ -1,16 +1,15 @@
-"""Daily DRAM/NAND price + memory-maker revenue collector (stdlib only).
+"""Daily DRAM/NAND price + Micron financials collector (stdlib only).
 
 Sources (all free, no key, no login):
   - TrendForce/DRAMeXchange price pages (DRAM spot/contract, module, GDDR, NAND spot/contract, wafer ...)
     Only the currently published values are free -> we build our own history by running daily.
-  - TWSE / TPEx OpenAPI monthly revenues (latest month) + MOPS static pages (backfill ~24 months).
   - SEC XBRL companyconcept API for Micron quarterly revenue and gross margin.
 HBM: no free machine-readable HBM price series exists (contracts are annual, TrendForce HBM numbers are
 press-release text / paid reports), so nothing is collected for HBM on purpose.
 """
-import csv, datetime, html, json, os, re, sys, time, urllib.request
+import datetime, html, re, sys
 
-from .common import DATA, TODAY, fetch, fetch_json, save_raw, upsert_csv
+from .common import fetch, fetch_json, save_raw, upsert_csv
 
 FIELDS = ["date", "period", "category", "item", "metric", "value", "unit", "source", "source_url"]
 KEY = ["date", "category", "item", "metric"]
@@ -68,7 +67,10 @@ TF_METRICS = {
 
 
 def _cell(x):
-    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
+    x = re.sub(r"<!--.*?-->", " ", x, flags=re.S)
+    x = re.sub(r"<[^>]+>", " ", x)
+    x = re.sub(r"-->", " ", x)
+    return re.sub(r"\s+", " ", html.unescape(x)).strip()
 
 
 def parse_trendforce(page, url):
@@ -122,112 +124,6 @@ def collect_trendforce():
             rows += r
         except Exception as e:
             log(f"trendforce {name} failed: {e!r}")
-    return rows
-
-
-# ---------------------------------------------------------------- Taiwan monthly revenues
-TW_COMPANIES = {  # code -> (name, market)
-    "2408": ("Nanya", "sii"), "2344": ("Winbond", "sii"), "2337": ("Macronix", "sii"),
-    "2451": ("Transcend", "sii"), "3260": ("ADATA", "otc"),
-}
-TWSE_API = "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
-TPEX_API = "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O"
-MOPS = "https://mopsov.twse.com.tw/nas/t21/{mkt}/t21sc03_{roc}_{m}_0.html"
-BACKFILL_MONTHS = 24
-
-
-def month_end(y, m):
-    nxt = datetime.date(y + (m == 12), m % 12 + 1, 1)
-    return (nxt - datetime.timedelta(days=1)).isoformat()
-
-
-def rev_rows(code, y, m, rev, mom, yoy, url, source):
-    name = TW_COMPANIES[code][0]
-    base = dict(date=month_end(y, m), period=f"{y}-{m:02d}", category="company_revenue",
-                item=f"{name} {code}", source=source, source_url=url)
-    out = [row(metric="revenue", value=fmt(rev), unit="TWD_k", **base)]
-    if mom is not None:
-        out.append(row(metric="mom_pct", value=fmt(mom, 2), unit="pct", **base))
-    if yoy is not None:
-        out.append(row(metric="yoy_pct", value=fmt(yoy, 2), unit="pct", **base))
-    return out
-
-
-def collect_tw_api():
-    rows, latest = [], None
-    for url, src in ((TWSE_API, "TWSE OpenAPI t187ap05_L"), (TPEX_API, "TPEx OpenAPI t187ap05_O")):
-        try:
-            data = fetch_json(url)
-            mine = [r for r in data if r.get("公司代號") in TW_COMPANIES]
-            save_raw(f"dram_{src.split()[0].lower()}_revenue.json", mine)
-            for r in mine:
-                ym = r["資料年月"]  # ROC year + month, e.g. 11511
-                y, m = int(ym[:-2]) + 1911, int(ym[-2:])
-                latest = max(latest or (y, m), (y, m))
-                rows += rev_rows(r["公司代號"], y, m, num(r["營業收入-當月營收"]),
-                                 num(r["營業收入-上月比較增減(%)"]), num(r["營業收入-去年同月增減(%)"]), url, src)
-        except Exception as e:
-            log(f"{src} failed: {e!r}")
-    return rows, latest
-
-
-def existing_periods():
-    """(item, period) pairs already stored for monthly revenue -> backfill only what is missing."""
-    path = os.path.join(DATA, CSV_NAME)
-    have = set()
-    if os.path.exists(path):
-        with open(path) as f:
-            for r in csv.DictReader(f):
-                if r["category"] == "company_revenue" and r["metric"] == "revenue":
-                    have.add((r["item"], r["period"]))
-    return have
-
-
-def collect_mops_backfill(latest):
-    """Fill up to BACKFILL_MONTHS months before `latest` from MOPS static HTML (cp950)."""
-    rows = []
-    if not latest:
-        today = datetime.date.fromisoformat(TODAY)
-        latest = (today.year, today.month - 1) if today.month > 1 else (today.year - 1, 12)
-    have = existing_periods()
-    y, m = latest
-    months = []
-    for _ in range(BACKFILL_MONTHS):
-        m -= 1
-        if m == 0:
-            y, m = y - 1, 12
-        months.append((y, m))
-    fails = 0
-    for y, m in months:
-        for mkt in ("sii", "otc"):
-            codes = [c for c, (n, mk) in TW_COMPANIES.items() if mk == mkt
-                     and (f"{n} {c}", f"{y}-{m:02d}") not in have]
-            if not codes:
-                continue
-            url = MOPS.format(mkt=mkt, roc=y - 1911, m=m)
-            try:
-                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-                with urllib.request.urlopen(req, timeout=40) as r:
-                    page = r.read().decode("cp950", "replace")
-                found = {}
-                for code in codes:
-                    mm = re.search(r"<td[^>]*>%s</td>(.*?)</tr>" % code, page, re.S)
-                    if not mm:
-                        continue
-                    tds = [_cell(c) for c in re.findall(r"<t[dD][^>]*>(.*?)</t[dD]>", mm.group(1), re.S)]
-                    found[code] = tds
-                    # cells: name, this month, last month, same month last year, MoM %, YTD, YTD last year, YTD YoY %
-                    cur, ly = num(tds[1]), num(tds[3])
-                    yoy = (cur / ly - 1) * 100 if cur and ly else None
-                    rows += rev_rows(code, y, m, cur, num(tds[4]), yoy, url, "MOPS t21sc03")
-                save_raw(f"dram_mops_{mkt}_{y}_{m:02d}.json", found)
-                time.sleep(0.5)
-            except Exception as e:
-                fails += 1
-                log(f"MOPS {mkt} {y}-{m:02d} failed: {e!r}")
-                if fails >= 4:
-                    log("MOPS backfill aborted after 4 failures")
-                    return rows
     return rows
 
 
@@ -295,12 +191,6 @@ def collect_micron():
 def collect() -> int:
     rows = []
     rows += collect_trendforce()
-    tw, latest = collect_tw_api()
-    rows += tw
-    try:
-        rows += collect_mops_backfill(latest)
-    except Exception as e:
-        log(f"MOPS backfill failed: {e!r}")
     rows += collect_micron()
     return upsert_csv(CSV_NAME, FIELDS, rows, KEY)
 

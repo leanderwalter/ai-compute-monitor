@@ -5,7 +5,7 @@ Daily dashboard of the AI compute market, installable as a phone app (PWA):
 - **Tokens & spend on OpenRouter** – weekly tokens, open-weight share, implied spend per model (tokens × list price).
 - **Nebius Token Factory** – daily tokens per model on OpenRouter and annualized spend at Nebius' own prices.
 - **GPU rental prices** – $/GPU-hour for H100, H200, B200, B300, GB200, GB300 across hyperscalers, neoclouds, marketplaces and the Silicon Data index.
-- **DRAM / HBM** – TrendForce spot and contract prices, Taiwan memory makers' monthly revenue, Micron quarterly revenue and margin.
+- **DRAM / HBM** – TrendForce spot and contract prices, Micron quarterly revenue and margin.
 
 ## How it works
 

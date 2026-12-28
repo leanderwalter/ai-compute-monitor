@@ -12,7 +12,7 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>AI Compute Monitor</title>
-<meta name="claude:search" content="A daily-updated monitoring dashboard for the AI compute market: OpenRouter token volumes and implied spend by model, Nebius Token Factory tokens and annualized spend, GPU rental prices per hour across hyperscalers, neoclouds and marketplaces, and DRAM prices with memory-maker revenue. Black-on-white newspaper style; every chart has axes, tap-to-read values and range buttons.">
+<meta name="claude:search" content="A daily-updated monitoring dashboard for the AI compute market: OpenRouter token volumes and implied spend by model, Nebius Token Factory tokens and annualized spend, GPU rental prices per hour across hyperscalers, neoclouds and marketplaces, and DRAM spot and contract prices with Micron quarterly revenue. Black-on-white newspaper style; every chart has axes, tap-to-read values and range buttons.">
 <style>
 :root{color-scheme:light;--paper:#fff;--ink:#000;--muted:#606060;--faint:#9a9a9a;--rule:#bbb;--hair:#e6e6e6;--serif:"Times New Roman",Times,serif}
 *,*::before,*::after{box-sizing:border-box}
@@ -138,7 +138,7 @@ footer ol{padding-left:1.2em;margin:.4rem 0}
   <p>HBM is sold on annual contracts with no public price, so memory-maker results are the live proxy. Spot prices lead contract prices.</p></div>
  <div class="g2">
   <div class="chart"><h3>Micron quarterly revenue, $B</h3><p class="cap" id="cap-mu"></p><div id="c-mu"></div></div>
-  <div class="chart"><h3>Taiwan DRAM makers, monthly revenue YoY</h3><p class="cap">Mandatory monthly filings, published by the 10th of the next month: the earliest hard data on memory price × volume.</p><div id="c-tw"></div></div>
+  <div class="chart"><h3>DDR contract prices, $</h3><p class="cap" id="cap-con"></p><div id="c-con"></div></div>
  </div>
  <div class="chart" style="margin-top:2rem"><h3>Key DRAM prices</h3><p class="cap" id="cap-dram"></p><div id="c-dram"></div><div id="t-dram" style="overflow-x:auto"></div></div>
 </section>
@@ -151,7 +151,7 @@ footer ol{padding-left:1.2em;margin:.4rem 0}
   <li>OpenRouter public ranking endpoints (the data behind openrouter.ai/rankings) and <a href="https://openrouter.ai/api/v1/models">/api/v1/models</a> for list prices. Batch variants without own listing priced at 50&nbsp;% (assumption); unlisted models at the average $/token.</li>
   <li>Nebius: <a href="https://openrouter.ai/provider/nebius">openrouter.ai/provider/nebius</a> (daily tokens per model), Nebius endpoint prices via OpenRouter, fallback <a href="https://tokenfactory.nebius.com/api/public/models_info">Nebius Token Factory catalog</a>. Input/output split per model from OpenRouter's market-wide split.</li>
   <li>GPU: AWS price list, Azure Retail Prices API, RunPod, Vast.ai, Shadeform, provider price pages (CoreWeave, Lambda, Nebius, Together), <a href="https://www.silicondata.com/products/silicon-index">Silicon Data</a>. Per-GPU price = instance price ÷ GPUs. Google Cloud not included.</li>
-  <li>Memory: <a href="https://www.trendforce.com/price/dram/dram_spot">TrendForce / DRAMeXchange</a>, TWSE/TPEx and MOPS monthly revenue, SEC EDGAR XBRL for Micron.</li>
+  <li>Memory: <a href="https://www.trendforce.com/price/dram/dram_spot">TrendForce / DRAMeXchange</a> (DRAM spot and contract prices; public contract quotes lag ~1–2 months), SEC EDGAR XBRL for Micron.</li>
  </ol>
  <p>Caveats: OpenRouter is a slice of the market (strong in open-weight and coding agents); list prices ≠ realized prices.</p>
 </footer>
@@ -299,10 +299,20 @@ if(M.micron&&M.micron.revenue){const mu=M.micron,gm=new Map(mu.gross_margin_pct.
   tk.forEach(v=>{el('line',{x1:ml,x2:W-mr,y1:Y(v),y2:Y(v),stroke:v?'#e6e6e6':'#000'},s);txt(s,ml-6,Y(v)+4,'$'+v,{'text-anchor':'end'})});txt(s,ml-6,H-mb+30,'GM',{'text-anchor':'end'});
   pts.forEach((p,i)=>{const v=p[1]/1000,x=ml+i*bw+bw*.14,w=bw*.72;el('rect',{x,y:Y(v),width:w,height:Y(0)-Y(v),fill:i===pts.length-1?'#000':'#9a9a9a'},s);
    txt(s,x+w/2,Y(v)-4,v.toFixed(1),{'text-anchor':'middle',style:'fill:#000'});txt(s,x+w/2,H-mb+15,q(p[0]),{'text-anchor':'middle'});const g=gm.get(p[0]);if(g!=null)txt(s,x+w/2,H-mb+30,g.toFixed(0)+'%',{'text-anchor':'middle'})})})}
-if(M.tw_yoy){const pick=Object.keys(M.tw_yoy).filter(k=>/^(Nanya|Winbond)/.test(k));
- mount('c-tw',c=>ranged(c,[['1Y',366],['2Y',null]],'2Y',(b,d)=>{legend(b,pick.map((k,i)=>({n:k.replace(/ \d+$/,''),c:STY[i*2].c,v:fmt.chg(M.tw_yoy[k].slice(-1)[0][1])+' in '+new Date(tnum(M.tw_yoy[k].slice(-1)[0][0])).toLocaleDateString('en-GB',{month:'short'})})));
-  ts(b,pick.map((k,i)=>({n:k.replace(/ \d+$/,''),pts:cut(M.tw_yoy[k],d),c:STY[i*2].c})),{yf:v=>v+'%',tf:fmt.chg,mon:1})}))}
-if(M.dram_spot){const want=[['spot','DDR5 16Gb (2Gx8) 4800/5600','DDR5 16Gb chip','spot, daily'],['spot','DDR4 16Gb (2Gx8) 3200','DDR4 16Gb chip','spot, daily'],['mod','Module: DDR5 RDIMM 32GB 4800/5600','DDR5 server RDIMM 32GB','spot, weekly'],['mod','Module: DDR5 UDIMM 16GB 4800/5600','DDR5 PC UDIMM 16GB','spot, weekly'],['mod','GDDR: GDDR6 8Gb','GDDR6 8Gb chip','spot, weekly'],['con','DDR4 16Gb 2Gx8','DDR4 16Gb chip','contract']];
+if(M.contract_hist&&Object.keys(M.contract_hist).length){
+ const groups={
+  Modules:[['DDR5 8GB SO-DIMM','DDR5 8GB SO-DIMM'],['DDR4 8GB SO-DIMM','DDR4 8GB SO-DIMM'],['DDR4 16GB SO-DIMM','DDR4 16GB SO-DIMM']],
+  Chips:[['DDR4 16Gb 2Gx8','DDR4 16Gb'],['DDR4 8Gb 1Gx8','DDR4 8Gb'],['DDR4 4Gb 256Mx16','DDR4 4Gb'],['DDR3 4Gb 256Mx16','DDR3 4Gb']]
+ };
+ const anyPts=Object.values(M.contract_hist)[0]||[];const lastP=anyPts.length?anyPts[anyPts.length-1][2]:'';
+ $('cap-con').textContent=`TrendForce monthly contract averages${lastP?' (latest free quote: '+lastP+', lags ~1–2 months)':''}. Switch between modules ($/SO-DIMM) and chips ($/die).`;
+ mount('c-con',c=>{c._g=c._g||'Modules';const bar=div('rng'),box=div('plot');c.append(bar,box);
+  const go=()=>{[...bar.children].forEach(b=>b.classList.toggle('on',b.textContent===c._g));box.innerHTML='';
+   const defs=groups[c._g].filter(([k])=>M.contract_hist[k]&&M.contract_hist[k].length);
+   legend(box,defs.map(([k,n],i)=>{const v=M.contract_hist[k].slice(-1)[0][1];return{n,c:STY[i].c,d:STY[i].d,v:v>=100?'$'+v.toFixed(0):fmt.p(v)}}));
+   ts(box,defs.map(([k,n],i)=>({n,pts:M.contract_hist[k],c:STY[i].c,d:STY[i].d})),{yf:v=>'$'+(v>=10?Math.round(v):+v.toFixed(1)),tf:fmt.p,mon:1,ml:44})};
+  Object.keys(groups).forEach(g=>{const b=document.createElement('button');b.type='button';b.textContent=g;b.onclick=()=>{c._g=g;go()};bar.appendChild(b)});go()})}
+if(M.dram_spot){const want=[['spot','DDR5 16Gb (2Gx8) 4800/5600','DDR5 16Gb chip','spot, daily'],['spot','DDR4 16Gb (2Gx8) 3200','DDR4 16Gb chip','spot, daily'],['mod','Module: DDR5 RDIMM 32GB 4800/5600','DDR5 server RDIMM 32GB','spot, weekly'],['mod','Module: DDR5 UDIMM 16GB 4800/5600','DDR5 PC UDIMM 16GB','spot, weekly'],['mod','GDDR: GDDR6 8Gb','GDDR6 8Gb chip','spot, weekly'],['con','DDR5 8GB SO-DIMM','DDR5 8GB SO-DIMM','contract'],['con','DDR4 16GB SO-DIMM','DDR4 16GB SO-DIMM','contract'],['con','DDR4 8GB SO-DIMM','DDR4 8GB SO-DIMM','contract'],['con','DDR4 16Gb 2Gx8','DDR4 16Gb chip','contract'],['con','DDR4 8Gb 1Gx8','DDR4 8Gb chip','contract']];
  const src={spot:M.dram_spot,mod:M.modules,con:M.contract};const rows=want.map(([k,it,l,t])=>{const r=src[k].find(x=>x.item===it);return r&&{l,t,r,k}}).filter(Boolean);
  $('cap-dram').textContent='TrendForce. A price chart per item appears here once 14 days of daily prices are collected.';
  const hist=M.spot_hist['DDR5 16Gb (2Gx8) 4800/5600']||[];
