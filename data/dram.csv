@@ -817,6 +817,56 @@ date,period,category,item,metric,value,unit,source,source_url
 2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 64Gb 8Gx8 MLC,high,23.7,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
 2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 64Gb 8Gx8 MLC,low,23.3,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
 2026-10-30,2H Oct 2026,contract,NAND card/UFD: NAND 64Gb 8Gx8 MLC,low_change_pct,0,pct,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,DDR3 4Gb 256Mx16,avg,15.5,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR3 4Gb 256Mx16,change_pct,0,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR3 4Gb 256Mx16,high,16.5,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR3 4Gb 256Mx16,low,14,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR3 4Gb 256Mx16,low_change_pct,0,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 16GB SO-DIMM,avg,310,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 16GB SO-DIMM,change_pct,0,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 16GB SO-DIMM,high,335,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 16GB SO-DIMM,low,275,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 16GB SO-DIMM,low_change_pct,0,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 16Gb 2Gx8,avg,55,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 16Gb 2Gx8,change_pct,1.85,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 16Gb 2Gx8,high,63,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 16Gb 2Gx8,low,52,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 16Gb 2Gx8,low_change_pct,1.96,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 4Gb 256Mx16,avg,16,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 4Gb 256Mx16,change_pct,0,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 4Gb 256Mx16,high,17,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 4Gb 256Mx16,low,14,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 4Gb 256Mx16,low_change_pct,0,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 8GB SO-DIMM,avg,170,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 8GB SO-DIMM,change_pct,0,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 8GB SO-DIMM,high,175,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 8GB SO-DIMM,low,160,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 8GB SO-DIMM,low_change_pct,0,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 8Gb 1Gx8,avg,28,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 8Gb 1Gx8,change_pct,1.82,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 8Gb 1Gx8,high,36.5,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 8Gb 1Gx8,low,25.5,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR4 8Gb 1Gx8,low_change_pct,2,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR5 8GB SO-DIMM,avg,165,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR5 8GB SO-DIMM,change_pct,0,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR5 8GB SO-DIMM,high,175,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR5 8GB SO-DIMM,low,160,USD,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,DDR5 8GB SO-DIMM,low_change_pct,0,pct,TrendForce/DRAMeXchange dram_contract,https://www.trendforce.com/price/dram/dram_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 128Gb 16Gx8 MLC,avg,28.17,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 128Gb 16Gx8 MLC,change_pct,-7.97,pct,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 128Gb 16Gx8 MLC,high,28.5,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 128Gb 16Gx8 MLC,low,27.5,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 128Gb 16Gx8 MLC,low_change_pct,-9.24,pct,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 32Gb 4Gx8 MLC,avg,17.46,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 32Gb 4Gx8 MLC,change_pct,-4.11,pct,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 32Gb 4Gx8 MLC,high,18,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 32Gb 4Gx8 MLC,low,17.1,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 32Gb 4Gx8 MLC,low_change_pct,-5,pct,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 64Gb 8Gx8 MLC,avg,21.95,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 64Gb 8Gx8 MLC,change_pct,-6.71,pct,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 64Gb 8Gx8 MLC,high,22.5,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 64Gb 8Gx8 MLC,low,21.5,USD,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
+2026-11-30,2H Nov 2026,contract,NAND card/UFD: NAND 64Gb 8Gx8 MLC,low_change_pct,-7.73,pct,TrendForce/DRAMeXchange flash_contract,https://www.trendforce.com/price/flash/flash_spot
 2026-12-03,FY2027Q1,company_financials,Micron MU,gross_margin_pct,86.72,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/GrossProfit.json
 2026-12-03,FY2027Q1,company_financials,Micron MU,revenue,63613,USD_m,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
 2026-12-03,FY2027Q1,company_financials,Micron MU,yoy_pct,366.27,pct,SEC XBRL companyconcept,https://data.sec.gov/api/xbrl/companyconcept/CIK0000723125/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json
@@ -1450,8 +1500,8 @@ date,period,category,item,metric,value,unit,source,source_url
 2026-12-31,daily,spot,DDR3 4Gb 512Mx8 1600/1866,day_low,9.05,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
 2026-12-31,daily,spot,DDR3 4Gb 512Mx8 1600/1866,high,23.3,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
 2026-12-31,daily,spot,DDR3 4Gb 512Mx8 1600/1866,low,9.05,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
-2026-12-31,daily,spot,DDR4 16Gb (2Gx8) 3200,avg,60.75,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
-2026-12-31,daily,spot,DDR4 16Gb (2Gx8) 3200,change_pct,-1.62,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-31,daily,spot,DDR4 16Gb (2Gx8) 3200,avg,60.625,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
+2026-12-31,daily,spot,DDR4 16Gb (2Gx8) 3200,change_pct,-1.82,pct,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
 2026-12-31,daily,spot,DDR4 16Gb (2Gx8) 3200,day_high,90,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
 2026-12-31,daily,spot,DDR4 16Gb (2Gx8) 3200,day_low,35,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
 2026-12-31,daily,spot,DDR4 16Gb (2Gx8) 3200,high,90,USD,TrendForce/DRAMeXchange dram_spot,https://www.trendforce.com/price/dram/dram_spot
